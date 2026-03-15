@@ -1,0 +1,158 @@
+
+Logid - 506cf4be-e4b9-4a73-ba75-fbda3f1ef560
+
+Date Time: 11-07-2025 08:55 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 21,
+"AdressId" : 15,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - bedd9e06-1d64-4a6d-9dbc-9859a164651c
+
+Date Time: 11-07-2025 08:55 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 21,
+"AdressId" : 15,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - 0f2e8e9b-6daf-4ddd-b258-174ded84387e
+
+Date Time: 11-07-2025 08:57 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 21,
+"AdressId" : 15,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - 47057ec0-fa9e-4f74-8456-50773c20b4fb
+
+Date Time: 11-07-2025 08:59 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 21,
+"AdressId" : 15,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - a154fec0-cd43-463d-93d6-59537727ceac
+
+Date Time: 11-07-2025 09:10 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 21,
+"AdressId" : 15,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - f0422b01-bef9-40fa-b2e5-6b8044b7cb0c
+
+Date Time: 11-07-2025 09:13 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 23,
+"AdressId" : 18,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - bdabe5ab-b23b-48b6-ac88-78ad7dd60f1b
+
+Date Time: 11-07-2025 09:22 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 23,
+"AdressId" : 18,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - f71b883a-fb46-43bc-9d9d-bf822a59eae0
+
+Date Time: 11-07-2025 10:58 AM
+Module Name: /api/user/authenticate
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rBIOEcKe9T8vfkWtTp6wxg9cI7JYcYLVbHQ5r_5mdznl5UkxRuGX5tH5u-PGhIBnaMWgrRndpfDnIxz0UEGED6rTePOOBwNruq8o6f_weK1KGQefhzP0MIKvdg9ghQBOVcpz6oTte8jfYLLOkcHWAJOjTW8e8AMLOtzUZELEyKK2ozBJFSINLQkzncPqg1OJ22QZMyJy-cRodJYqZ9olKnhT_0r51mQrFwp1fidQPT1LKU674g-AyXN-4Hr1K1kZ9OndVrWLmF7YUZugIgovknNJXH0Nn5ua9XoXpNarqDShvx5TRiA7WlHzH0dKS18LcQUGtCsIy953RAl4zc8OMnsNkz3NSoraGnJ1Jn1zyUJlWHUcO7tpReuGLBU0A6T6c-doptdv51SMcnNhOan3kcNJpOA6WsppWFiz2gVx3dYzni_KAOnfKAHnNVndx1JWZco7WbYeTXCUZBGrP5KEHv4srWe05ZmBv8weq3a5uxTVEOrV-FUv3IcfhDpiqVy_Ozb9CKmR3jfxDj_XbeQnTf6GXiv5ornfDT0hZ4J6ZkUhH2wU52Ep_n6ETwQYRHOusQ7y_nEAzQRNQkjVJjOPbs0gJw4YUrhY4ysncQ0IrJ690olO27Du5xaoO3HYoOhrEqxhwjCMet6T97tbcjLuEBVzlq8ewRmF7cXcdTFYmcIe9wCrS13YZrUp8PS6jg_w-D1_BosK-39n4ZjTO-KStZox6HQtJLroDeB_KRB5hqF9Qqje6ImT-whOQRoDQ0uHDmVXhrXl7iySR1ts3JxUG87UySRomPmVZxRHwS8oZ6XQgaQ2MS5-lN7p0nQ_mY-ayjoXutEAea3XMtVpudHgCkTA"
+Exception Details: No Exception
+
+Logid - 6fc8c56a-4c0e-4536-ab58-c082b45368d3
+
+Date Time: 11-07-2025 10:58 AM
+Module Name: /api/user/getdashboarddata
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 5bc68808-1b0f-4de3-a0ab-6d1a8e880b2c
+
+Date Time: 11-07-2025 10:59 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 3bf4d5ff-c577-46e6-b5d1-b685ad109aac
+
+Date Time: 11-07-2025 10:59 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 33ab599d-88dd-49fb-b032-9c73e0ab201b
+
+Date Time: 11-07-2025 10:59 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 748870a5-d3f5-402e-9a76-e0198760aafa
+
+Date Time: 11-07-2025 10:59 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 0c6fdbf1-0b91-4b77-aace-2a7da8184374
+
+Date Time: 11-07-2025 10:59 AM
+Module Name: /api/user/detail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "lu4tX-eANCxqrupwvRtgvaMNkeno4j2XXkpZ2ugMI4Y"
+Exception Details: No Exception
+
+Logid - 8ae5d906-2e6d-43a7-8f5c-c030e080755a
+
+Date Time: 11-07-2025 10:59 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - f45d8a33-26c7-4aec-b976-d925f1705664
+
+Date Time: 11-07-2025 10:59 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception

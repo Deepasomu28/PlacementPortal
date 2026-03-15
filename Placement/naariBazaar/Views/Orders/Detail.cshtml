@@ -1,0 +1,791 @@
+﻿@using Core.Entities
+@model OrderInfo
+@using Newtonsoft.Json;
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+
+@{
+    ViewData["Title"] = "Order Detail";
+    ViewBag.HeaderTitle = "Order Detail";
+    ViewBag.Description = "Overview of current Order";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+        <div id="addOrdersForm" class="bg-white shadow-sm rounded-xl p-6">
+
+
+            <form id="orderForm" class="space-y-6" novalidate>
+                <input type="hidden" id="editId" value="@Model.Id" />
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <!-- Customer Name -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Customer Name <span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtCustomerName"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.CustomerName"
+                               placeholder="Enter Customer Name"
+                               data-validation-required="true"
+                               data-validation-required-message="Please enter customer name." />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden"></div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1"> Order Date <span class="text-red-600">*</span></label>
+                        <input type="date"
+                               id="txtOrderDate"
+                               max="@DateTime.Now.ToString("yyyy-MM-dd")"
+                               class=" field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               data-validation-required="true"
+                               value="@(Model.OrderDate.ToString("yyyy-MM-dd") != "0001-01-01" ? Model.OrderDate.ToString("yyyy-MM-dd"):"")" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please select order date.</div>
+                    </div>
+                    @* <div class="text-start" > *@
+                    @*     <label class="block text-sm font-medium text-gray-700 mb-1">Prescription Status </label> *@
+
+                    @*     <select id="txtpresstatus" class="form-input"> *@
+                    @*         <option value="">Select Prescription Status </option> *@
+                    @*         <option value="Verified">Verified</option> *@
+                    @*         <option value="PendingReview">Pending Review</option> *@
+                    @*         <option value="Dispensed">Dispensed</option> *@
+                    @*     </select> *@
+                    @*     <div class="text-red-600 text-sm mt-1" id="divprescriptionStatus" style="display:none;">Please select prescription status.</div> *@
+                    @* </div> *@
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number <span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtPhoneNumber"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.PhoneNumber"
+                               placeholder="Enter Phone Number"
+                               data-validation-required="true"
+                               data-validation-required-message="Please enter phone number." />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden"></div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">AddressLine1<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtAddressLine1"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.AddressLine1"
+                               placeholder="Enter AddressLine1"
+                               data-validation-required="true"
+                               data-validation-required-message="Please enter addressline1." />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden"></div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">AddressLine2 </label>
+                        <input type="text"
+                               id="txtAddressLine2"
+                               class=" field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.AddressLine2"
+                               placeholder="Enter AddressLine2" />
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">City <span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtCity"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.City"
+                               placeholder="Enter City"
+                               data-validation-required="true"
+                               data-validation-required-message="Please enter city." />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden"></div>
+                    </div>
+
+
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Country<span class="text-red-600">*</span></label>
+                        <select id="ddlcountry"
+                                class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+                            <option value="">Select Country</option>
+                            @foreach (var country in (IEnumerable<SelectListItem>)ViewBag.Countries)
+                            {
+                                <option value="@country.Value">@country.Text</option>
+                            }
+                        </select>
+                        <div id="divcountry" class="text-red-600 text-sm mt-1 hidden">Please select country.</div>
+                    </div>
+
+                    <div id="stateSection" class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">State<span class="text-red-600">*</span></label>
+                        <select id="ddlstate"
+                                class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none">
+                            <option value="">Select State</option>
+                        </select>
+                        <div id="divstate" class="text-red-600 text-sm mt-1 hidden">Please select state.</div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Zip Code <span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtZipCode"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.ZipCode"
+                               placeholder="Enter Zip Code"
+                               data-validation-required="true"
+                               data-validation-required-message="Please enter zip code." />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden"></div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Total Amount</label>
+                        <input type="number"
+                               id="txtTotalamount"
+                               class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none bg-gray-100"
+                               value="@((Model.TotalAmount == 0) ? "" : Model.TotalAmount)"
+                               placeholder="Total Amount"
+                               readonly />
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Payment Type<span class="text-red-600">*</span></label>
+                        <select id="ddlpaymentType" class="form-input" required>
+                            <option value="">Select Type</option>
+                            <option value="Gpay">Gpay</option>
+                            <option value="Cash">Cash</option>
+                            <option value="Paytm">Paytm</option>
+                        </select>
+                        <div id="divpaymenttype" class="text-red-600 text-sm mt-1 hidden">Please select payment type.</div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Payment Status <span class="text-red-600">*</span></label>
+                        <select id="ddlpaymentStatus" class="form-input" required>
+                            <option value="">Select Status</option>
+                            <option value="Paid">Paid</option>
+                            <option value="Pending">Pending</option>
+                        </select>
+                        <div id="divpaymentStatus" class="text-red-600 text-sm mt-1 hidden">Please payment status .</div>
+                    </div>
+                    @* <div class="text-start"> *@
+                    @*     <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Type<span class="text-red-600">*</span></label> *@
+                    @*     <select id="ddldeliveryType" class="form-input" required> *@
+                    @*         <option value="">Select Type</option> *@
+                    @*         <option value="HomeDelivery">Home Delivery</option> *@
+                    @*         <option value="Offline">Offline</option> *@
+                    @*     </select> *@
+                    @*     <div id="divdeliverytype" class="text-red-600 text-sm mt-1 hidden">Please select delivery type.</div> *@
+                    @* </div> *@
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Status <span class="text-red-600">*</span></label>
+                        <select id="ddldeliveryStatus" class="form-input">
+                            <option value="">Select Status</option>
+                            <option value="Delivered">Delivered</option>
+                            <option value="Pending">Pending</option>
+                            <option value="Cancelled">Cancelled</option>
+                        </select>
+                        <div id="divdeliveryStatus" class="text-red-600 text-sm mt-1 hidden">Please delivery status .</div>
+                    </div>
+                    @* <div> *@
+                    @*     <label class="block text-sm font-medium text-gray-700 mb-1">Upload Prescription</label> *@
+                    @*     <input type="file" id="txtprescription" class="form-input" /> *@
+                    @* </div> *@
+                    <div id="homeDeliveryFields" class="hidden md:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-4">
+                        @* <div> *@
+                        @*     <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Date</label> *@
+                        @*     <input type="date" id="deliveryDate"  *@
+                        @*         value="@(Model.DeliveryDate.ToString("yyyy-MM-dd") != "0001-01-01" ? Model.DeliveryDate.ToString("yyyy-MM-dd"):"")"  *@
+                        @*         class="form-input" /> *@
+                        @* </div> *@
+                        @* <div> *@
+                        @*     <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Person</label> *@
+                        @*     <input type="text" *@
+                        @*            id="deliveryperson" *@
+                        @*            class="w-full  border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none" *@
+                        @*            value="@Model.DeliveryPerson" *@
+                        @*            placeholder="Enter DeliveryPerson Name" *@
+                        @*           /> *@
+
+                        @* </div> *@
+                        @* <div> *@
+                        @*     <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Proof</label> *@
+                        @*     <input type="file" id="deliveryProof" class="form-input" /> *@
+                        @* </div> *@
+                    </div>
+                </div>
+                <div class="bg-white p-6 rounded-lg shadow-md">
+                    <h2 class="text-lg font-semibold mb-4">Order Items</h2>
+
+                    <!-- Add Item Button -->
+                    <button type="button" id="btnAddItem" class="bg-blue-600 text-white px-4 py-2 rounded-md mb-4 hover:bg-blue-700">
+                        + Add Item
+                    </button>
+
+                    <!-- Item List Table -->
+                    <div class="bg-white shadow-md rounded-lg p-4">
+                        <h3 class="text-lg font-semibold mb-3">Item List</h3>
+                        <table class="w-full border-collapse border border-gray-300 text-sm">
+                            <thead class="bg-gray-100">
+                                <tr>
+                                    <th class="border p-2 text-left">Product Name</th>
+                                    <th class="border p-2 text-left">UOM</th>
+                                    <th class="border p-2 text-right">Qty</th>
+                                    <th class="border p-2 text-right">Price</th>
+                                    <th class="border p-2 text-right">Discount (%)</th>
+                                    <th class="border p-2 text-right">GST (%)</th>
+                                    <th class="border p-2 text-center">Actions</th>
+                                </tr>
+                            </thead>
+                            <tbody id="itemList">
+                                <tr id="noDataRow">
+                                    <td colspan="8" class="text-center text-gray-500 p-3">No items added yet.</td>
+                                </tr>
+                            </tbody>
+                            <tfoot class="bg-gray-50 font-semibold">
+                                <tr>
+                                    <td colspan="6" class="p-3 text-right">Grand Total:</td>
+                                    <td id="grandTotal" class="p-3 text-left text-green-700">₹0.00</td>
+                                    <td></td>
+                                </tr>
+                            </tfoot>
+                        </table>
+                    </div>
+
+                </div>
+
+                <!-- Modal Popup -->
+                <!-- Buttons -->
+                <div class="flex justify-end space-x-4 pt-6 border-t">
+                    <!-- Save as Draft (IsConfirm = 0) -->
+                    @if (Model.IsConfirm == 0 )
+{                 <button type="button"
+                        id="btnSaveDraft"
+                            class="w-36 px-4 py-2 bg-gray-500 text-white rounded-md hover:bg-gray-600"
+                            onclick="OrdersSave('field-validator','error-messages',event,@Model.Id, 0)">
+                        Save as Draft
+                    </button>
+}
+    @if (Model.IsConfirm != 2)
+    {
+
+                            <button type="button"
+                                id="btnConfirm"
+                                class="w-38 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700"
+                                onclick="OrdersSave('field-validator','error-messages',event,@Model.Id, 1)">
+                            Confirm Order
+                        </button> 
+                    }
+                    @if(Model.Id!=0)
+                    {
+    @if (Model.IsConfirm != 1)
+    {
+                    <!-- Cancel Order (IsConfirm = 2) -->
+                    <button type="button"
+                            id="btnCancelOrder"
+                            class="w-36 px-4 py-2 bg-red-600 text-white rounded-md hover:bg-red-700"
+                            onclick="OrdersSave('field-validator','error-messages',event,@Model.Id, 2)">
+                        Cancel Order
+                    </button>
+    }
+                    <button type="button"
+                            class="w-46 px-4 py-2 bg-green-600 text-white rounded-md hover:bg-green-700"
+                            onclick="downloadOrderReceipt(@Model.Id)">
+                        Download as Receipt
+                    </button>
+                    }
+                    <button type="button"
+                            id="cancelFormBtn"
+                            class="w-32 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-100"
+                            onclick="window.location.href = baseURLPath + '/orders/list?from=detail';">
+                        Cancel
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+<div id="itemModal" class="hidden fixed inset-0 bg-gray-900 bg-opacity-50 items-center justify-center z-50">
+    <div class="modal-content bg-white rounded-lg shadow-lg w-full max-w-lg p-6 relative">
+
+        <!-- Close Button -->
+        <button type="button" id="closeModal" class="absolute top-3 right-3 text-gray-500 hover:text-gray-700 text-2xl font-bold">&times;</button>
+
+        <h2 class="text-xl font-semibold mb-4" id="modalTitle">Add Item</h2>
+
+        <div class="space-y-4">
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Product Name <span class="text-red-600">*</span></label>
+                <textarea class="w-full border border-gray-300 rounded-md p-2" id="tagproductName" placeholder="Enter product name"></textarea>
+                <div class="text-red-600 text-sm mt-1 hidden" id="divproductName">Please select product.</div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Unit Of Measurement <span class="text-red-600">*</span></label>
+                <select class="w-full border border-gray-300 rounded-md p-2" id="ddluom">
+                    <option value="">Select Type</option>
+                    <option value="Box">Box</option>
+                    <option value="Strip">Strip</option>
+                    <option value="Bottle">Bottle</option>
+                    <option value="Tablet">Tablet</option>
+                </select>
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Item Quantity <span class="text-red-600">*</span></label>
+                <input type="number" class="item-validator w-full border border-gray-300 rounded-md p-2" id="txtitemquantity" placeholder="Enter quantity" 
+                       data-validation-required="true" 
+                       data-validation-numeric="true"
+                       data-validation-between="true"
+                       data-min="0"
+                       data-max="99999999"
+                       onkeypress="return AllowNumericOnly(event);" />
+                <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter item quantity.</div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Price <span class="text-red-600">*</span></label>
+                <input type="number" class="item-validator w-full border border-gray-300 rounded-md p-2" id="txtprice" placeholder="Enter price" 
+                       data-validation-required="true"
+                       data-validation-numeric="true"
+                       data-validation-between="true"
+                       data-min="0"
+                       data-max="99999999"
+                       onkeypress="return AllowNumericOnly(event);" />
+                <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter price.</div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Discount (%)</label>
+                <input type="number" class="item-validator w-full border border-gray-300 rounded-md p-2" id="txtdiscount" placeholder="Enter discount percentage" 
+                       data-validation-numeric="true"
+                       data-validation-between="true"
+                       data-min="0"
+                       data-max="100"
+                       onkeypress="return AllowNumericOnly(event);" />
+                <div class="error-messages text-red-600 text-sm mt-1 hidden"></div>
+            </div>
+
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">GST (%)</label>
+                <input type="number" class="item-validator w-full border border-gray-300 rounded-md p-2" id="txtgst" placeholder="Enter GST percentage" 
+                       data-validation-numeric="true"
+                       data-validation-between="true"
+                       data-min="0"
+                       data-max="99999999"
+                       onkeypress="return AllowNumericOnly(event);" />
+                <div class="error-messages text-red-600 text-sm mt-1 hidden"></div>
+            </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex justify-end mt-6 space-x-3">
+            <button type="button" id="btnCancel" class="bg-gray-300 text-gray-700 px-4 py-2 rounded-md hover:bg-gray-400">Cancel</button>
+            <button type="button" id="btnSaveItem" class="bg-green-600 text-white px-4 py-2 rounded-md hover:bg-green-700">Save</button>
+        </div>
+    </div>
+</div>
+
+<script src="~/customscripts/validation.js"></script>
+<link href="~/js/tagify/tagify.min.css" rel="stylesheet" />
+<script src="~/js/tagify/jquery.tagify.min.js"></script>
+<script src="~/customscripts/customtagify.js"></script>
+<script src="~/customscripts/common.js"></script>
+<script src="~/customscripts/Orders.js"></script>
+
+<script>
+                $(document).ready(function () {
+                      
+        function safeNumber(val, defaultValue = 0) {
+            const n = Number(val);
+            return Number.isFinite(n) ? n : defaultValue;
+        }
+
+                    if (@Model.Id > 0) {
+                        $("#txtpresstatus").val("@Model.PrescriptionStatus");
+                        $("#ddlstate").val("@Model.State");
+                        $("#ddlcountry").val("@Model.Country");
+                        $("#ddlpaymentType").val("@Model.PaymentMethod");
+                        $("#ddlpaymentStatus").val("@Model.PaymentStatus");
+                        $("#ddldeliveryType").val("@Model.DeliveryType");
+                        $("#ddldeliveryStatus").val("@Model.DeliveryStatus");
+                    }
+
+                       let ProductList = @Html.Raw(Json.Serialize(Model.ProductList ?? new List<StockInfo>()));
+                              const productStockMap = {};
+    ProductList.forEach(p => {
+        productStockMap[p.productId] = {
+            qty: safeNumber(p.totalQuantity),
+            price: safeNumber(p.retailPrice)
+        };
+    });
+
+                let productListMapped = ProductList.map(x => ({
+                    id: x.productId || x.Id,
+                    value: x.productName
+                }));
+
+                // ✅ Initialize Tagify for Product Name
+            var productTagInput = document.querySelector("#tagproductName");
+            var tagifyProduct = new Tagify(productTagInput, {
+                whitelist: productListMapped, // from your earlier JSON-mapped variable
+                enforceWhitelist: true,
+                dropdown: {
+                    enabled: 0,         // show suggestions on focus
+                    maxItems: 10,
+                    classname: "tagify-dropdown",
+                    searchKeys: ["value"]
+                }
+            });
+
+
+    /* ---------------- QUANTITY VALIDATION & AUTO PRICE CALC ---------------- */
+    $("#txtitemquantity").on("input", function () {
+        const qtyEntered = safeNumber($(this).val());
+        const productTag = tagifyProduct.value.length > 0 ? tagifyProduct.value[0] : null;
+
+        if (!productTag) return;
+
+        const productId = parseInt(productTag.id);
+        const stockInfo = productStockMap[productId];
+
+        if (!stockInfo) return;
+
+        if (qtyEntered > stockInfo.qty) {
+            Swal.fire({
+                icon: "warning",
+                title: "Low Stock",
+                text: `Only ${stockInfo.qty} quantity available in stock`
+            });
+
+            $(this).val(stockInfo.qty);
+            $("#txtprice").val((stockInfo.qty * stockInfo.price).toFixed(2));
+            return;
+        }
+
+        $("#txtprice").val((qtyEntered * stockInfo.price).toFixed(2));
+    });
+
+
+                    $("#ddldeliveryType").on("change", function () {
+                        let selectedValue = $(this).val();
+                        if (selectedValue === "HomeDelivery") {
+                            $("#homeDeliveryFields").removeClass("hidden");
+                        } else {
+                            $("#homeDeliveryFields").addClass("hidden");
+                            $("#deliveryDate").val("");
+                            $("#deliveryPerson").val("");
+                            $("#deliveryProof").val("");
+                        }
+                    });
+
+
+                var countryStates = @Html.Raw(JsonConvert.SerializeObject(ViewBag.CountryStates));
+
+                       function updateStates(selectedCountry) {
+                           var stateDropdown = $('#ddlstate');
+
+                           stateDropdown.empty();
+                           stateDropdown.append('<option value="">Select State</option>');
+
+                           if (selectedCountry && countryStates[selectedCountry]) {
+                               countryStates[selectedCountry].forEach(function (state) {
+                                   stateDropdown.append('<option value="' + state + '">' + state + '</option>');
+                               });
+
+                           }
+                       }
+
+                       // On country change
+                       $('#ddlcountry').change(function () {
+                           updateStates($(this).val());
+                       });
+
+                       // Edit mode: preselect state
+    @if (!string.IsNullOrEmpty(Model.Country))
+    {
+        <text>
+                                       updateStates('@Model.Country');
+                                       $('#ddlstate').val('@Model.State');
+        </text>
+    }
+
+            var ConfirmStatus = @Model.IsConfirm; // 0 = draft, 1 = confirmed, 2 = cancelled
+
+            function mapConfirmToDeliveryStatus(isConfirm) {
+                switch (isConfirm) {
+                    case 0: return "Pending";    // draft
+                    case 1: return "Delivered";  // confirmed
+                    case 2: return "Cancelled";  // cancelled
+                    default: return "";
+                }
+            }
+
+            // ✅ Set DeliveryStatus dropdown based on ConfirmStatus on page load
+            var initDeliveryStatus = mapConfirmToDeliveryStatus(ConfirmStatus);
+            if (initDeliveryStatus) {
+                $("#ddldeliveryStatus").val(initDeliveryStatus);
+            }
+
+            // ✅ Disable buttons based on ConfirmStatus
+            if (ConfirmStatus === 1) {
+                $("#btnConfirm").prop("disabled", true).addClass("opacity-50 cursor-not-allowed");
+            } else if (ConfirmStatus === 2) {
+                $("#btnCancelOrder").prop("disabled", true).addClass("opacity-50 cursor-not-allowed");
+            }
+
+
+              let editIndex = -1;
+
+              const modal = document.getElementById("itemModal");
+              const btnAddItem = document.getElementById("btnAddItem");
+              const btnCancel = document.getElementById("btnCancel");
+              const btnSaveItem = document.getElementById("btnSaveItem");
+              const closeModal = document.getElementById("closeModal");
+              const itemList = document.getElementById("itemList");
+              const noDataRow = document.getElementById("noDataRow");
+              const modalTitle = document.getElementById("modalTitle");
+
+            // 🔹 Preload items from Model.Items (JSON from DB)
+    @* Ensure Model.ItemsJson / Items is deserialized to list on server; here assuming Model.ItemsJson is string or Model.Items is collection *@
+    @if (Model.Items != null && Model.Items.Any())
+    {
+        <text>
+                        window.orderItems = @Html.Raw(JsonConvert.SerializeObject(Model.Items));
+        </text>
+    }
+
+           // ✅ Calculate and update Grand Total
+              function calculateGrandTotal() {
+        let grandTotal = 0;
+
+        (window.orderItems || []).forEach(item => {
+            const qty = safeNumber(item.Quantity);
+            const price = safeNumber(item.Price);
+            const discount = safeNumber(item.Discount);
+            const gst = safeNumber(item.GST);
+
+            const baseAmount = qty * price;
+            const discountAmount = (baseAmount * discount) / 100;
+            const gstAmount = ((baseAmount - discountAmount) * gst) / 100;
+            const totalItemAmount = baseAmount - discountAmount + gstAmount;
+
+            item.GrandTotal = totalItemAmount;
+            grandTotal += safeNumber(totalItemAmount);
+        });
+
+        if (!Number.isFinite(grandTotal)) {
+            grandTotal = 0;
+        }
+
+        $("#grandTotal").text(`₹${grandTotal.toFixed(2)}`);
+        $("#txtTotalamount").val(grandTotal.toFixed(2));
+        }
+
+
+    function getProductName(productId) {
+                const id = parseInt(productId);
+                const p = productListMapped.find(x => parseInt(x.id) === id);
+                return p ? p.value : ("#" + id);
+            }
+
+              // ✅ Render item list
+              function renderItems() {
+              itemList.innerHTML = "";
+                if (!window.orderItems || window.orderItems.length === 0) {
+                noDataRow.classList.remove("hidden");
+                itemList.appendChild(noDataRow);
+                $("#grandTotal").text("₹0.00");
+                $("#txtTotalamount").val("0.00");
+                $("#btnConfirm").hide(); // Hide Confirm Button
+                return;
+              } else {
+                 $("#btnConfirm").show(); // Show Confirm Button
+              }
+
+              noDataRow.classList.add("hidden");
+
+                window.orderItems.forEach((item, index) => {
+                    const row = document.createElement("tr");
+
+                     const qty = safeNumber(item.Quantity);
+                     const price = safeNumber(item.Price);
+                     const discount = safeNumber(item.Discount);
+                     const gst = safeNumber(item.GST);
+
+                     const baseAmount = qty * price;
+                     const discountAmount = (baseAmount * discount) / 100;
+                     const gstAmount = ((baseAmount - discountAmount) * gst) / 100;
+                     const GrandTotal = baseAmount - discountAmount + gstAmount;
+    
+
+                row.innerHTML = `
+                        <td class="border p-2">${getProductName(item.ProductId)}</td>
+                    <td class="border p-2">${item.Unit}</td>
+                    <td class="border p-2 text-right">${item.Quantity}</td>
+                    <td class="border p-2 text-right">${Number(item.Price).toFixed(2)}</td>
+                    <td class="border p-2 text-right">${item.Discount}</td>
+                    <td class="border p-2 text-right">${item.GST}</td>
+                  <td class="border p-2 text-center">
+                    <button type="button" class="text-blue-600 hover:underline" onclick="editItem(${index})">Edit</button> |
+                    <button type="button" class="text-red-600 hover:underline" onclick="deleteItem(${index})">Delete</button>
+                  </td>`;
+
+                itemList.appendChild(row);
+              });
+
+              // ✅ Update total after rendering
+              calculateGrandTotal();
+            }
+
+
+    // initial render if items exist
+            if (window.orderItems && window.orderItems.length > 0) {
+                renderItems();
+            } else {
+                 $("#btnConfirm").hide(); // Ensure hidden on load if empty
+            }
+
+              // ✅ Show modal
+              btnAddItem.addEventListener("click", (e) => {
+                e.preventDefault();
+                clearForm();
+                editIndex = -1;
+                modalTitle.textContent = "Add Item";
+                modal.classList.remove("hidden");
+                modal.classList.add("flex");
+              });
+
+              // ✅ Close modal
+             const closePopup = () => {
+              modal.classList.add("hidden");
+              modal.classList.remove("flex");
+            };
+
+              closeModal.addEventListener("click", closePopup);
+              btnCancel.addEventListener("click", closePopup);
+             modal.addEventListener("mousedown", (e) => {
+              // Only close if clicking directly on the semi-transparent backdrop
+              if (e.target.id === "itemModal") closePopup();
+            });
+
+
+              // ✅ Save or Update
+              btnSaveItem.addEventListener("click", () => {
+                const productTag = tagifyProduct.value.length > 0 ? tagifyProduct.value[0] : null;
+                const productId = productTag ? parseInt(productTag.id) : 0;
+                const uom = $("#ddluom").val();
+                const qty = $("#txtitemquantity").val().trim();
+                const price = $("#txtprice").val().trim();
+                const discount = $("#txtdiscount").val().trim() || 0;
+                const gst = $("#txtgst").val().trim() || 0;
+
+    let valid = true;
+                if (!productId) {
+                    $("#divproductName").removeClass("hidden");
+                    valid = false;
+                } else {
+                    $("#divproductName").addClass("hidden");
+                }
+                if (!uom) {
+                    $("#divuom").removeClass("hidden");
+                    valid = false;
+                } else {
+                    $("#divuom").addClass("hidden");
+                }
+
+                if (!qty || !price) {
+                    Swal.fire("Error", "Please fill all required fields (Qty, Price).", "error");
+                    return;
+                }
+                if (discount < 0 || discount > 100)
+                {
+                    Swal.fire("Error", "Discount must be between 0 and 100%.", "error");
+                    return;
+                }
+
+                if (!valid) return;
+
+                    const qtyNum = safeNumber(qty);
+                    const priceNum = safeNumber(price);
+                    const discountNum = safeNumber(discount);
+                    const gstNum = safeNumber(gst);
+
+                    const baseAmount = qtyNum * priceNum;
+                    const discountAmount = (baseAmount * discountNum) / 100;
+                    const gstAmount = ((baseAmount - discountAmount) * gstNum) / 100;
+                    const grandTotal = baseAmount - discountAmount + gstAmount;
+
+                    const item = {
+                        ProductId: productId,
+                        Unit: uom,
+                        Quantity: qtyNum,
+                        Price: priceNum,
+                        Discount: discountNum,
+                        GST: gstNum,
+                        GrandTotal: safeNumber(grandTotal)
+                    };
+
+
+                if (!window.orderItems) window.orderItems = [];
+                if (editIndex === -1) {
+                  window.orderItems.push(item);
+                } else {
+                  window.orderItems[editIndex] = item;
+                }
+
+                renderItems();
+                closePopup();
+              });
+
+             window.editItem = (index) => {
+              const item = window.orderItems[index];
+              editIndex = index;
+              modalTitle.textContent = "Edit Item";
+
+              // ✅ Use Tagify API to set the value correctly:
+              tagifyProduct.removeAllTags();
+
+    const prod = productListMapped.find(x => parseInt(x.id) === parseInt(item.ProductId));
+                if (prod) {
+                    tagifyProduct.addTags([{ id: prod.id, value: prod.value }]);
+                }
+
+              $("#ddluom").val(item.Unit);
+                $("#txtitemquantity").val(item.Quantity);
+                $("#txtprice").val(item.Price);
+                $("#txtdiscount").val(item.Discount);
+                $("#txtgst").val(item.GST);
+
+
+              modal.classList.remove("hidden");
+              modal.classList.add("flex");
+            };
+
+            // ✅ Delete item with SweetAlert confirmation
+            window.deleteItem = async (index) => {
+              const result = await Swal.fire({
+                title: "Are you sure you want to delete the selected order item?",
+                icon: "warning",
+                showCancelButton: true,
+                confirmButtonText: "Yes",
+                cancelButtonText: "No",
+              });
+
+            if (result.isConfirmed) {
+              window.orderItems.splice(index, 1);
+              renderItems();
+              calculateGrandTotal(); // ✅ update after delete
+              Swal.fire("Deleted!", "The item has been deleted successfully.", "success");
+            }
+            };
+
+
+              // ✅ Clear form
+              function clearForm() {
+                tagifyProduct.removeAllTags();
+                $("#ddluom").val("");
+                $("#txtitemquantity").val("");
+                $("#txtprice").val("");
+                $("#txtdiscount").val("");
+                $("#txtgst").val("");
+                $("#divproductName, #divuom").addClass("hidden");
+              }
+                     });
+</script>

@@ -1,0 +1,17 @@
+﻿@model string
+<div class="pageSelect">
+    <select id="displayRecordsPerPage" placeholder="Display"
+            onchange="setDisplayPerPage(@Model);">
+        @* <option value="2">2</option> *@
+        <option value="10" selected>10</option>
+        <option value="20">20</option>
+        <option value="50">50</option>
+    </select>
+</div>
+
+<div aria-label="Page-navigation" class="pagination-page light-theme simple-pagination" id="divPagerList">
+
+</div>
+
+@*       <div class="pagination-page" ></div> *@
+

@@ -1,0 +1,162 @@
+﻿@using Core.Entities;
+@using Core.Models
+@model FilterParamInfo
+@inject naariBazaar.Helper.SessionManager sessionData
+@using Newtonsoft.Json
+@{
+    ViewData["Title"] = "Discount Management";
+    ViewBag.HeaderTitle = "Discount Management";
+    ViewBag.Description = "Overview of current Discounts";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    var from = Context.Request.Query["from"].ToString();
+    var isFromDetail = string.Equals(from, "detail", StringComparison.OrdinalIgnoreCase);
+    var permissionJson = sessionData.PermissionList ?? "[]";
+    var permissions = JsonConvert.DeserializeObject<List<dynamic>>(permissionJson);
+
+    var orderPermission = permissions
+        .FirstOrDefault(p => p.Module != null && p.Module.ToString() == "Discounts");
+    bool canAdd = orderPermission != null && orderPermission.Add == true;
+
+}
+
+<div class="p-6">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+
+        <div id="discountListSection" class="overflow-x-auto">
+
+            <!-- Search + Add Button -->
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 gap-4">
+                <!-- Search Bar -->
+                <div class="flex items-center">
+                    <div class="relative w-full md:w-60">
+                        <input id="searchInput"
+                               type="text"
+                               placeholder="Search"
+                               class="w-full border rounded-l focus:outline-none focus:ring-2 focus:ring-indigo-400 pr-12 h-10 px-3"
+                               value="@Model.SearchKey" />
+
+                        <!-- Clear button inside input -->
+                        <button id="clearSearchBtn"
+                                type="button"
+                                onclick="onClearSearch()"
+                                class="absolute right-2 top-1/2 transform -translate-y-1/2 flex items-center justify-center
+                                text-red-500 hover:text-red-700 hidden h-8 w-8 rounded-full">
+                            <i class="fas fa-times text-lg pointer-events-none"></i>
+                        </button>
+                    </div>
+
+                    <!-- Search Button -->
+                    <button id="SearchFields"
+                            class="h-10 px-4 bg-indigo-600 text-white rounded-r hover:bg-indigo-700 flex items-center shrink-0 ml-[-1px]">
+                         <i class="fas fa-search mr-1"></i> 
+                     </button>
+                    <input type="date"
+                           id="txtFilterStartDate"
+                           max="9999-12-31"
+                           class="border rounded-md h-10 px-4  ml-3 focus:ring-2 focus:ring-indigo-400 focus:outline-none" />
+                    <input type="date"
+                           id="txtFilterEndDate"
+                           max="9999-12-31"
+                           class="border rounded-md h-10 px-4  ml-3 focus:ring-2 focus:ring-indigo-400 focus:outline-none" />
+                    <select id="ddnFilterStatus"
+                            class="border rounded-md h-10 px-4 ml-3 focus:ring-2 focus:ring-indigo-400 focus:outline-none">
+                        <option value="">Filter by status</option>
+                        <option value="Active">Active</option>
+                        <option value="Inactive">Inactive</option>
+                    </select>
+                </div>
+
+        <!-- Add Discount Button -->
+        <div class="flex justify-end w-full md:w-auto">
+             @if (canAdd){
+            <button id="AddDiscountBtn"
+                    class="px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 transition-colors duration-200 flex items-center"
+                    type="button"
+                            onclick="window.location.href=baseURLPath+'/discount/detail'">
+                <i class="fas fa-plus mr-2"></i> Add New
+            </button>
+             }
+        </div>
+    </div>
+
+    <!-- Discount Table -->
+    <table class="min-w-full divide-y divide-gray-200">
+        <thead class="bg-indigo-100 font-bold text-gray-800">
+            <tr>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider" style="display:none;">Id</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="DiscountName">Discount Name<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        @* <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="DiscountCode">Discount Code<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th> *@
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="DiscountType">Discount Type<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="StartDate">Start Date<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="EndDate">End Date<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="DiscountAmount">Discount Amount<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="DiscountFor">Discount For<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable">Status<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider">Actions</th>
+            </tr>
+        </thead>
+        <tbody id="tblPageList" class="bg-white divide-y divide-gray-200">
+            @* @await Html.PartialAsync("~/Views/Discount/_List.cshtml", Model.ItemList) *@
+                   
+                    @if (!isFromDetail)
+                    {
+                        @await Html.PartialAsync("~/Views/Discount/_List.cshtml", Model.ItemList)
+                    }
+                    else
+                    {
+                        @* Coming from detail: JS will fill this via filterDiscountList, so keep empty *@
+                    }
+        </tbody>
+    </table>
+
+    <!-- Pagination -->
+    <div class="flex justify-between items-center flex-wrap gap-2 mt-4">
+        @await Html.PartialAsync("~/Views/Shared/_displayOption.cshtml", "filterDiscountList")
+    </div>
+</div>
+</div>
+</div>
+
+<!-- Scripts -->
+<script src="~/customscripts/discount.js"></script>
+
+@* <script type="text/javascript">
+    $(document).ready(function () {
+        currentSortBy = '@Model.SortBy';
+        currentSortOrder = '@Model.SortOrder';
+        currentSearchKey = '@Model.SearchKey';
+
+        initializeDiscountDataTable();
+        loadPagerList(@Model.TotalCount, @Model.PageNo, filterDiscountList);
+
+        $("#SearchFields").on("click", function () {
+            handleDiscountSearch();
+        });
+
+        $("#searchInput").on("input", function () {
+            const searchValue = $(this).val().trim();
+            if (searchValue === "") {
+                $("#clearSearchBtn").addClass("hidden");
+                currentSearchKey = "";
+                filterDiscountList(1);
+            } else {
+                $("#clearSearchBtn").removeClass("hidden");
+            }
+        });
+
+        $("#clearSearchBtn").on("click", function () {
+            $("#searchInput").val("");
+            $(this).addClass("hidden");
+            currentSearchKey = "";
+            filterDiscountList(1);
+        });
+
+           //  Combined filter handler for StartDate, EndDate, and Status
+    $("#txtFilterStartDate, #txtFilterEndDate, #ddnFilterStatus").on("change", function () {
+        filterDiscountList(1);
+    });
+
+    });
+</script>
+ *@

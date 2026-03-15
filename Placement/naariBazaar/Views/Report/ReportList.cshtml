@@ -1,0 +1,283 @@
+﻿@model Core.Entities.ReportInfo
+@using Newtonsoft.Json;
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+@{
+    ViewData["Title"] = "Report View";
+    ViewBag.HeaderTitle = "Report View";
+    ViewBag.Description = "Overview of current report";
+}
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+<div class="p-6">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+
+        <div id="ReportListContainer" class="mt-6">
+            <button id="btnBack" class="mr-4 mb-5 text-gray-700 hover:text-blue-600 transition duration-200" onclick="window.location.href = baseURLPath+'/report'">
+                    <i class="fas fa-arrow-left text-lg mr-1"></i> Back
+                </button>
+        <div class="flex justify-between items-center mb-4 border-b pb-2">
+             
+            <h3 class="text-xl font-semibold text-gray-800 flex items-center">
+                 
+                <span id="previewIcon" class="report-icon mr-2">
+                    @(
+                                    Model?.Summary?.ReportType switch
+                                    {
+                                        "InventoryReport" => Html.Raw("<i class='fas fa-box'></i>"),
+                                        "ProductsReport" => Html.Raw("<i class='fas fa-pills'></i>"),
+                                        "OrdersReport" => Html.Raw("<i class='fas fa-shopping-cart'></i>"),
+                                        "ProductExpiryReport" => Html.Raw("<i class='fas fa-clock'></i>"),
+                                        "MostSellingProductsReport" => Html.Raw("<i class='fas fa-chart-line'></i>"),
+                                        "LowSellingProductsReport" => Html.Raw("<i class='fas fa-chart-line'></i>"),
+                                        _ => Html.Raw("<i class='fas fa-chart-bar'></i>")
+                                    }
+                                    )
+                </span>
+                <span id="previewTitle">
+                    @(
+                                    Model?.Summary?.ReportType switch
+                                    {
+                                        "OrdersReport" => "Orders Report",
+                                        "ProductsReport" => "Products Report",
+                                        "LowSellingProductsReport" => "Low Selling Products Report",
+                                        "MostSellingProductsReport" => "Most Selling Products Report",
+                                        "InventoryReport" => "Inventory Report",
+                                        "ProductExpiryReport" => "Product Expiry Report",
+                                        _ => "Report Preview"
+                                    }
+                                    )
+                </span>
+
+            </h3>
+            <span id="previewDetails" class="text-sm text-gray-600">
+                Generated: @DateTime.Now.ToString("dd/MM/yyyy") |
+                Date Range: @Model?.Summary?.DateRangeType
+            </span>
+        </div>
+    </div>
+
+@if (Model?.Summary?.ReportType == "OrdersReport" && Model.OrdersReport?.Any() == true)
+{
+    <!-- Orders Design -->
+    <table class="min-w-full border border-gray-700 rounded-lg shadow-sm overflow-hidden">
+        <thead class="bg-gray-200 text-gray-900 uppercase text-sm">
+            <tr>
+                <th class="px-4 py-2 text-left">Order Id</th>
+                <th class="px-4 py-2 text-left">Customer Name</th>
+                <th class="px-4 py-2 text-left">Date</th>
+                <th class="px-4 py-2 text-left">Total Amount</th>
+                <th class="px-4 py-2 text-left">Payment Status</th>
+            </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+            @foreach (var order in Model.OrdersReport)
+            {
+                <tr class="hover:bg-gray-50">
+                    <td class="px-4 py-2">@order.Id</td>
+                    <td class="px-4 py-2">@order.CustomerName</td>
+                    <td class="px-4 py-2">@order.OrderDate.ToString("dd/MM/yyyy")</td>
+                    <td class="px-4 py-2">@order.TotalAmount</td>
+                    <td class="px-4 py-2">
+                        <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full
+                            @(order.PaymentStatus == "Completed"
+                            ? "bg-green-100 text-green-800"
+                            : "bg-yellow-100 text-yellow-800")">
+                            @order.PaymentStatus
+                            </span>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else if (Model?.Summary?.ReportType == "ProductsReport" && Model.ProductsReport?.Any() == true)
+{
+    <!-- Products Report Design -->
+    <table class="min-w-full border border-gray-700 rounded-lg shadow-sm overflow-hidden">
+        <thead class="bg-gray-200 text-gray-900 uppercase text-sm">
+            <tr>
+                <th class="px-4 py-2 text-left">Product Name</th>
+                <th class="px-4 py-2 text-left">SKU</th>
+                <th class="px-4 py-2 text-left">Therapeutic Area</th>
+                <th class="px-4 py-2 text-left">Status</th>
+            </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+            @foreach (var product in Model.ProductsReport)
+            {
+                <tr>
+                    <td class="px-4 py-2">@product.ProductName</td>
+                    <td class="px-4 py-2">@product.SKU</td>
+                    <td class="px-4 py-2">@product.TherapeuticArea</td>
+                    <td class="px-4 py-2">
+                        <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full
+                            @(product.Status == "Active"
+                            ? "bg-green-100 text-green-800"
+                            : "bg-yellow-100 text-yellow-800")">
+                            @product.Status
+                        </span>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else if (Model?.Summary?.ReportType == "LowSellingProductsReport" && Model.LowSellingProductsReport?.Any() == true)
+{
+    <!-- Low Selling Products Report Design -->
+    <table class="min-w-full border border-gray-700 rounded-lg shadow-sm overflow-hidden">
+        <thead class="bg-gray-200 text-gray-900 uppercase text-sm">
+            <tr>
+                <th class="px-4 py-2 text-left">Product Name</th>
+                <th class="px-4 py-2 text-left">Category</th>
+                <th class="px-4 py-2 text-left">Units Sold</th>
+                <th class="px-4 py-2 text-left">Revenue</th>
+                <th class="px-4 py-2 text-left">Trend</th>
+            </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+            @foreach (var item in Model.LowSellingProductsReport)
+            {
+                <tr>
+                    <td class="px-4 py-2">@item.ProductName</td>
+                    <td class="px-4 py-2">@item.Category</td>
+                    <td class="px-4 py-2">@item.UnitsSold</td>
+                    <td class="px-4 py-2">@item.Revenue</td>
+                         @if (item.Trend?.ToLower() == "downward")
+                            {
+                                <td class="px-4 py-2 text-red-600">
+                                    <i class="fa-solid fa-arrow-trend-down"></i> Down
+                                </td>
+                            }
+                            else
+                            {
+                                <td class="text-gray-500">@item.Trend</td>
+                            }
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else if (Model?.Summary?.ReportType == "MostSellingProductsReport" && Model.MostSellingProductsReport?.Any() == true)
+{
+    <!-- Most Selling Products Report Design -->
+    <table class="min-w-full border border-gray-700 rounded-lg shadow-sm overflow-hidden">
+        <thead class="bg-gray-200 text-gray-900 uppercase text-sm">
+            <tr>
+                <th class="px-4 py-2 text-left">Product Name</th>
+                <th class="px-4 py-2 text-left">Category</th>
+                <th class="px-4 py-2 text-left">Units Sold</th>
+                <th class="px-4 py-2 text-left">Revenue</th>
+                <th class="px-4 py-2 text-left">Trend</th>
+            </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+            @foreach (var item in Model.MostSellingProductsReport)
+            {
+                <tr>
+                    <td class="px-4 py-2">@item.ProductName</td>
+                    <td class="px-4 py-2">@item.Category</td>
+                    <td class="px-4 py-2">@item.UnitsSold</td>
+                    <td class="px-4 py-2">@item.Revenue</td>
+                            @if (item.Trend?.ToLower() == "upward")
+                            {
+                                <td class="px-4 py-2 text-green-600">
+                                    <i class="fa-solid fa-arrow-trend-up"></i> Up
+                                </td>
+                            }
+                            else
+                            {
+                                <td class="text-gray-500">@item.Trend</td>
+                            }
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+
+else if (Model?.Summary?.ReportType == "InventoryReport" && Model.InventoryReport?.Any() == true)
+{
+    <!-- Inventory Design -->
+    <table class="min-w-full border border-gray-700 rounded-lg shadow-sm overflow-hidden">
+        <thead class="bg-gray-200 text-gray-900 uppercase text-sm">
+            <tr>
+                <th class="px-4 py-2 text-left">Product Name</th>
+                <th class="px-4 py-2 text-left">Category</th>
+                <th class="px-4 py-2 text-left">Stock</th>
+                <th class="px-4 py-2 text-left">Status</th>
+                <th class="px-4 py-2 text-left">Last Updated</th>
+            </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+            @foreach (var stock in Model.InventoryReport)
+            {
+                <tr>
+                    <td class="px-4 py-2">@stock.ProductName</td>
+                    <td class="px-4 py-2">@stock.Category</td>
+                    <td class="px-4 py-2">@stock.Quantity</td>
+                    <td class="px-4 py-2">
+                        <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full 
+                         @(stock.Status == "Active"
+                          ? "bg-green-100 text-green-800" 
+                          : stock.Status == "Expiring Soon"
+                          ? "bg-yellow-100 text-yellow-800" 
+                          : "bg-red-100 text-red-800")"> 
+                          @stock.Status 
+                         </span>
+                    </td>
+                    <td class="px-4 py-2">@stock.LastUpdated</td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else if (Model?.Summary?.ReportType == "ProductExpiryReport" && Model.ProductExpiryReport?.Any() == true)
+{
+    <!-- Product Expiry Design -->
+    <table class="min-w-full border border-gray-700 rounded-lg shadow-sm overflow-hidden">
+        <thead class="bg-gray-200 text-gray-900 uppercase text-sm">
+            <tr>
+                <th class="px-4 py-2 text-left">ProductName</th>
+                <th class="px-4 py-2 text-left">Category</th>
+                <th class="px-4 py-2 text-left">Batch</th>
+                <th class="px-4 py-2 text-left">Unit Of Measurement</th>
+                <th class="px-4 py-2 text-left">Quantity</th>
+                <th class="px-4 py-2 text-left">Way Of Sale</th>
+                <th class="px-4 py-2 text-left">Location</th>
+                <th class="px-4 py-2 text-left">Expiry Date</th>
+                <th class="px-4 py-2 text-left">Status</th>
+            </tr>
+        </thead>
+        <tbody class="divide-y divide-gray-200">
+            @foreach (var stock in Model.ProductExpiryReport)
+            {
+                <tr>
+                    <td class="px-4 py-2">@stock.ProductName</td>
+                    <td class="px-4 py-2">@stock.Category</td>
+                    <td class="px-4 py-2">@stock.BatchNumber</td>
+                    <td class="px-4 py-2">@stock.UOM</td>
+                    <td class="px-4 py-2">@stock.CurrentStock</td>
+                    <td class="px-4 py-2">@stock.WayofSale</td>
+                    <td class="px-4 py-2">@stock.Location</td>
+                    <td class="px-4 py-2">@stock.ExpiredDate</td>
+                    <td class="px-4 py-2">
+                        <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full
+                         @(stock.Status == "Active"
+                          ? "bg-green-100 text-green-800"
+                          : stock.Status == "Expiring Soon"
+                          ? "bg-yellow-100 text-yellow-800"
+                          : "bg-red-100 text-red-800")">
+                            @stock.Status
+                        </span>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+}
+else
+{
+    @await Html.PartialAsync("~/Views/Shared/_nodatafound.cshtml", 7)
+}
+</div>
+</div>

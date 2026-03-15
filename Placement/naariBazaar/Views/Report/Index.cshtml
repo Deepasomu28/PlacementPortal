@@ -1,0 +1,123 @@
+﻿@using Core.Entities;
+@using Core.Models
+@model ReportInfo
+@using Newtonsoft.Json;
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+
+@{
+    ViewData["Title"] = "Report";
+    ViewBag.HeaderTitle = "Report";
+    ViewBag.Description = "Report Overview ";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="p-6">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+        <div id="ReportSection" class="overflow-x-auto">
+
+                 <h3 class="text-2xl font-semibold text-gray-800">Generate Reports</h3> 
+
+             <form id="reportForm" class="space-y-6" novalidate>
+                <input type="hidden" id="editId"  />
+
+                <div class="grid grid-cols-1 md:grid-cols-4 gap-3">
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Report Type <span class="text-red-600">*</span></label>
+                <select id="ddlreportType" class="form-input" required>
+                    <option value="">Select Report Type</option>
+                            <option value="InventoryReport">Inventory Report</option>
+                            <option value="ProductsReport">Products Report</option>
+                            <option value="OrdersReport">Orders Report</option>
+                            <option value="ProductExpiryReport">Product Expiry Report</option>
+                            <option value="MostSellingProductsReport">Most Selling Product Report</option>
+                            <option value="LowSellingProductsReport">Low Selling Product Report</option>
+                </select>
+                        <div id="divreporttype" class="text-red-600 text-sm mt-1 hidden">Please select report type .</div>
+            </div>
+            <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Date Range <span class="text-red-600">*</span></label>
+                <select id="ddldateRange" class="form-input" required>
+                    <option value="">Select Date Range</option>
+                    <option value="today">Today</option>
+                    <option value="week">This Week</option>
+                    <option value="month">This Month</option>
+                    <option value="quarter">This Quarter</option>
+                    <option value="year">This Year</option>
+                    <option value="custom">Custom Range</option>
+                </select>
+                        <div id="divdateRange" class="text-red-600 text-sm mt-1 hidden">Please  select date range .</div>
+            </div>
+                    <div id="startDateContainer" class="hidden text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Start Date <span class="text-red-600">*</span></label>
+                        <input type="date" id="txtstartDate" class="field-validator form-input" data-validation-required="true"
+                               data-validation-required-message="Please enter start date."
+                              />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden"></div>
+            </div>
+                    <div id="endDateContainer" class="hidden text-start">
+                       <label class="block text-sm font-medium text-gray-700 mb-1">End Date <span class="text-red-600">*</span></label>
+                        <input type="date" id="txtendDate" class=" field-validator form-input" data-validation-required="true"
+                               data-validation-required-message="Please enter end date." 
+                              />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden"></div>
+                    </div>
+                    <div>
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Action <span class="text-red-600">*</span></label>
+                        <select id="ddlAction" class="form-input" required>
+                            <option value="">Select</option>
+                            <option value="View">View</option>
+                            <option value="Download">Download</option>  
+                        </select>
+                        <div id="divAction" class="text-red-600 text-sm mt-1 hidden">Please action type .</div>
+                    </div>
+                </div>
+                <div class="flex justify-end items-center gap-4 mt-4">
+                    <button type="button"
+                            id="cancelFormBtn"
+                            class="w-32 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-100"
+                            >
+                        Reset
+                    </button>
+
+                    <button type="button"
+                            id="btnSubmit"
+                            class="w-34 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700"
+                            onclick="GenarateReport('field-validator','error-messages',event)">
+                        Generate Report
+                    </button>
+                </div>
+                </form>
+           
+        </div>
+    </div>
+
+</div>
+<!-- Scripts -->
+<script src="~/customscripts/validation.js"></script>
+<script src="~/customscripts/common.js"></script>
+<script src="~/customscripts/Report.js"></script>
+
+<script type="text/javascript">
+    $(document).ready(function () {
+       $("#ddldateRange").on("change", function () {
+            if ($(this).val() === "custom") {
+                $("#startDateContainer, #endDateContainer").removeClass("hidden");
+            } else {
+                $("#startDateContainer, #endDateContainer").addClass("hidden");
+                $("#txtstartDate, #txtendDate").val(""); // clear dates when not custom
+            }
+        });
+
+        // Cancel button reset
+        $("#cancelFormBtn").on("click", function (e) {
+            e.preventDefault(); // stop default navigation
+
+            // Reset all form fields
+            $("#reportForm")[0].reset();
+
+            // Hide custom date fields
+            $("#startDateContainer, #endDateContainer").addClass("hidden");
+
+        });
+    });
+</script>

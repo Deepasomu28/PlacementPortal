@@ -1,0 +1,114 @@
+trigger:
+  batch: true
+  branches:
+    include:
+      - master
+
+pool:
+  vmImage: 'windows-latest'
+
+variables:
+  buildConfiguration: 'Release'
+  # IIS Site Names (Must match IIS on VM)
+  iisWebsiteName: 'pharma-port'
+  iisApiName: 'pharma-port'
+  # Physical Paths on VM
+  iisWebsitePath: 'C:\inetpub\wwwroot\VSS-Projects\pharma-port\Admin'
+  iisApiPath: 'C:\inetpub\wwwroot\VSS-Projects\pharma-port\Api'
+
+stages:
+# ----------------------------------------------------------------------------
+# STAGE 1: BUILD (Runs on Microsoft-hosted Agent)
+# ----------------------------------------------------------------------------
+- stage: Build
+  jobs:
+  - job: BuildAndPublish
+    pool:
+      vmImage: 'windows-latest'
+    steps:
+    - checkout: self
+      fetchDepth: 0 # Required for git diff to work correctly
+
+    # 1. Detect Changes
+    - task: PowerShell@2
+      name: CheckChanges
+      inputs:
+        filePath: 'PharmaConnect/Auto-deployment/scripts/check-changes.ps1'
+      displayName: 'Analyze Changed Projects'
+
+    # 2. Build & Publish API (Conditional)
+    - task: DotNetCoreCLI@2
+      displayName: 'Publish API'
+      condition: eq(variables['CheckChanges.DeployApi'], 'true')
+      inputs:
+        command: 'publish'
+        publishWebProjects: false
+        projects: 'PharmaConnect/API/API.csproj'
+        arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)/Api /p:Version=1.0.$(Build.BuildId)'
+        zipAfterPublish: false
+
+    # 3. Build & Publish Portal (Conditional)
+    - task: DotNetCoreCLI@2
+      displayName: 'Publish Portal'
+      condition: eq(variables['CheckChanges.DeployPortal'], 'true')
+      inputs:
+        command: 'publish'
+        publishWebProjects: false
+        projects: 'PharmaConnect/PharmaConnect/PharmaConnect.csproj'
+        arguments: '--configuration $(buildConfiguration) --output $(Build.ArtifactStagingDirectory)/Portal /p:Version=1.0.$(Build.BuildId)'
+        zipAfterPublish: false
+    
+    # 4. Copy Automation Scripts to Artifacts (Vital for Deployment Stage)
+    - task: CopyFiles@2
+      displayName: 'Copy Scripts'
+      inputs:
+        SourceFolder: 'PharmaConnect/Auto-deployment/scripts'
+        Contents: '**'
+        TargetFolder: '$(Build.ArtifactStagingDirectory)/scripts'
+
+    # 5. Upload Artifacts
+    - task: PublishBuildArtifacts@1
+      displayName: 'Upload Artifacts'
+      inputs:
+        PathtoPublish: '$(Build.ArtifactStagingDirectory)'
+        ArtifactName: 'drop'
+        publishLocation: 'Container'
+
+# ----------------------------------------------------------------------------
+# STAGE 2: DEPLOY (Runs on Your Azure VM via Self-Hosted Agent)
+# ----------------------------------------------------------------------------
+- stage: Deploy
+  dependsOn: Build
+  condition: succeeded()
+  jobs:
+  - job: DeployToIIS
+    displayName: 'Deploy to IIS Server'
+    pool: 'Dev-Server' # Name of the Self-Hosted Pool created in Setup
+    variables:
+      DeployApi: $[ stageDependencies.Build.BuildAndPublish.outputs['CheckChanges.DeployApi'] ]
+      DeployPortal: $[ stageDependencies.Build.BuildAndPublish.outputs['CheckChanges.DeployPortal'] ]
+    steps:
+    - download: current
+      artifact: drop
+
+    # 1. Deploy API (Conditional)
+    - task: PowerShell@2
+      displayName: 'Deploy API to IIS'
+      condition: and(succeeded(), eq(variables['DeployApi'], 'true'))
+      inputs:
+        filePath: '$(Pipeline.Workspace)/drop/scripts/deploy-iis.ps1'
+        arguments: >
+          -AppName "$(iisApiName)" 
+          -PhysicalPath "$(iisApiPath)" 
+          -ArtifactPath "$(Pipeline.Workspace)/drop/Api"
+
+    # 2. Deploy Website (Conditional)
+    - task: PowerShell@2
+      displayName: 'Deploy Website to IIS'
+      condition: and(succeeded(), eq(variables['DeployPortal'], 'true'))
+      inputs:
+        filePath: '$(Pipeline.Workspace)/drop/scripts/deploy-iis.ps1'
+        arguments: >
+          -AppName "$(iisWebsiteName)" 
+          -PhysicalPath "$(iisWebsitePath)" 
+          -ArtifactPath "$(Pipeline.Workspace)/drop/Portal"

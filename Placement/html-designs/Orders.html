@@ -1,0 +1,955 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>PharmaPort - Orders Details</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            inter: ['Inter', 'sans-serif']
+          },
+          colors: {
+            'pharma-primary': '#4f46e5',
+            'pharma-secondary': '#1f2937',
+            'pharma-accent': '#10b981',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .sidebar {
+      background-image: linear-gradient(to bottom, #1f2937, #111827);
+    }
+    .nav-item.active {
+      background-color: #4f46e5;
+    }
+    .nav-item:not(.active):hover {
+      background-color: #374151;
+    }
+    .form-input {
+      width: 100%;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid #d1d5db;
+      border-radius: 0.375rem;
+      background-color: #f9fafb;
+    }
+    .form-input:focus {
+      outline: none;
+      border-color: #6366f1;
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+    }
+    .search-highlight {
+      background-color: #fffbeb;
+      font-weight: 600;
+    }
+    .pagination-btn {
+      transition: all 0.3s ease;
+    }
+    .pagination-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+    .action-btn {
+      transition: all 0.2s ease;
+    }
+    .action-btn:hover {
+      transform: scale(1.1);
+    }
+    .status-badge {
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      display: inline-block;
+    }
+    .status-verified { background-color: #dcfce7; color: #166534; }
+    .status-pending { background-color: #fef3c7; color: #b45309; }
+    .status-dispensed { background-color: #dbeafe; color: #1d4ed8; }
+    .status-paid { background-color: #dcfce7; color: #166534; }
+    .status-delivered { background-color: #dcfce7; color: #166534; }
+    .status-pending-review { background-color: #fef3c7; color: #b45309; }
+    .status-cancelled { background-color: #fee2e2; color: #b91c1c; }
+  </style>
+</head>
+<body class="flex min-h-screen bg-gray-50 font-inter">
+  <!-- Sidebar -->
+  <aside class="w-64 sidebar text-white flex flex-col rounded-tr-lg rounded-br-lg shadow-lg">
+    <div class="p-6 border-b border-gray-700">
+      <h1 class="text-2xl font-bold text-indigo-400">PharmaPort</h1>
+      <p class="text-sm text-gray-400">Management Panel</p>
+    </div>
+    <nav class="flex-1 px-4 py-6 space-y-2">
+      <a href="Dashboard.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-home mr-3"></i>Dashboard</a>
+      <a href="Stock.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-clipboard-list mr-3"></i>Stock</a>
+      <a href="product.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-box mr-3"></i>Products</a>
+      <a href="User.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-users mr-3"></i>User</a>
+      <a href="Supplier.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-truck mr-3"></i>Supplier</a>
+      <a href="Orders.html" class="nav-item active flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-shopping-cart mr-3"></i>Orders</a>
+      <a href="Roles.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-user-cog mr-3"></i>Roles</a>
+      <a href="Reports.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-chart-bar mr-3"></i>Reports</a>
+      <a href="Settings.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-cog mr-3"></i>Settings</a>
+    </nav>
+    <div class="p-4 border-t border-gray-700">
+      <a href="login.html" class="flex items-center w-full px-4 py-2 rounded-md text-left text-gray-300 hover:bg-gray-700 hover:text-white transition-colors duration-200"><i class="fas fa-sign-out-alt mr-3"></i>Logout</a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 overflow-y-auto">
+    <header class="bg-white shadow-sm p-4 flex justify-between items-center">
+      <h2 class="text-2xl font-semibold text-gray-800 capitalize">Orders Management</h2>
+      <div class="flex items-center space-x-4">
+        <span class="text-gray-600">Welcome, Admin!</span>
+        <img src="https://ui-avatars.com/api/?name=Admin&background=4f46e5&color=fff" alt="Admin Avatar" class="w-10 h-10 rounded-full border-2 border-indigo-400"/>
+      </div>
+    </header>
+
+    <div class="p-6">
+      <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+        <!-- Order Form -->
+        <div id="addOrderForm" class="hidden bg-gray-50 border border-gray-200 rounded-md p-4 mb-6">
+          <div class="flex justify-between items-center mb-4">
+            <h3 class="text-xl font-semibold text-gray-800">Order Details</h3>
+          </div>
+          <form id="orderForm" class="space-y-4">
+            <input type="hidden" id="editId">
+            <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Customer Name <span class="text-red-600">*</span></label>
+                <input type="text" id="customerName" class="form-input" placeholder="Customer Name" required />          
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Order Date <span class="text-red-600">*</span></label>
+                <input type="date" id="orderDate" class="form-input" required />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Prescription Status <span class="text-red-600">*</span></label>
+                <select id="prescriptionStatus" class="form-input" required>
+                  <option value="">Select Status</option>
+                  <option value="Verified">Verified</option>
+                  <option value="PendingReview">Pending Review</option>
+                  <option value="Dispensed">Dispensed</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Phone Number <span class="text-red-600">*</span></label>
+                <input type="text" id="phoneNumber" class="form-input" placeholder="Phone Number" required />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">AddressLine1 <span class="text-red-600">*</span></label>
+                <input type="text" id="address" class="form-input" placeholder="Address" required />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">AddressLine2</label>
+                <input type="text" id="AddressLine2" class="form-input" placeholder="AddressLine2" />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">City <span class="text-red-600">*</span></label>
+                <input type="text" id="City" class="form-input" placeholder="City" required />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">State <span class="text-red-600">*</span></label>
+                <select id="State" class="form-input" required>
+                  <option value="">Select State</option>
+                  <option value="Tamil Nadu">Tamil Nadu</option>
+                  <option value="Kerala">Kerala</option>
+                  <option value="Karnataka">Karnataka</option>
+                  <option value="Maharashtra">Maharashtra</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Country <span class="text-red-600">*</span></label>
+                <select id="Country" class="form-input" required>
+                  <option value="">Select Country</option>
+                  <option value="India">India</option>
+                  <option value="USA">USA</option>
+                  <option value="UK">UK</option>
+                  <option value="Australia">Australia</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Zip Code <span class="text-red-600">*</span></label>
+                <input type="text" id="code" class="form-input" placeholder="Zip Code" required />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Total Amount <span class="text-red-600">*</span></label>
+                <input type="number" id="totalAmount" class="form-input" placeholder="Total Amount" min="0" step="0.01" required />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Payment Type <span class="text-red-600">*</span></label>
+                <select id="paymentType" class="form-input" required>
+                  <option value="">Select Type</option>
+                  <option value="Gpay">Gpay</option>
+                  <option value="Cash">Cash</option> 
+                  <option value="Paytm">Paytm</option> 
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Payment Status <span class="text-red-600">*</span></label>
+                <select id="paymentStatus" class="form-input" required>
+                  <option value="">Select Status</option>
+                  <option value="Paid">Paid</option>
+                  <option value="Pending">Pending</option> 
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Upload Prescription</label>
+                <input type="file" id="prescriptionFile" class="form-input" />
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Type <span class="text-red-600">*</span></label>
+                <select id="deliveryType" class="form-input" required>
+                  <option value="">Select Type</option>
+                  <option value="HomeDelivery">Home Delivery</option>
+                  <option value="Offline">Offline</option>
+                </select>
+              </div>
+              <div>
+                <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Status</label>
+                <select id="deliveryStatus" class="form-input">
+                  <option value="">Select Status</option>
+                  <option value="Delivered">Delivered</option>
+                  <option value="Pending">Pending</option>
+                  <option value="Cancelled">Cancelled</option>
+                </select>
+              </div>
+              <!-- Home Delivery Fields -->
+              <div id="homeDeliveryFields" class="hidden md:col-span-2 grid grid-cols-1 md:grid-cols-3 gap-4">
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Date</label>
+                  <input type="date" id="deliveryDate" class="form-input" />
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Person</label>
+                  <select id="deliveryPerson" class="form-input">
+                    <option value="">Select Name</option>
+                    <option value="Deepa">Deepa</option>
+                    <option value="Anjali">Anjali</option>
+                    <option value="Somu">Somu</option>
+                    <option value="Praveena">Praveena</option>
+                    <option value="Vimala">Vimala</option>
+                  </select>
+                </div>
+                <div>
+                  <label class="block text-sm font-medium text-gray-700 mb-1">Delivery Proof</label>
+                  <input type="file" id="deliveryProof" class="form-input" />
+                </div>
+              </div>
+            </div>
+            
+            <!-- Order Items Section -->
+            <div class="mt-6">
+              <div class="flex justify-between items-center mb-4">
+                <h4 class="text-lg font-semibold text-gray-800">Order Items <span class="text-red-600">*</span></h4>
+                <button type="button" id="addItemBtn" class="px-3 py-1 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 text-sm">
+                  <i class="fas fa-plus mr-1"></i> Add Item
+                </button>
+              </div>
+              
+              <div id="orderItemsContainer" class="space-y-4">
+                <!-- Order items will be added here -->
+              </div>
+            </div>
+            
+            <div class="flex justify-end space-x-3 pt-6">
+              <button type="button" id="cancelOrderFormBtn" class="w-32 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-50">Cancel</button>
+              <button type="submit" class="w-32 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700">Save Order</button>
+            </div>
+          </form>
+        </div>
+ 
+        <!-- Order Table Section -->
+        <div id="orderListSection" class="overflow-x-auto">
+          <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 gap-4">
+            <div class="relative w-full md:w-80 flex">
+              <input id="searchInput" type="text" placeholder="Search by name/status..." 
+                  class="w-full border p-2 rounded-l focus:outline-none focus:ring-2 focus:ring-indigo-400 pr-10"/>
+              <span id="clearSearchBtn" class="absolute right-16 top-1/2 transform -translate-y-1/2 text-gray-400 hover:text-red-600 cursor-pointer hidden">
+                <i class="fas fa-times"></i>
+              </span>
+              <button id="searchButton" class="px-4 py-2 bg-indigo-600 text-white rounded-r hover:bg-indigo-700">
+                <i class="fas fa-search"></i>
+              </button>
+            </div>
+            <div class="flex space-x-3">
+              <button id="addOrderBtn" class="px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 transition-colors duration-200 flex items-center">
+                <i class="fas fa-plus mr-2"></i>Add New Order
+              </button>
+            </div>
+          </div>
+          
+          <table class="min-w-full divide-y divide-gray-200">
+            <thead class="bg-indigo-100 font-bold text-gray-800">
+              <tr>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider">Customer Name</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider">Phone Number</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider">Prescription Status</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider">Order Date</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider">Payment Status</th>
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider">Delivery Status</th> 
+                <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider">Actions</th>
+              </tr>
+            </thead>
+            <tbody id="ordersTableBody" class="bg-white divide-y divide-gray-200">
+              <!-- Table rows will be populated by JavaScript -->
+            </tbody>
+          </table>
+          
+          <!-- Pagination -->
+          <div class="flex items-center justify-between border-t border-gray-200 pt-4 mt-4">
+            <div id="paginationInfo" class="pagination-info text-sm text-gray-700"></div>
+            <div id="paginationButtons" class="pagination-buttons flex space-x-2"></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+
+  <!-- Order Item Template (Hidden) -->
+  <template id="orderItemTemplate">
+    <div class="item-details grid grid-cols-1 md:grid-cols-2 gap-4 p-4 bg-gray-50 rounded-md border border-gray-200">
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Product Name <span class="text-red-600">*</span></label>
+        <select class="form-input product-name" required>
+          <option value="">Select Product</option>
+          <option value="Generic-Paracetamol-500mg">Generic-Paracetamol-500mg</option>
+          <option value="Generic-Amoxicillin-250mg">Generic-Amoxicillin-250mg</option>
+          <option value="Generic-Atorvastatin-20mg">Generic-Atorvastatin-20mg</option>
+          <option value="Generic-Insulin-Glargine">Generic-Insulin-Glargine</option>
+          <option value="Generic-Omeprazole-20mg">Generic-Omeprazole-20mg</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Unit Of Measurement <span class="text-red-600">*</span></label>
+        <select class="form-input unit" required>
+          <option value="">Select Type</option>
+          <option value="Box">Box</option>
+          <option value="Strip">Strip</option>
+          <option value="Bottle">Bottle</option>
+          <option value="Tablet">Tablet</option>
+        </select>
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Item Quantity <span class="text-red-600">*</span></label>
+        <input type="number" class="form-input quantity" placeholder="1" min="1" required />
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Price <span class="text-red-600">*</span></label>
+        <input type="number" class="form-input price" placeholder="0.00" min="0" step="0.01" required />
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">Discount (%)</label>
+        <input type="number" class="form-input discount" placeholder="0" min="0" max="100" />
+      </div>
+      <div>
+        <label class="block text-sm font-medium text-gray-700 mb-1">GST (%)</label>
+        <input type="number" class="form-input gst" placeholder="0" min="0" max="100" />
+      </div>
+      <div class="md:col-span-2">
+        <div class="flex justify-between items-center mt-2">
+          <span class="text-sm font-medium text-gray-700">Grand Total: <span class="grand-total">0.00</span></span>
+          <button type="button" class="remove-item-btn text-red-600 hover:text-red-800">
+            <i class="fas fa-trash"></i> Remove
+          </button>
+        </div>
+      </div>
+    </div>
+  </template>
+
+  <script>
+    // Order data
+    let ordersData = [
+      {
+        id: 1,
+        customerName: "John Smith",
+        phoneNumber: "9876543210",
+        prescriptionStatus: "Verified",
+        orderDate: "2023-10-15",
+        paymentStatus: "Paid",
+        paymentType: "Gpay",
+        address: "123 Main St",
+        AddressLine2: "Apt 4B",
+        City: "Chennai",
+        State: "Tamil Nadu",
+        Country: "India",
+        code: "600001",
+        deliveryType: "HomeDelivery",
+        deliveryStatus: "Delivered",
+        deliveryPerson: "Deepa",
+        deliveryDate: "2023-10-16",
+        totalAmount: 122.00,
+        items: [
+          { productName: "Generic-Paracetamol-500mg", unit: "Tablet", quantity: 1, price: 122.00, discount: 0, gst: 0, grandTotal: 122.00 }
+        ]
+      },
+      {
+        id: 2,
+        customerName: "Emma Johnson",
+        phoneNumber: "8765432109",
+        prescriptionStatus: "PendingReview",
+        orderDate: "2023-10-16",
+        paymentStatus: "Pending",
+        paymentType: "Cash",
+        address: "456 Elm St",
+        AddressLine2: "",
+        City: "Bangalore",
+        State: "Karnataka",
+        Country: "India",
+        code: "560001",
+        deliveryType: "Offline",
+        deliveryStatus: "",
+        deliveryPerson: "",
+        deliveryDate: "",
+        totalAmount: 245.50,
+        items: [
+          { productName: "Generic-Amoxicillin-250mg", unit: "Capsule", quantity: 2, price: 100.00, discount: 5, gst: 5, grandTotal: 199.50 },
+          { productName: "Generic-Omeprazole-20mg", unit: "Tablet", quantity: 1, price: 46.00, discount: 0, gst: 0, grandTotal: 46.00 }
+        ]
+      },
+      {
+        id: 3,
+        customerName: "Michael Brown",
+        phoneNumber: "7654321098",
+        prescriptionStatus: "Dispensed",
+        orderDate: "2023-10-17",
+        paymentStatus: "Paid",
+        paymentType: "Paytm",
+        address: "789 Oak St",
+        AddressLine2: "Suite 12",
+        City: "Mumbai",
+        State: "Maharashtra",
+        Country: "India",
+        code: "400001",
+        deliveryType: "HomeDelivery",
+        deliveryStatus: "Pending",
+        deliveryPerson: "Somu",
+        deliveryDate: "2023-10-18",
+        totalAmount: 87.25,
+        items: [
+          { productName: "Generic-Atorvastatin-20mg", unit: "Tablet", quantity: 1, price: 87.25, discount: 0, gst: 0, grandTotal: 87.25 }
+        ]
+      },
+      {
+        id: 4,
+        customerName: "Sarah Davis",
+        phoneNumber: "6543210987",
+        prescriptionStatus: "Verified",
+        orderDate: "2023-10-18",
+        paymentStatus: "Paid",
+        paymentType: "Gpay",
+        address: "321 Pine St",
+        AddressLine2: "",
+        City: "Kochi",
+        State: "Kerala",
+        Country: "India",
+        code: "682001",
+        deliveryType: "Offline",
+        deliveryStatus: "",
+        deliveryPerson: "",
+        deliveryDate: "",
+        totalAmount: 342.75,
+        items: [
+          { productName: "Generic-Atorvastatin-20mg", unit: "Tablet", quantity: 3, price: 100.00, discount: 10, gst: 5, grandTotal: 299.25 },
+          { productName: "Generic-Insulin-Glargine", unit: "Bottle", quantity: 1, price: 43.50, discount: 0, gst: 0, grandTotal: 43.50 }
+        ]
+      },
+      {
+        id: 5,
+        customerName: "David Wilson",
+        phoneNumber: "5432109876",
+        prescriptionStatus: "Dispensed",
+        orderDate: "2023-10-19",
+        paymentStatus: "Pending",
+        paymentType: "Cash",
+        address: "654 Cedar St",
+        AddressLine2: "Block C",
+        City: "Pune",
+        State: "Maharashtra",
+        Country: "India",
+        code: "411001",
+        deliveryType: "HomeDelivery",
+        deliveryStatus: "Cancelled",
+        deliveryPerson: "Praveena",
+        deliveryDate: "2023-10-20",
+        totalAmount: 65.00,
+        items: [
+          { productName: "Generic-Paracetamol-500mg", unit: "Tablet", quantity: 1, price: 65.00, discount: 0, gst: 0, grandTotal: 65.00 }
+        ]
+      }
+    ];
+
+    // DOM Elements
+    const orderForm = document.getElementById('orderForm');
+    const ordersTableBody = document.getElementById('ordersTableBody');
+    const addOrderBtn = document.getElementById('addOrderBtn');
+    const cancelOrderFormBtn = document.getElementById('cancelOrderFormBtn');
+    const addOrderForm = document.getElementById('addOrderForm');
+    const orderListSection = document.getElementById('orderListSection');
+    const searchInput = document.getElementById('searchInput');
+    const searchButton = document.getElementById('searchButton');
+    const clearSearchBtn = document.getElementById('clearSearchBtn');
+    const paginationInfo = document.getElementById('paginationInfo');
+    const paginationButtons = document.getElementById('paginationButtons');
+    const editId = document.getElementById('editId');
+    const addItemBtn = document.getElementById('addItemBtn');
+    const orderItemsContainer = document.getElementById('orderItemsContainer');
+    const deliveryTypeSelect = document.getElementById('deliveryType');
+    const homeDeliveryFields = document.getElementById('homeDeliveryFields');
+    const orderItemTemplate = document.getElementById('orderItemTemplate');
+
+    // Form fields
+    const formFields = {
+      customerName: document.getElementById('customerName'),
+      orderDate: document.getElementById('orderDate'),
+      prescriptionStatus: document.getElementById('prescriptionStatus'),
+      phoneNumber: document.getElementById('phoneNumber'),
+      address: document.getElementById('address'),
+      AddressLine2: document.getElementById('AddressLine2'),
+      City: document.getElementById('City'),
+      State: document.getElementById('State'),
+      Country: document.getElementById('Country'),
+      code: document.getElementById('code'),
+      totalAmount: document.getElementById('totalAmount'),
+      paymentType: document.getElementById('paymentType'),
+      paymentStatus: document.getElementById('paymentStatus'),
+      deliveryType: document.getElementById('deliveryType'),
+      deliveryStatus: document.getElementById('deliveryStatus'),
+      deliveryDate: document.getElementById('deliveryDate'),
+      deliveryPerson: document.getElementById('deliveryPerson'),
+      prescriptionFile: document.getElementById('prescriptionFile'),
+      deliveryProof: document.getElementById('deliveryProof')
+    };
+
+    // Configuration
+    let currentPage = 1;
+    const rowsPerPage = 5;
+    let filteredData = [...ordersData];
+    let currentSearchTerm = '';
+    let currentOrderItems = [];
+
+    // Initialize the page
+    function init() {
+      renderTable();
+      setupEventListeners();
+      const today = new Date().toISOString().split('T')[0];
+      formFields.orderDate.value = today;
+    }
+
+    // Set up event listeners
+    function setupEventListeners() {
+      addOrderBtn.addEventListener('click', () => {
+        showAddForm();
+        editId.value = "";
+        currentOrderItems = [];
+        orderItemsContainer.innerHTML = "";
+        formFields.prescriptionFile.value = "";
+        formFields.deliveryProof.value = "";
+      });
+      
+      cancelOrderFormBtn.addEventListener('click', hideAddForm);
+      orderForm.addEventListener('submit', handleFormSubmit);
+      searchButton.addEventListener('click', performSearch);
+      
+      searchInput.addEventListener('input', () => {
+        currentSearchTerm = searchInput.value.trim();
+        clearSearchBtn.classList.toggle('hidden', currentSearchTerm === '');
+      });
+      
+      searchInput.addEventListener('keypress', (e) => {
+        if (e.key === 'Enter') {
+          performSearch();
+        }
+      });
+      
+      clearSearchBtn.addEventListener('click', () => {
+        searchInput.value = '';
+        currentSearchTerm = '';
+        clearSearchBtn.classList.add('hidden');
+        filteredData = [...ordersData];
+        currentPage = 1;
+        renderTable();
+      });
+      
+      addItemBtn.addEventListener('click', addOrderItem);
+      
+      deliveryTypeSelect.addEventListener('change', () => {
+        homeDeliveryFields.classList.toggle('hidden', deliveryTypeSelect.value !== 'HomeDelivery');
+      });
+    }
+
+    // Show add form
+    function showAddForm() {
+      addOrderForm.classList.remove('hidden');
+      addOrderBtn.classList.add('hidden');
+      orderListSection.classList.add('hidden');
+      formFields.deliveryType.value = "";
+      homeDeliveryFields.classList.add('hidden');
+    }
+
+    // Hide add form
+    function hideAddForm() {
+      addOrderForm.classList.add('hidden');
+      addOrderBtn.classList.remove('hidden');
+      orderListSection.classList.remove('hidden');
+      orderForm.reset();
+      currentOrderItems = [];
+      orderItemsContainer.innerHTML = "";
+      homeDeliveryFields.classList.add('hidden');
+      formFields.prescriptionFile.value = "";
+      formFields.deliveryProof.value = "";
+      const today = new Date().toISOString().split('T')[0];
+      formFields.orderDate.value = today;
+    }
+
+    // Add order item
+    function addOrderItem() {
+      const itemClone = orderItemTemplate.content.cloneNode(true);
+      const itemElement = itemClone.querySelector('.item-details');
+      
+      const quantityInput = itemElement.querySelector('.quantity');
+      const priceInput = itemElement.querySelector('.price');
+      const discountInput = itemElement.querySelector('.discount');
+      const gstInput = itemElement.querySelector('.gst');
+      const grandTotalSpan = itemElement.querySelector('.grand-total');
+      
+      const calculateTotal = () => {
+        const quantity = parseFloat(quantityInput.value) || 0;
+        const price = parseFloat(priceInput.value) || 0;
+        const discount = parseFloat(discountInput.value) || 0;
+        const gst = parseFloat(gstInput.value) || 0;
+        
+        const discountedPrice = price * (1 - discount / 100);
+        const totalWithGst = discountedPrice * (1 + gst / 100);
+        const grandTotal = totalWithGst * quantity;
+        
+        grandTotalSpan.textContent = grandTotal.toFixed(2);
+        updateOrderTotal();
+      };
+      
+      quantityInput.addEventListener('input', calculateTotal);
+      priceInput.addEventListener('input', calculateTotal);
+      discountInput.addEventListener('input', calculateTotal);
+      gstInput.addEventListener('input', calculateTotal);
+      
+      const removeBtn = itemElement.querySelector('.remove-item-btn');
+      removeBtn.addEventListener('click', () => {
+        itemElement.remove();
+        updateOrderTotal();
+      });
+      
+      orderItemsContainer.appendChild(itemElement);
+    }
+
+    // Update order total
+    function updateOrderTotal() {
+      let total = 0;
+      const items = orderItemsContainer.querySelectorAll('.item-details');
+      
+      items.forEach(item => {
+        const grandTotal = parseFloat(item.querySelector('.grand-total').textContent) || 0;
+        total += grandTotal;
+      });
+      
+      formFields.totalAmount.value = total.toFixed(2);
+    }
+
+    // Handle form submission
+    function handleFormSubmit(e) {
+      e.preventDefault();
+      
+      const formData = {
+        id: editId.value ? parseInt(editId.value) : Date.now(),
+        customerName: formFields.customerName.value,
+        orderDate: formFields.orderDate.value,
+        prescriptionStatus: formFields.prescriptionStatus.value,
+        phoneNumber: formFields.phoneNumber.value,
+        address: formFields.address.value,
+        AddressLine2: formFields.AddressLine2.value,
+        City: formFields.City.value,
+        State: formFields.State.value,
+        Country: formFields.Country.value,
+        code: formFields.code.value,
+        totalAmount: parseFloat(formFields.totalAmount.value),
+        paymentType: formFields.paymentType.value,
+        paymentStatus: formFields.paymentStatus.value,
+        deliveryType: formFields.deliveryType.value,
+        deliveryStatus: formFields.deliveryStatus.value,
+        deliveryDate: formFields.deliveryType.value === 'HomeDelivery' ? formFields.deliveryDate.value : "",
+        deliveryPerson: formFields.deliveryType.value === 'HomeDelivery' ? formFields.deliveryPerson.value : "",
+        items: []
+      };
+      
+      const items = orderItemsContainer.querySelectorAll('.item-details');
+      items.forEach(item => {
+        formData.items.push({
+          productName: item.querySelector('.product-name').value,
+          unit: item.querySelector('.unit').value,
+          quantity: parseInt(item.querySelector('.quantity').value),
+          price: parseFloat(item.querySelector('.price').value),
+          discount: parseFloat(item.querySelector('.discount').value) || 0,
+          gst: parseFloat(item.querySelector('.gst').value) || 0,
+          grandTotal: parseFloat(item.querySelector('.grand-total').textContent)
+        });
+      });
+      
+      if (editId.value) {
+        const index = ordersData.findIndex(order => order.id === parseInt(editId.value));
+        if (index !== -1) {
+          ordersData[index] = formData;
+        }
+      } else {
+        ordersData.push(formData);
+      }
+      
+      filteredData = [...ordersData];
+      currentPage = 1;
+      renderTable();
+      
+      alert(`Order ${editId.value ? 'updated' : 'added'} successfully!`);
+      hideAddForm();
+    }
+
+    // Edit order
+    function editOrder(id) {
+      const order = ordersData.find(order => order.id === id);
+      if (order) {
+        formFields.customerName.value = order.customerName || '';
+        formFields.orderDate.value = order.orderDate || '';
+        formFields.prescriptionStatus.value = order.prescriptionStatus || '';
+        formFields.phoneNumber.value = order.phoneNumber || '';
+        formFields.address.value = order.address || '';
+        formFields.AddressLine2.value = order.AddressLine2 || '';
+        formFields.City.value = order.City || '';
+        formFields.State.value = order.State || '';
+        formFields.Country.value = order.Country || '';
+        formFields.code.value = order.code || '';
+        formFields.totalAmount.value = order.totalAmount || '0.00';
+        formFields.paymentType.value = order.paymentType || '';
+        formFields.paymentStatus.value = order.paymentStatus || '';
+        formFields.deliveryType.value = order.deliveryType || '';
+        
+        if (order.deliveryType === 'HomeDelivery') {
+          homeDeliveryFields.classList.remove('hidden');
+          formFields.deliveryStatus.value = order.deliveryStatus || '';
+          formFields.deliveryDate.value = order.deliveryDate || '';
+          formFields.deliveryPerson.value = order.deliveryPerson || '';
+        } else {
+          homeDeliveryFields.classList.add('hidden');
+          formFields.deliveryStatus.value = order.deliveryStatus || '';
+          formFields.deliveryDate.value = '';
+          formFields.deliveryPerson.value = '';
+        }
+        
+        editId.value = id;
+        
+        orderItemsContainer.innerHTML = "";
+        order.items.forEach(item => {
+          addOrderItem();
+          const lastItem = orderItemsContainer.lastElementChild;
+          lastItem.querySelector('.product-name').value = item.productName || '';
+          lastItem.querySelector('.unit').value = item.unit || '';
+          lastItem.querySelector('.quantity').value = item.quantity || 1;
+          lastItem.querySelector('.price').value = item.price || '0.00';
+          lastItem.querySelector('.discount').value = item.discount || '0';
+          lastItem.querySelector('.gst').value = item.gst || '0';
+          
+          const event = new Event('input');
+          lastItem.querySelector('.quantity').dispatchEvent(event);
+        });
+        
+        showAddForm();
+      }
+    }
+
+    // Delete order
+    function deleteOrder(id) {
+      if (confirm('Are you sure you want to delete this order?')) {
+        ordersData = ordersData.filter(order => order.id !== id);
+        filteredData = filteredData.filter(order => order.id !== id);
+        if (currentPage > Math.ceil(filteredData.length / rowsPerPage)) {
+          currentPage = Math.max(1, currentPage - 1);
+        }
+        renderTable();
+      }
+    }
+
+    // Perform search
+    function performSearch() {
+      currentSearchTerm = searchInput.value.trim().toLowerCase();
+      currentPage = 1;
+      
+      if (currentSearchTerm === '') {
+        filteredData = [...ordersData];
+        clearSearchBtn.classList.add('hidden');
+      } else {
+        filteredData = ordersData.filter(order => 
+          order.customerName.toLowerCase().includes(currentSearchTerm) ||
+          order.phoneNumber.toLowerCase().includes(currentSearchTerm) ||
+          order.prescriptionStatus.toLowerCase().includes(currentSearchTerm) ||
+          order.paymentStatus.toLowerCase().includes(currentSearchTerm) ||
+          (order.deliveryStatus && order.deliveryStatus.toLowerCase().includes(currentSearchTerm))
+        );
+        clearSearchBtn.classList.remove('hidden');
+      }
+      
+      renderTable();
+    }
+
+    // Clear search
+    function clearSearch() {
+      searchInput.value = '';
+      currentSearchTerm = '';
+      filteredData = [...ordersData];
+      clearSearchBtn.classList.add('hidden');
+      currentPage = 1;
+      renderTable();
+    }
+
+    // Render table with data
+    function renderTable() {
+      if (filteredData.length === 0) {
+        ordersTableBody.innerHTML = `
+          <tr>
+            <td colspan="7" class="text-center text-gray-500 py-4">No data available</td>
+          </tr>
+        `;
+        paginationInfo.textContent = '';
+        paginationButtons.innerHTML = '';
+        return;
+      }
+      
+      const startIndex = (currentPage - 1) * rowsPerPage;
+      const endIndex = Math.min(startIndex + rowsPerPage, filteredData.length);
+      const paginatedData = filteredData.slice(startIndex, endIndex);
+      
+      ordersTableBody.innerHTML = '';
+      
+      paginatedData.forEach(order => {
+        const row = document.createElement('tr');
+        row.className = 'hover:bg-gray-50';
+        
+        const prescriptionStatusClass = order.prescriptionStatus === 'Verified' ? 'status-verified' : 
+          order.prescriptionStatus === 'PendingReview' ? 'status-pending-review' : 'status-dispensed';
+          
+        const paymentStatusClass = order.paymentStatus === 'Paid' ? 'status-paid' : 'status-pending';
+        
+        const deliveryStatusClass = order.deliveryStatus === 'Delivered' ? 'status-delivered' : 
+          order.deliveryStatus === 'Pending' ? 'status-pending' : 
+          order.deliveryStatus === 'Cancelled' ? 'status-cancelled' : '';
+        
+        row.innerHTML = `
+          <td class="px-6 py-4 text-sm text-gray-900">${highlightSearchTerm(order.customerName)}</td>
+          <td class="px-6 py-4 text-sm text-gray-500">${highlightSearchTerm(order.phoneNumber)}</td>
+          <td class="px-6 py-4 text-sm">
+            <span class="status-badge ${prescriptionStatusClass}">${order.prescriptionStatus}</span>
+          </td>
+          <td class="px-6 py-4 text-sm text-gray-500">${formatDate(order.orderDate)}</td>
+          <td class="px-6 py-4 text-sm">
+            <span class="status-badge ${paymentStatusClass}">${order.paymentStatus}</span>
+          </td>
+          <td class="px-6 py-4 text-sm">
+            ${order.deliveryStatus ? `<span class="status-badge ${deliveryStatusClass}">${order.deliveryStatus}</span>` : '-'}
+          </td>
+          <td class="px-6 py-4 text-sm font-medium">
+            <div class="flex space-x-2">
+              <button onclick="editOrder(${order.id})" class="action-btn text-indigo-600 hover:text-indigo-900 p-1 rounded hover:bg-indigo-50">
+                <i class="fas fa-edit"></i>
+              </button>
+              <button onclick="deleteOrder(${order.id})" class="action-btn text-red-600 hover:text-red-900 p-1 rounded hover:bg-red-50">
+                <i class="fas fa-trash"></i>
+              </button>
+            </div>
+          </td>
+        `;
+        ordersTableBody.appendChild(row);
+      });
+      
+      renderPagination();
+    }
+
+    // Highlight search term in text
+    function highlightSearchTerm(text) {
+      if (!currentSearchTerm) return text;
+      const regex = new RegExp(currentSearchTerm, 'gi');
+      return text.replace(regex, match => 
+        `<span class="search-highlight">${match}</span>`
+      );
+    }
+
+    // Format date for display
+    function formatDate(dateString) {
+      const options = { year: 'numeric', month: 'short', day: 'numeric' };
+      return new Date(dateString).toLocaleDateString(undefined, options);
+    }
+
+    // Render pagination controls
+    function renderPagination() {
+      const totalItems = filteredData.length;
+      const totalPages = Math.ceil(totalItems / rowsPerPage);
+      
+      const startItem = (currentPage - 1) * rowsPerPage + 1;
+      const endItem = Math.min(currentPage * rowsPerPage, totalItems);
+      paginationInfo.textContent = `Showing ${startItem} to ${endItem} of ${totalItems} results`;
+      
+      paginationButtons.innerHTML = '';
+      
+      const prevBtn = document.createElement('button');
+      prevBtn.className = 'pagination-btn px-3 py-1 bg-white border border-gray-300 text-gray-700 rounded-md hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed';
+      prevBtn.innerHTML = '<i class="fas fa-chevron-left"></i>';
+      prevBtn.disabled = currentPage === 1;
+      prevBtn.addEventListener('click', () => {
+        if (currentPage > 1) {
+          currentPage--;
+          renderTable();
+        }
+      });
+      paginationButtons.appendChild(prevBtn);
+      
+      const maxVisiblePages = 5;
+      let startPage = Math.max(1, currentPage - Math.floor(maxVisiblePages / 2));
+      let endPage = Math.min(totalPages, startPage + maxVisiblePages - 1);
+      
+      if (endPage - startPage < maxVisiblePages - 1) {
+        startPage = Math.max(1, endPage - maxVisiblePages + 1);
+      }
+      
+      for (let i = startPage; i <= endPage; i++) {
+        const pageBtn = document.createElement('button');
+        pageBtn.className = `pagination-btn px-3 py-1 rounded-md ${i === currentPage ? 'bg-indigo-600 text-white' : 'bg-white border border-gray-300 text-gray-700 hover:bg-gray-50'}`;
+        pageBtn.textContent = i;
+        pageBtn.addEventListener('click', () => {
+          currentPage = i;
+          renderTable();
+        });
+        paginationButtons.appendChild(pageBtn);
+      }
+      
+      const nextBtn = document.createElement('button');
+      nextBtn.className = 'pagination-btn px-3 py-1 bg-white border border-gray-300 text-gray-700 rounded-md hover:bg-gray-50 disabled:opacity-50 disabled:cursor-not-allowed';
+      nextBtn.innerHTML = '<i class="fas fa-chevron-right"></i>';
+      nextBtn.disabled = currentPage === totalPages;
+      nextBtn.addEventListener('click', () => {
+        if (currentPage < totalPages) {
+          currentPage++;
+          renderTable();
+        }
+      });
+      paginationButtons.appendChild(nextBtn);
+    }
+    
+    // Initialize the application
+    init();
+    
+    // Make functions available globally for button clicks
+    window.editOrder = editOrder;
+    window.deleteOrder = deleteOrder;
+  </script>
+</body>
+</html>

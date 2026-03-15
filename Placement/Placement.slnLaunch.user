@@ -1,0 +1,15 @@
+[
+  {
+    "Name": "New Profile",
+    "Projects": [
+      {
+        "Path": "Api\\API.csproj",
+        "Action": "Start"
+      },
+      {
+        "Path": "naariBazaar\\Placement.csproj",
+        "Action": "Start"
+      }
+    ]
+  }
+]

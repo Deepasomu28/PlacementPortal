@@ -1,0 +1,73 @@
+﻿@using Core.Entities
+@model List<ProductInfo>
+@using Core.Models
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+@using Newtonsoft.Json
+@inject naariBazaar.Helper.SessionManager sessionManager
+
+@{
+    var permissionJson = sessionManager.PermissionList ?? "[]";
+    var permissions = JsonConvert.DeserializeObject<List<dynamic>>(permissionJson);
+
+    var orderPermission = permissions
+        .FirstOrDefault(p => p.Module != null && p.Module.ToString() == "Products");
+
+    bool canEdit = orderPermission != null && orderPermission.Edit == true;
+    bool canDelete = orderPermission != null && orderPermission.Delete == true;
+    bool canView = orderPermission != null && orderPermission.View == true;
+}
+
+@if (Model != null && Model.Count > 0)
+{
+    foreach (ProductInfo product in Model)
+    {
+        <tr class="hover:bg-gray-50 transition">
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700" style="display:none;">@product.Id</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700" style="display:none;">@product.BrandName</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900 font-medium">
+                @(product.BrandName + " - " + product.CombinationName)
+            </td>
+            @* <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@product.CombinationName</td> *@
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@product.Strength</td>
+            @* <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@product.TherapeuticArea</td> *@
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@product.SKU</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@product.DosageForm</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm">
+                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full
+                    @(product.Status == "Active"
+                        ? "bg-green-100 text-green-800"
+                        : "bg-red-100 text-red-800")">
+                    @product.Status
+                </span>
+            </td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm flex space-x-3">
+@if (canEdit)
+        {
+                <button onclick="window.top.location.href=baseURLPath+'/product/detail?id=@product.Id';"
+                        class="text-indigo-600 hover:text-indigo-900" title="Edit">
+                    <i class="fas fa-edit"></i>
+                </button>
+        }
+        @if (canDelete)
+        {
+                <button onclick="Deleteproduct(@product.Id)"
+                        class="text-red-600 hover:text-red-800" title="Delete">
+                    <i class="fas fa-trash-alt"></i>
+                </button>
+        }
+        @if (canView)
+                {
+                    <button onclick="window.top.location.href=baseURLPath+'/product/view?id=@product.Id';"
+                    class="view-icon" title="View">
+            <i class="fas fa-eye"></i>
+        </button>
+        }
+            </td>
+        </tr>
+    }
+}
+else
+{
+    @await Html.PartialAsync("~/Views/Shared/_nodatafound.cshtml", 5)
+}

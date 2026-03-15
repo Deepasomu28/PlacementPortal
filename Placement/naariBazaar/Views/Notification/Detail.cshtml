@@ -1,0 +1,138 @@
+﻿@using Core.Entities
+@model NotificationInfo
+
+@{
+    ViewBag.HeaderTitle = "Notification";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+
+        <div id="addNotificationForm" class="bg-white shadow-sm rounded-xl p-6">
+            @* <div class="flex justify-between items-center mb-6 border-b pb-3"> *@
+            @*     <h3 class="text-2xl font-semibold text-gray-800">Notification Details</h3> *@
+            @* </div> *@
+
+            <form id="NotificationForm" class="space-y-6" novalidate>
+                <input type="text" id="txtnotificationId" style="display:none;" value="@Model.Id" />
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                    <!-- UserId -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">UserId <span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtUserId"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.UserId"
+                               placeholder="Enter User Id"
+                               data-validation-required="true" />
+                        <div class="error-messages" style="display:none; color:red">Please enter userid.</div>
+                    </div>
+
+                    <!-- Title -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Title<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtTitle"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.Title"
+                               placeholder="Enter Title"
+                               data-validation-required="true" />
+                        <div class="error-messages" style="display:none; color:red">Please enter title.</div>
+                    </div>
+
+                    <!-- Message -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1"> Message<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtMessage"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.Message"
+                               placeholder="Enter Message"
+                               data-validation-required="true" />
+                        <div class="error-messages" style="display:none; color:red">Please enter message.</div>
+                    </div>
+
+                    <!-- Notification Type -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Notification Type<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtNotificationType"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.NotificationType"
+                               placeholder="Enter Notification Type"
+                               data-validation-required="true" />
+                        <div class="error-messages" style="display:none; color:red">Please enter notification type.</div>
+                    </div>
+
+                    <!-- Reference Id-->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1"> Reference Id<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtReference Id"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.ReferenceId"
+                               placeholder="Enter Reference Id"
+                               data-validation-required="true" />
+                        <div class="error-messages" style="display:none; color:red">Please enter referenceid.</div>
+                    </div>
+
+                    <!-- Entity Type -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Entity Type<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtEntityType"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.EntityType"
+                               placeholder="Enter Entity Type"
+                               data-validation-required="true" />
+                        <div class="error-messages" style="display:none; color:red">Please enter entity type.</div>
+                    </div>
+
+                    <!-- IsRead -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">IsRead<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtIsRead"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.IsRead"
+                               placeholder="Enter IsRead"
+                               data-validation-required="true" />
+                        <div class="error-messages" style="display:none; color:red">Please enter isread.</div>
+                    </div>
+
+                </div>
+
+                <!-- Buttons -->
+                <div class="flex justify-end space-x-4 pt-6 border-t">
+                    <button type="button"
+                            class="w-32 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-100"
+                            onclick="RedirectUrl('/notification/list')">
+                        Cancel
+                    </button>
+
+                    <button type="button"
+                            class="w-32 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700"
+                            onclick="notificationsave('field-validator','error-messages',event,@Model.Id)">
+                        Save
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="~/customscripts/validation.js"></script>
+<script src="~/customscripts/notification.js"></script>
+
+
+
+
+
+
+

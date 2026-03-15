@@ -1,0 +1,126 @@
+
+Logid - c1a0bad5-4487-4dac-adb2-0e6a89da628d
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at System.ArgumentNullException.ThrowIfNull(Object argument, String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - 3f7d7c36-38d2-4b38-a2fd-d0981331e8e7
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at System.ArgumentNullException.ThrowIfNull(Object argument, String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - 19334fcb-63e7-4068-861e-f7fd600b07d7
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at System.ArgumentNullException.ThrowIfNull(Object argument, String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - 9c50e0b7-a6f7-43cd-9173-39479f7ef755
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at System.ArgumentNullException.ThrowIfNull(Object argument, String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - bb8101e2-893d-4a72-bafa-c8fe66289c21
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at System.ArgumentNullException.ThrowIfNull(Object argument, String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - b57eb6ee-2c09-4f43-994a-2444a5dff2d9
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - 4f85e9d6-f465-4a18-8eb6-d4e4f4ba147b
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - 61e8812f-7cdc-44a0-aef5-c0ee1a7ff7e8
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - 1f118485-922f-4ee5-91c6-97548f962022
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - ab72f2a3-dc53-42eb-85b7-67d10643bc84
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125
+
+Logid - 434efaa5-0dff-4edc-8ec3-299023a0a19a
+
+Date Time: 09-11-2025 12:04 PM
+Module Name: BaseController :: ConvertViewToString
+Log Message: 
+Input Details: OrdersController_GetListPage
+Exception Details: Value cannot be null. (Parameter 'view')
+ Stack Trace -    at System.ArgumentNullException.Throw(String paramName)
+   at Microsoft.AspNetCore.Mvc.Rendering.ViewContext..ctor(ActionContext actionContext, IView view, ViewDataDictionary viewData, ITempDataDictionary tempData, TextWriter writer, HtmlHelperOptions htmlHelperOptions)
+   at naariBazaar.Controllers.BaseController.ConvertViewToString(ControllerContext controllerContext, PartialViewResult pvr, String controllerName) in E:\Deepa\FN-VSS\Project\.NET\pharma-connect\naariBazaar\naariBazaar\Controllers\BaseController.cs:line 125

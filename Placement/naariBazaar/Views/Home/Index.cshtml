@@ -1,0 +1,102 @@
+﻿@using Microsoft.Extensions.Configuration;
+@inject IConfiguration Configuration
+@{
+    var basePath = Configuration["BasePath"] ?? "";
+    ViewData["Title"] = "Login";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+
+    <link rel="stylesheet" href="~/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/Style.css" />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+
+    <script>
+        const baseURLPath = "@basePath";
+    </script>
+</head>
+<body>
+    <div class="spinner-center" style="display:none;">
+        <div class="spinner">
+            <div class="loader">
+                <div></div>
+            </div>
+        </div>
+    </div>
+
+    <div class="login-wrapper">
+        <div class="login-card">
+            <div class="flex justify-center mb-1">
+                <img src="~/images/Logo.jpeg" alt="Logo" class="login-logo">
+            </div>
+            <h3>Login</h3>
+
+            <!-- Login Form -->
+            <form id="loginForm" novalidate>
+                <div class="mb-3 text-start">
+                    <label for="email" class="form-label fw-semibold">Email Address</label>
+                    <input type="email" class="form-control field-validator" id="email"
+                           placeholder="Enter your email" data-validation-required="true"
+                           data-validation-email="true">
+                    <div class="error-messages" style="display:none; color:red">Email is required.</div>
+                </div>
+
+                <div class="mb-3 text-start password-wrapper">
+                    <label for="password" class="form-label fw-semibold">Password</label>
+                    <div class="position-relative">
+                        <input type="password" class="form-control field-validator" id="password"
+                               placeholder="Enter your password" data-validation-required="true">
+                        <span class="eye-icon position-absolute" onclick="togglePassword()" aria-label="Toggle password visibility">
+                            <i class="bi bi-eye-slash"></i>
+                        </span>
+                    </div>
+                    <div class="error-messages" style="display:none; color:red">Password is required</div>
+                </div>
+
+                <div class="d-flex justify-content-end mb-3 forgot_pass">
+                    <a href="javascript:void(0);" class="float-end forgot_link" onclick="window.location.href = baseURLPath+'/forgotPassword'"><br />Forgot Password? </a>
+                </div>
+
+               
+                <button type="button" id="loginSubmit" class="btn btn-primary w-100 login-btn"
+                        onclick="validate('field-validator', 'error-messages', event)">
+                    Login
+                </button>
+
+                <!-- Success Message -->
+                <div id="submitSuccessMessage" class="alert alert-success mt-3" style="display: none;">
+                     Login is valid
+                </div>
+                <!-- Error Message -->
+                <div id="submitErrorMessage" class="alert alert-danger mt-3" style="display: none;">
+                      Invalid username or password
+                </div>
+            </form>
+
+            <div class="footer-text">
+                © 2025 naariBazaar. All rights reserved.<br />
+                Connecting the World of Pharma
+            </div>
+            <div class="text-center" style="margin-top:10px;font-size: 0.75rem; color: #94a3b8;">
+                 @{
+                     var version = System.Reflection.Assembly.GetEntryAssembly()?.GetName().Version?.ToString() ?? "Dev";
+                 }
+                 version @version
+             </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.3/js/bootstrap.bundle.min.js"></script>
+    <script src="~/customscripts/validation.js"></script>
+    <script src="~/customscripts/common.js"></script>
+    <script src="~/customscripts/login.js"></script>
+
+</body>
+</html>

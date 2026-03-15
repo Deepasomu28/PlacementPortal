@@ -1,0 +1,91 @@
+﻿@using Core.Entities
+@model ProductInfo
+
+@{
+    ViewData["Title"] = "Product View";
+    ViewBag.HeaderTitle = "View Product Details";
+    ViewBag.Description = "Detailed view of product information";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6 relative">
+
+        <!-- 🔹 Back Button -->
+        <button type="button"
+                class="absolute top-4 left-4 flex items-center text-indigo-600 hover:text-indigo-800 font-medium"
+                onclick="window.location.href=baseURLPath +'/product/list'">
+            <i class="fas fa-arrow-left mr-2"></i> Back
+        </button>
+
+        <h2 class="text-xl font-semibold text-gray-800 mb-6 text-center">Product Information</h2>
+
+        <div class="space-y-3 text-gray-800">
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Brand Name:</span>
+                <span class="text-gray-900">@Model.BrandName</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Combination Name:</span>
+                <span class="text-gray-900">@Model.CombinationName</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Therapeutic Area:</span>
+                <span class="text-gray-900">@Model.TherapeuticArea</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">SKU:</span>
+                <span class="text-gray-900">@Model.SKU</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Category:</span>
+                <span class="text-gray-900">@Model.DosageForm</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Strength:</span>
+                <span class="text-gray-900">@Model.Strength</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Low Stock Alert Threshold:</span>
+                <span class="text-gray-900">@Model.LowStockAlertThreshold</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Status:</span>
+                <span class="font-semibold @(Model.Status == "Active" ? "text-green-600" : "text-red-500")">
+                    @Model.Status
+                </span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Description:</span>
+                <span class="text-gray-900 leading-relaxed">
+                    @(string.IsNullOrWhiteSpace(Model.Description) ? "—" : Model.Description)
+                </span>
+            </div>
+
+            <div class="flex items-center mt-2">
+                <span class="w-48 font-medium text-gray-600">Product Image:</span>
+                @if (Model.ProductImageData != null && !string.IsNullOrEmpty(Model.ProductImageData.FileUrl))
+                {
+                    <a href="@Model.ProductImageData.FileUrl" target="_blank">
+                        <img src="@Model.ProductImageData.FileUrl"
+                             class="w-20 h-20 object-cover rounded-full border"
+                             alt="Product Image" />
+                    </a>
+                }
+                else
+                {
+                    <span class="text-gray-500 italic">No product image uploaded.</span>
+                }
+            </div>
+        </div>
+    </div>
+</div>

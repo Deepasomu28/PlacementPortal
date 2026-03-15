@@ -1,0 +1,1484 @@
+
+Logid - 51eb0f5a-7354-4c8b-acde-cec3f0f81d52
+
+Date Time: 11-06-2025 05:07 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 1,
+"CheckoutId" : 1,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - c17da581-38a7-40d2-905d-11cad61a24d1
+
+Date Time: 11-06-2025 05:07 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 1,
+"CheckoutId" : 1,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - 39733c88-77a0-429a-a6b8-8c660c3ae763
+
+Date Time: 11-06-2025 05:08 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 1,
+"CheckoutId" : 1,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - dd557475-0516-47e1-9e71-507f4184dae0
+
+Date Time: 11-06-2025 05:25 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 1,
+"CheckoutId" : 1,
+"PaymentMethod" : "online"}
+Exception Details: No Exception
+
+Logid - 23251822-dcc9-4b69-8964-cbb80e190235
+
+Date Time: 11-06-2025 06:34 AM
+Module Name: /api/user/authenticate
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rBIOEcKe9T8vfkWtTp6wxg9cI7JYcYLVbHQ5r_5mdznl5UkxRuGX5tH5u-PGhIBnaMWgrRndpfDnIxz0UEGED6rTePOOBwNruq8o6f_weK1KGQefhzP0MIKvdg9ghQBOVcpz6oTte8jfYLLOkcHWAJOjTW8e8AMLOtzUZELEyKK2ozBJFSINLQkzncPqg1OJ22QZMyJy-cRodJYqZ9olKnhT_0r51mQrFwp1fidQPT1LKU674g-AyXN-4Hr1K1kZ9OndVrWLmF7YUZugIgovknNJXH0Nn5ua9XoXpNarqDShvx5TRiA7WlHzH0dKS18LcQUGtCsIy953RAl4zc8OMnsNkz3NSoraGnJ1Jn1zyUJlWHUcO7tpReuGLBU0A6T6c-doptdv51SMcnNhOan3kcNJpOA6WsppWFiz2gVx3dYzni_KAOnfKAHnNVndx1JWZco7WbYeTXCUZBGrP5KEHv4srWe05ZmBv8weq3a5uxTVEOrV-FUv3IcfhDpiqVy_Ozb9CKmR3jfxDj_XbeQnTf6GXiv5ornfDT0hZ4J6ZkUhH2wU52Ep_n6ETwQYRHOusQ7y_nEAzQRNQkjVJjOPbs0gJw4YUrhY4ysncQ0IrJ690olO27Du5xaoO3HYoOhrEqxhwjCMet6T97tbcjLuEBVzlq8ewRmF7cXcdTFYmcIe9wCrS13YZrUp8PS6jg_w-D1_BosK-39n4ZjTO-KStZox6HQtJLroDeB_KRB5hqF9Qqje6ImT-whOQRoDQ0uHDmVXhrXl7iySR1ts3JxUG87UySRomPmVZxRHwS8oZ6XQgaQ2MS5-lN7p0nQ_mY-ayjoXutEAea3XMtVpudHgCkTA"
+Exception Details: No Exception
+
+Logid - 34a6642b-fe05-441c-824a-8f78487a5800
+
+Date Time: 11-06-2025 06:34 AM
+Module Name: /api/user/getdashboarddata
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 08caccd2-e12c-4b7c-bf96-018180654f5c
+
+Date Time: 11-06-2025 06:34 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 3913d935-a18c-4e7d-a97f-918c6a94d96f
+
+Date Time: 11-06-2025 06:34 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - ae60a246-113a-4df8-92ca-53098c8e52a8
+
+Date Time: 11-06-2025 06:34 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - ec48dda2-e5fd-41ae-90c2-d264de9f5ec7
+
+Date Time: 11-06-2025 06:34 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - b74e08c5-e22e-40ae-83d7-1fbbb4c0c116
+
+Date Time: 11-06-2025 06:34 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYcS_xRtrrpHL8jOh0VcWztBXX_tfHV-1XURoP-X0xzbVdZ9rYIoylk7uuHYR7GGW8w"
+Exception Details: No Exception
+
+Logid - b35673ad-5d1c-4e4a-be8a-9b9fb6d723e8
+
+Date Time: 11-06-2025 06:35 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 2b449f74-145f-471b-9426-b3e0b0914254
+
+Date Time: 11-06-2025 06:35 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYcS_xRtrrpHL8jOh0VcWztBXX_tfHV-1XURoP-X0xzbVdZ9rYIoylk7uuHYR7GGW8w"
+Exception Details: No Exception
+
+Logid - 204437dc-2d83-4161-a5b7-bc1e50140a8f
+
+Date Time: 11-06-2025 06:35 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - b9acface-a603-48b6-81a1-3dbcfcfce9e1
+
+Date Time: 11-06-2025 06:35 AM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 6d3be6e5-86f9-475f-8da1-02498a489865
+
+Date Time: 11-06-2025 06:35 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 80b752eb-f9aa-4c84-90c4-b4b773d9420d
+
+Date Time: 11-06-2025 06:35 AM
+Module Name: /api/setting/getsettingsdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "QvdjpQxv1Xurgl5OeJvhhw"
+Exception Details: No Exception
+
+Logid - 4566cf9c-a005-40a5-be00-18b840abf1d1
+
+Date Time: 11-06-2025 06:35 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - e55d1135-33e5-406c-9eab-af197dd89992
+
+Date Time: 11-06-2025 06:35 AM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 0feb0173-1e4f-4c1b-b9d2-72000276d43a
+
+Date Time: 11-06-2025 06:35 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 889cd3f3-9089-41d1-b4c7-7517fe312aa5
+
+Date Time: 11-06-2025 06:36 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 72ee0a5f-1faf-4caf-a53a-9cc363dd1203
+
+Date Time: 11-06-2025 06:36 AM
+Module Name: /api/user/authenticate
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rBIOEcKe9T8vfkWtTp6wxg9cI7JYcYLVbHQ5r_5mdznl5UkxRuGX5tH5u-PGhIBnaMWgrRndpfDnIxz0UEGED6rTePOOBwNruq8o6f_weK1KGQefhzP0MIKvdg9ghQBOVcpz6oTte8jfYLLOkcHWAJOjTW8e8AMLOtzUZELEyKK2ozBJFSINLQkzncPqg1OJ22QZMyJy-cRodJYqZ9olKnhT_0r51mQrFwp1fidQPT1LKU674g-AyXN-4Hr1K1kZ9OndVrWLmF7YUZugIgovknNJXH0Nn5ua9XoXpNarqDShvx5TRiA7WlHzH0dKS18LcQUGtCsIy953RAl4zc8OMnsNkz3NSoraGnJ1Jn1zyUJlWHUcO7tpReuGLBU0A6T6c-doptdv51SMcnNhOan3kcNJpOA6WsppWFiz2gVx3dYzni_KAOnfKAHnNVndx1JWZco7WbYeTXCUZBGrP5KEHv4srWe05ZmBv8weq3a5uxTVEOrV-FUv3IcfhDpiqVy_Ozb9CKmR3jfxDj_XbeQnTf6GXiv5ornfDT0hZ4J6ZkUhH2wU52Ep_n6ETwQYRHOusQ7y_nEAzQRNQkjVJjOPbs0gJw4YUrhY4ysncQ0IrJ690olO27Du5xaoO3HYoOhrEqxhwjCMet6T97tbcjLuEBVzlq8ewRmF7cXcdTFYmcIe9wCrS13YZrUp8PS6jg_w-D1_BosK-39n4ZjTO-KStZox6HQtJLroDeB_KRB5hqF9Qqje6ImT-whOQRoDQ0uHDmVXhrXl7iySR1ts3JxUG87UySRomPmVZxRHwS8oZ6XQgaQ2MS5-lN7p0nQ_mY-ayjoXutEAea3XMtVpudHgCkTA"
+Exception Details: No Exception
+
+Logid - 79bfe803-7c70-427e-b376-5690cf4ae844
+
+Date Time: 11-06-2025 06:36 AM
+Module Name: /api/user/getdashboarddata
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 1b848bfe-2416-41a5-ad08-2be9d0d2e958
+
+Date Time: 11-06-2025 06:36 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 291bdb11-4857-44e5-9ed9-73a0e2a925e2
+
+Date Time: 11-06-2025 06:40 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - c7b077e8-a2c4-42f0-a3c4-6f75721ca993
+
+Date Time: 11-06-2025 06:40 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 431babb9-602b-4d89-b827-90726d70300f
+
+Date Time: 11-06-2025 06:40 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 47dd99ed-260c-4980-af8a-8da47a00fff2
+
+Date Time: 11-06-2025 06:41 AM
+Module Name: /api/setting/getsettingsdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "QvdjpQxv1Xurgl5OeJvhhw"
+Exception Details: No Exception
+
+Logid - 5679856c-94ca-417a-a9e0-9403e3f8b2f1
+
+Date Time: 11-06-2025 06:41 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - e9738fc5-176a-44ab-95e2-6b78628dfa45
+
+Date Time: 11-06-2025 06:41 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - b0ad3920-7724-49bd-ae87-78ca947ff25b
+
+Date Time: 11-06-2025 06:41 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - f6333b86-f30a-46e8-834d-647cbb0348f4
+
+Date Time: 11-06-2025 06:41 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 3b90b402-d18e-45be-971a-4c5a0bf17c30
+
+Date Time: 11-06-2025 06:45 AM
+Module Name: /api/setting/getsettingsdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "QvdjpQxv1Xurgl5OeJvhhw"
+Exception Details: No Exception
+
+Logid - 8af2d15a-1d1b-40e6-85e9-eca3a62277ce
+
+Date Time: 11-06-2025 06:45 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - e8c55ffa-508c-4d48-8cf4-1260a619e3e5
+
+Date Time: 11-06-2025 06:46 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - db2ad257-ed51-49d9-a8a5-57427a78e9ec
+
+Date Time: 11-06-2025 06:46 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 6e16e96f-8aa6-4073-8694-3e4e7e2845e9
+
+Date Time: 11-06-2025 06:46 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 7ea6a130-5249-4fe6-bc7e-956a2c8d9b1c
+
+Date Time: 11-06-2025 06:48 AM
+Module Name: /api/setting/getsettingsdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "QvdjpQxv1Xurgl5OeJvhhw"
+Exception Details: No Exception
+
+Logid - 6e27f6b1-45ce-4999-a944-e79fbb7377d0
+
+Date Time: 11-06-2025 06:48 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - be622d4b-ec88-4871-b802-cffaebaea8cd
+
+Date Time: 11-06-2025 06:49 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - bfbd999f-36ff-4f3f-8786-085f59306ea5
+
+Date Time: 11-06-2025 06:49 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 379f4823-c3e7-463c-991c-d61e2c8c0465
+
+Date Time: 11-06-2025 06:50 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 58a92429-3453-4342-bc9a-03a2a11cc7aa
+
+Date Time: 11-06-2025 06:54 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79purmhDVqiOAxMZZd-nIsxIOYmR0154vfekF-ocdXynyZPce1pnW_bhaYebv-M0uOMBohCA8e2auNsrdGa_pPAV4E7h3AbTpGnoKxpVYbOMSw"
+Exception Details: No Exception
+
+Logid - 4a42cd65-bf99-4535-b832-de7595639033
+
+Date Time: 11-06-2025 06:54 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79purmhDVqiOAxMZZd-nIsxIfawadiTXfLrpKbG-w0W5Qa-fmn4NhguePZG8idcLEKKK3hWijPv8dbYntUb_O6enXd7GpjdlbJHGNq0PsA7UOp3v_gFuDDsY78p_4Gxh1p8"
+Exception Details: No Exception
+
+Logid - a162de50-7b4a-4e17-a1d6-41abf797038d
+
+Date Time: 11-06-2025 06:54 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79purmhDVqiOAxMZZd-nIsxIOYmR0154vfekF-ocdXynyZPce1pnW_bhaYebv-M0uOMBohCA8e2auNsrdGa_pPAV4E7h3AbTpGnoKxpVYbOMSw"
+Exception Details: No Exception
+
+Logid - 9f3d777c-f03f-43f1-bbaa-2684bb186965
+
+Date Time: 11-06-2025 06:54 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79q0QtCICeymhgT-dGmzrvzV6VEHF1wlgKhCVe2Rtgbe7prG7Y4FgcZjVbLWydtvdkFdNo7JLC-1OOno7t6_5Ed86FjoS-2kUiJqQsPzh2lTejQGN41qAf6MPaxKk0_7HbU"
+Exception Details: No Exception
+
+Logid - 01890978-9852-4971-ad98-695451ed2d38
+
+Date Time: 11-06-2025 06:54 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79q0QtCICeymhgT-dGmzrvzVc2FdSbGV_PArTB-cH21hrttpI3_2UHR3uYifkZnjplZe6QtrsKXNh0Aq5Yi7RqiGzJrzqSaLvgH8MWc0at7QMh9cF4b4edgItUGe-A2rx0s"
+Exception Details: No Exception
+
+Logid - b232ef8a-32be-4f02-981e-385690fafc9a
+
+Date Time: 11-06-2025 06:54 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79purmhDVqiOAxMZZd-nIsxIOYmR0154vfekF-ocdXynyZPce1pnW_bhaYebv-M0uOMBohCA8e2auNsrdGa_pPAV4E7h3AbTpGnoKxpVYbOMSw"
+Exception Details: No Exception
+
+Logid - 9d85c213-ad6d-4c43-9aa9-ad4c4c8c3002
+
+Date Time: 11-06-2025 07:51 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79rdSe1u_0DEC1QHQV90ByLbGgdlay62VCpOawRCWWmqWUkr-5B8P94yBZfZ_cv5XkGcAzEO2bymZ0I9iGgu-iHeTdW2w8vxy7iH9W5MbfqOQg"
+Exception Details: No Exception
+
+Logid - 8b0ec8fd-f96d-4a58-bdf8-6ac6421a58fd
+
+Date Time: 11-06-2025 07:51 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79rdSe1u_0DEC1QHQV90ByLbQa-VSPaKYqdb-0RREQXb3PFyLZBq14rAmKCCJkUQrziT3Bc5YDhWMKdTyCaElXWhC4naMXlQJgLUzBVpn_Xktw"
+Exception Details: No Exception
+
+Logid - 088fcd85-e7a9-4e1c-bde0-0e18e33be2a6
+
+Date Time: 11-06-2025 07:51 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79rdSe1u_0DEC1QHQV90ByLbGgdlay62VCpOawRCWWmqWUkr-5B8P94yBZfZ_cv5XkGcAzEO2bymZ0I9iGgu-iHeTdW2w8vxy7iH9W5MbfqOQg"
+Exception Details: No Exception
+
+Logid - 76db3a2a-c63f-4264-95f0-48a3d18192af
+
+Date Time: 11-06-2025 07:52 AM
+Module Name: /api/setting/getsettingsdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "tb7n5iGojyBvP-iSmaM5Lg"
+Exception Details: No Exception
+
+Logid - 3b10424d-c43b-40e7-81ce-914608a7d65c
+
+Date Time: 11-06-2025 07:52 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - f087cecd-c21e-41e4-96db-02f9a50bfbba
+
+Date Time: 11-06-2025 07:53 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 9811d09f-a55d-40b7-939a-15176de12314
+
+Date Time: 11-06-2025 07:53 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - b41ebefd-4f83-4fea-8ace-9bcb232a7175
+
+Date Time: 11-06-2025 07:53 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - affdb182-27b8-408c-9265-9e97c912c2d1
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/user/detail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "CelJOOq--WcpHj0crFQoNF2yuRKi1emJzvAQuXSHytw"
+Exception Details: No Exception
+
+Logid - 9bc6fe4c-b260-4d70-9e59-3d0cb1dd89a8
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 1f040761-8bc0-4a75-bcf7-4241ced30125
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/user/detail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "CelJOOq--WcpHj0crFQoNF2yuRKi1emJzvAQuXSHytw"
+Exception Details: No Exception
+
+Logid - 707128db-8848-48ed-8fbf-1395b4c7b41c
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 00679346-1116-477c-a924-cfad9b0a1af3
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - de5ff20e-0eb4-4964-841b-8a400b3fc094
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - ad9ccefa-3df4-4d66-b5bf-6e074630c00d
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - d680fa64-f32e-42d1-a219-2efcb115c522
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - 059e4008-e883-4cf9-a62d-9fdeb5867544
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/user/detail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "CelJOOq--WcpHj0crFQoNF2yuRKi1emJzvAQuXSHytw"
+Exception Details: No Exception
+
+Logid - 8ff982df-98a7-4da9-87c5-8e83c548ed4c
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 6901926e-c17b-469c-976e-0b3b21300efb
+
+Date Time: 11-06-2025 07:54 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - 2c30d2bb-a230-4554-b842-fceb72af9034
+
+Date Time: 11-06-2025 07:55 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - abff249e-7276-4d84-a073-6d61eea86c1c
+
+Date Time: 11-06-2025 07:55 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 4f88fdb9-28c4-4e84-bab1-8346b4c15f6b
+
+Date Time: 11-06-2025 07:55 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - a6f99768-3504-46a2-ae79-8f52da5fdd27
+
+Date Time: 11-06-2025 07:55 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oNCOTFjl-el7_I3A-dfmjCEi3gfc3cRCwPDYJcVkCtMsVME-erEz3fE-O804ReEuuT2xz7v_9UvjFnbHyMiKBaqJ3pzKt5QsReGHNlS6v7kH8o_fIsAmDrd8Iw-B9KsGU"
+Exception Details: No Exception
+
+Logid - 78f563dc-285f-4d45-8ee2-f543bfb97c04
+
+Date Time: 11-06-2025 07:55 AM
+Module Name: /api/setting/getsettingsdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "tb7n5iGojyBvP-iSmaM5Lg"
+Exception Details: No Exception
+
+Logid - 4bea5255-70cb-4079-a59f-84bbf6c2d1ac
+
+Date Time: 11-06-2025 07:55 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - 8481efeb-a477-48af-9fbc-c22625f633f4
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/user/authenticate
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rBIOEcKe9T8vfkWtTp6wxg9cI7JYcYLVbHQ5r_5mdznl5DNn-FhUeVF5354VSJDPvRC0JrNChEjcPCjMw5hqPmaChi0KX4i2EG9Acfa2Ukq-w3H20_YwMzkBTOzZrho6NKVV6AHcdFxWM9TKMO77aXGFqUq_mBeOj-iqAiKX-4M_AHMVYt-DW_wa_Bu6ojawzpuQ2vSA-EStb4x1mAuUxt5LGiQYKZ8185YybyLqmPc5ZixDhv6RQv3j204Qn3qYRTkn0npSOaz-IFe_H4L8Ou4Sr_WqjuWdtvlDWF_cqIfZyMo9BVp85bNm0aaiDdQC7x2Ao76Zd3JaAvCYGz0Er7pd1zPd5TMIlZviri_9mOQ1nF9Zew5OPX2VlP1hY5SEVmFzERFex7-1ZrgDcd8T7mNN5wibwTZG31qtwXVSwafi2ULFITQLBfjVPBSgFOnPlVbWo7sFX40UlLWw4zk-corWh2aExOhWQlPYk41mxIVLiJZLhdrPI5tEVYwpVGJXCpvM3WG1vZhmkw9bma2hccrYvzQSFedMNDCbj7bB_948eg84j9uj4iZXw6FFerYUTMto5SFzBChpzpaIVcXPSuG3aHZF8LwL8kxBNI57rYxDi_mt2uyB8gyOMYaSpri7dzXWsDIkvMcpwbXBPqB_SiTLJnoVm8UBDBxbe2KFllBQhjtZ2S-ZpZl1U8Hm2gfIJqcG7RF57kOM1uEgm46lxjBDP1wbxr_ctxSUXvjTC1_S27aLdO4E6lGMswy_Ej6YraAAeI5iFzox8ZSxG97L9jreyPGyJyPS1fCgqvAYXEpK9oLWiawSVhHLpBZYnOeCxPSTJ_uydpCZjonJwxoRUeBg"
+Exception Details: No Exception
+
+Logid - 9f58072d-f3ac-4044-be40-d019fabb1d4a
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/user/getdashboarddata
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 396ceb00-24c7-4c35-93e0-73c57989bcf5
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcremtXon4XCn_y2rgba3vbax_Mihushp1dkNfFtSveEg"
+Exception Details: No Exception
+
+Logid - 7806ce49-0cbd-4909-8d25-10f4e0220dd5
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/setting/getsettingsdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "NQzGE4idr_6GNnI9MKrhRg"
+Exception Details: No Exception
+
+Logid - ec60ef71-8347-46ae-9fdd-f7797c8277e2
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/setting/detail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "A_tGmGYzZg8WCIOsF5tmZepQRc6juQkWr6kM0M_lPZg"
+Exception Details: No Exception
+
+Logid - 1479743b-ae67-45d0-a5b2-8f1193d8a9ef
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcremtXon4XCn_y2rgba3vbax_Mihushp1dkNfFtSveEg"
+Exception Details: No Exception
+
+Logid - d3a63c59-f255-4dd4-a9fe-b37df993b4dd
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 7f2de461-c146-4db6-8551-90b953824426
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 5d45755f-aaa0-441d-9626-1c5034fefa28
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcremtXon4XCn_y2rgba3vbax_Mihushp1dkNfFtSveEg"
+Exception Details: No Exception
+
+Logid - 3ecb1f39-a4f5-4f89-89ee-3975f0387406
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYcS_xRtrrpHL8jOh0VcWztBXX_tfHV-1XURoP-X0xzbVdZ9rYIoylk7uuHYR7GGW8w"
+Exception Details: No Exception
+
+Logid - af37e3c9-b28b-4226-9126-bc17429c4f6c
+
+Date Time: 11-06-2025 07:56 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - f3b5f82b-5fcb-4c83-8890-88d887ff33ac
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/authenticate
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rBIOEcKe9T8vfkWtTp6wxg9cI7JYcYLVbHQ5r_5mdznl5DNn-FhUeVF5354VSJDPvRC0JrNChEjcPCjMw5hqPmaChi0KX4i2EG9Acfa2Ukq-w3H20_YwMzkBTOzZrho6NKVV6AHcdFxWM9TKMO77aXGFqUq_mBeOj-iqAiKX-4M_AHMVYt-DW_wa_Bu6ojawzpuQ2vSA-EStb4x1mAuUxt5LGiQYKZ8185YybyLqmPc5ZixDhv6RQv3j204Qn3qYRTkn0npSOaz-IFe_H4L8Ou4Sr_WqjuWdtvlDWF_cqIfZyMo9BVp85bNm0aaiDdQC7x2Ao76Zd3JaAvCYGz0Er7pd1zPd5TMIlZviri_9mOQ1nF9Zew5OPX2VlP1hY5SEVmFzERFex7-1ZrgDcd8T7mNN5wibwTZG31qtwXVSwafi2ULFITQLBfjVPBSgFOnPlVbWo7sFX40UlLWw4zk-corWh2aExOhWQlPYk41mxIVLiJZLhdrPI5tEVYwpVGJXCpvM3WG1vZhmkw9bma2hccrYvzQSFedMNDCbj7bB_948eg84j9uj4iZXw6FFerYUTMto5SFzBChpzpaIVcXPSuG3aHZF8LwL8kxBNI57rYxDi_mt2uyB8gyOMYaSpri7dzXWsDIkvMcpwbXBPqB_SiTLJnoVm8UBDBxbe2KFllBQhjtZ2S-ZpZl1U8Hm2gfIJqcG7RF57kOM1uEgm46lxjBDP1wbxr_ctxSUXvjTC1_S27aLdO4E6lGMswy_Ej6YraAAeI5iFzox8ZSxG97L9jreyPGyJyPS1fCgqvAYXEpK9oLWiawSVhHLpBZYnOeCxPSTJ_uydpCZjonJwxoRUeBg"
+Exception Details: No Exception
+
+Logid - 99808422-2307-4f8b-bf8b-ba516fd50b3a
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/getdashboarddata
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 59a757d8-fbdc-4331-9890-8e35a608b063
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcremtXon4XCn_y2rgba3vbax_Mihushp1dkNfFtSveEg"
+Exception Details: No Exception
+
+Logid - 3fd8a9db-fbbc-4d82-94ba-260fef1ba99f
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - d70c3c49-e98e-4a48-8415-123702db0a49
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 80c121ae-5800-453e-b0bf-39a5ee386a62
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcremtXon4XCn_y2rgba3vbax_Mihushp1dkNfFtSveEg"
+Exception Details: No Exception
+
+Logid - a8ac4abe-9ca2-478c-8959-2885a01562dd
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oNCOTFjl-el7_I3A-dfmjC4J6fC9xecvJOrL7KRWEJT6Ofcs4KU5XBdZ-zpKpS_zUg4MksZffdjckTiqSixZ74zy0a1FYBu1OwVAdXCaEyhcXg6ma074Ab54HTm8diRdU"
+Exception Details: No Exception
+
+Logid - 17c90392-aa3f-4507-bc7a-e31f50649410
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oNCOTFjl-el7_I3A-dfmjCEi3gfc3cRCwPDYJcVkCtMsVME-erEz3fE-O804ReEuuT2xz7v_9UvjFnbHyMiKBaqJ3pzKt5QsReGHNlS6v7kH8o_fIsAmDrd8Iw-B9KsGU"
+Exception Details: No Exception
+
+Logid - 1032e09b-1ff3-412e-9ef2-8473c2c86780
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/authenticate
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rBIOEcKe9T8vfkWtTp6wxg9cI7JYcYLVbHQ5r_5mdznl5UkxRuGX5tH5u-PGhIBnaMWgrRndpfDnIxz0UEGED6rTePOOBwNruq8o6f_weK1KGQefhzP0MIKvdg9ghQBOVcpz6oTte8jfYLLOkcHWAJOjTW8e8AMLOtzUZELEyKK2ozBJFSINLQkzncPqg1OJ22QZMyJy-cRodJYqZ9olKnhT_0r51mQrFwp1fidQPT1LKU674g-AyXN-4Hr1K1kZ9OndVrWLmF7YUZugIgovknNJXH0Nn5ua9XoXpNarqDShvx5TRiA7WlHzH0dKS18LcQUGtCsIy953RAl4zc8OMnsNkz3NSoraGnJ1Jn1zyUJlWHUcO7tpReuGLBU0A6T6c-doptdv51SMcnNhOan3kcNJpOA6WsppWFiz2gVx3dYzni_KAOnfKAHnNVndx1JWZco7WbYeTXCUZBGrP5KEHv4srWe05ZmBv8weq3a5uxTVEOrV-FUv3IcfhDpiqVy_Ozb9CKmR3jfxDj_XbeQnTf6GXiv5ornfDT0hZ4J6ZkUhH2wU52Ep_n6ETwQYRHOusQ7y_nEAzQRNQkjVJjOPbs0gJw4YUrhY4ysncQ0IrJ690olO27Du5xaoO3HYoOhrEqxhwjCMet6T97tbcjLuEBVzlq8ewRmF7cXcdTFYmcIe9wCrS13YZrUp8PS6jg_w-D1_BosK-39n4ZjTO-KStZox6HQtJLroDeB_KRB5hqF9Qqje6ImT-whOQRoDQ0uHDmVXhrXl7iySR1ts3JxUG87UySRomPmVZxRHwS8oZ6XQgaQ2MS5-lN7p0nQ_mY-ayjoXutEAea3XMtVpudHgCkTA"
+Exception Details: No Exception
+
+Logid - f343c42c-9a60-4f4f-8dcf-88575bc085e4
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/getdashboarddata
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - a590f592-a378-43e4-8960-e237b1135cbd
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 7185ccc7-8301-4140-bdb4-c84ae44843e7
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 8ee5bcb9-9cfd-44bc-a62d-3facd827a388
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/role/getallroles
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 6abdea1f-b8cd-4833-9331-81a63785e783
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - 46be19df-cf84-404d-b934-b8dc575bb721
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79pNOq5bJF_RPsNeMEMxtQPL4EEzzpYM-X9nwF1OZK1R_eamQL8VD4ZRGwx6zGgDcF5tte5UjvksTs1jtfauj7otGAyEEcOIucWk0h0nGdrl2Q"
+Exception Details: No Exception
+
+Logid - a98fccd8-6599-4b5b-b9c7-471b83d2cdb7
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79pNOq5bJF_RPsNeMEMxtQPLCGWaBjVeIJS_SboxquUIRgGZIiAaJ8K5InKk7SFzUC8lXN6YnQAAU7IXOplFupbrLCsCvf9bvcCithVrzkY56VwSbhuNVDb8TThyKo3ghms"
+Exception Details: No Exception
+
+Logid - 83f4c137-cba6-45fd-9e95-39ad3f7d2956
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79pNOq5bJF_RPsNeMEMxtQPL4EEzzpYM-X9nwF1OZK1R_eamQL8VD4ZRGwx6zGgDcF5tte5UjvksTs1jtfauj7otGAyEEcOIucWk0h0nGdrl2Q"
+Exception Details: No Exception
+
+Logid - 85b9ca1f-af5e-4f8e-a874-69c12d104c01
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oNCOTFjl-el7_I3A-dfmjCEi3gfc3cRCwPDYJcVkCtMsVME-erEz3fE-O804ReEuuT2xz7v_9UvjFnbHyMiKBaqJ3pzKt5QsReGHNlS6v7kH8o_fIsAmDrd8Iw-B9KsGU"
+Exception Details: No Exception
+
+Logid - ed5587fb-ac01-4364-9ae3-1c5ee8c7bd23
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oNCOTFjl-el7_I3A-dfmjC4J6fC9xecvJOrL7KRWEJT6Ofcs4KU5XBdZ-zpKpS_zUg4MksZffdjckTiqSixZ74zy0a1FYBu1OwVAdXCaEyhcXg6ma074Ab54HTm8diRdU"
+Exception Details: No Exception
+
+Logid - 4aa9f531-e51c-44c8-9991-526fb996ae6b
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oNCOTFjl-el7_I3A-dfmjCEi3gfc3cRCwPDYJcVkCtMsVME-erEz3fE-O804ReEuuT2xz7v_9UvjFnbHyMiKBaqJ3pzKt5QsReGHNlS6v7kH8o_fIsAmDrd8Iw-B9KsGU"
+Exception Details: No Exception
+
+Logid - f069d8f9-6cbd-415e-9da4-1a024101d8f3
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oNCOTFjl-el7_I3A-dfmjC4J6fC9xecvJOrL7KRWEJT6Ofcs4KU5XBdZ-zpKpS_zUg4MksZffdjckTiqSixZ74zy0a1FYBu1OwVAdXCaEyhcXg6ma074Ab54HTm8diRdU"
+Exception Details: No Exception
+
+Logid - feea1f4a-4f21-4915-bbfa-91cbfe3df7bb
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/user/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oNCOTFjl-el7_I3A-dfmjCEi3gfc3cRCwPDYJcVkCtMsVME-erEz3fE-O804ReEuuT2xz7v_9UvjFnbHyMiKBaqJ3pzKt5QsReGHNlS6v7kH8o_fIsAmDrd8Iw-B9KsGU"
+Exception Details: No Exception
+
+Logid - 9addc0c6-933c-483d-9197-064c99b4fca3
+
+Date Time: 11-06-2025 07:57 AM
+Module Name: /api/setting/getsettingsdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "QvdjpQxv1Xurgl5OeJvhhw"
+Exception Details: No Exception
+
+Logid - b9ea6dee-1aeb-4e8f-9189-d675c7a226b6
+
+Date Time: 11-06-2025 07:58 AM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcYf24Pr-uxJXyu-muCiAeYt9WcLAxPylVd4qIreUAkOc"
+Exception Details: No Exception
+
+Logid - f7f4ca52-ac3c-4b73-a538-1701a67d55f4
+
+Date Time: 11-06-2025 05:11 PM
+Module Name: /api/stock/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 2da51d38-0de0-49e0-9dd7-f3ace97ed4d3
+
+Date Time: 11-06-2025 05:12 PM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - 89c7ca2a-4a3b-4384-8f09-15d76ecab0e2
+
+Date Time: 11-06-2025 05:12 PM
+Module Name: /api/stock/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 71def311-5f7e-41aa-90d8-a18b8854496d
+
+Date Time: 11-06-2025 05:12 PM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - ff6c3fb5-83cc-413b-81eb-7ff3e7e044fa
+
+Date Time: 11-06-2025 05:12 PM
+Module Name: /api/stock/detail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "CRrNn_WH4Evi6tzgUhrxllCRyK1wzF8FhhXJ6L_0m5Y"
+Exception Details: No Exception
+
+Logid - e67968d9-a354-4f4c-93d7-41404e778d43
+
+Date Time: 11-06-2025 05:12 PM
+Module Name: /api/user/getallproducts
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - eaa00888-f3b9-42a4-91d8-a5138806954a
+
+Date Time: 11-06-2025 05:12 PM
+Module Name: /api/user/getallsupplier
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 7666187e-418e-43db-a3af-466390e44aab
+
+Date Time: 11-06-2025 05:12 PM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - dec017d2-b7bf-4822-a9d6-c986d7fa84e1
+
+Date Time: 11-06-2025 05:13 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 48d1ea1b-b21b-4925-aa89-a997b9449c87
+
+Date Time: 11-06-2025 05:13 PM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - 73850b69-445b-4f50-82b9-8b8a23ee3be1
+
+Date Time: 11-06-2025 05:17 PM
+Module Name: /api/stock/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 4fe0edc1-6c11-46fb-bd23-34d4eee627d8
+
+Date Time: 11-06-2025 05:17 PM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - d5a16ad7-4a3a-4d35-960a-2fd05e36ab43
+
+Date Time: 11-06-2025 05:19 PM
+Module Name: /api/user/getallproducts
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 4b08136e-f60b-44a4-9390-b1786ca9d12c
+
+Date Time: 11-06-2025 05:19 PM
+Module Name: /api/user/getallsupplier
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 46bf188e-5f55-4141-8721-e84e474a8b26
+
+Date Time: 11-06-2025 05:19 PM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - 170ba305-47b9-42f9-9723-cbef1cf528fd
+
+Date Time: 11-06-2025 05:20 PM
+Module Name: /api/stock/update
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kZZU16VpOD2-qoRe_m6T7AWfM2l1_qk75o4euWtGbqGV30K_0cXZxmST9PyNu7HxH-myScP6o7YIjmZSrsakFSASFxk-OJ0RhnKEYG_UL_CDBWyxCjFat0IAfua0XClJs84ML6ZwAOGJhvRbFagtnyEejKC-aOR0Ryoa_5HFet7sV9ovIGEV6Ds0OkIMD_LIu18hNAKYwBfp2gol4IVgLKoJGJqwaU9eSuHDeplDHyqHERmkAhGfANqCz1p9lx8Jf40x2BgC0t1XLt0oGyD5Z-zmjG8ugYOucZ7e1tSCAtUuMeux6GC0plH6hORVibUomlLeaCmfgeIGedfIUt_x75KnctCpyzKmGdsXWmdDc9ws-tLE667bdRCB2tgHYzEDx2LgFUVZ25qXCAS3wZxSRnWyMPLAvI764eRoU-hbSPmxiWkRmxvmH9c3kuCSSdwORimKdsJPCvNyX_XH6rBgQt8Tz9sZNtN2IeKMiqvBqAm0JU8HinU65XRQtorjn3oONpjDNt8loEdoZliefGzIrBqOPErDe0ClBk59rfXHPLdoMWNwD2yhjn4pHEiZawFaWnJeXQYbKn8pngyCGdx_eil6V9b2Pw1vqmR7t4fXNjwSxikx0H8WLTuSEjueE0HktizmpwPF65DjNbKWr0WJYT5JeFyAb5uWiKJCsE1KRVIWAwwciXdV56HHhDgf09VlXkHBYEukYymDx_yU-x4MNjUwnLlUe1lG8_gdqBRgD9h87sPJiE31KUAmJgiVyUr7BiTR45A9-9EfxXAqvp6fJQZrReL6neliNsRzmF_7i4vODD45ghrUkYpAZrt64GoOKor7Gk4HdjyjaILEg98cRYh-AsBu9tR0qZ_PV2q8-EzGpHst6IvYxGfmBjkO4XZqcvJVuCaDDNf64TvcGjcb64tmddgDFFiC9tX9KzdKj6_u7iaOxN04crT5qUf7KCLDBmD6QOcW1KPKQP0tSz3St8BjNq9kTUHeDv6Gsb1HXyxlyi4kLbRk0_m50K9TL7JFKMUi-CF-MDJon3JgZFS9e9pRXRY8cDxKPdXXdSIp1UnFmh_3poHOTow5kbRbZw2wUu2PwfVD6pw4DbdbrnHecIvHcsB3sFkeFUEJu6vOcVy20lK21EIKkPOc91kN5Z2NBxuf4kxfyCjEcQ7Y4Hla3chHW1mkhkqv4XWAlHdteMQ5nW88p3pCnrW7fBQ9LwpnJA"
+Exception Details: No Exception
+
+Logid - 4bd76715-72a8-47d2-8592-1c464556a729
+
+Date Time: 11-06-2025 05:20 PM
+Module Name: /api/stock/update
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kZZU16VpOD2-qoRe_m6T7AWfM2l1_qk75o4euWtGbqGV30K_0cXZxmST9PyNu7HxH-myScP6o7YIjmZSrsakFSASFxk-OJ0RhnKEYG_UL_CDBWyxCjFat0IAfua0XClJs84ML6ZwAOGJhvRbFagtnyEejKC-aOR0Ryoa_5HFet7sV9ovIGEV6Ds0OkIMD_LIu18hNAKYwBfp2gol4IVgLKoJGJqwaU9eSuHDeplDHyqHERmkAhGfANqCz1p9lx8Jf40x2BgC0t1XLt0oGyD5Z-zmjG8ugYOucZ7e1tSCAtUuMeux6GC0plH6hORVibUomlLeaCmfgeIGedfIUt_x75KnctCpyzKmGdsXWmdDc9ws-tLE667bdRCB2tgHYzEDx2LgFUVZ25qXCAS3wZxSRnWyMPLAvI764eRoU-hbSPmxiWkRmxvmH9c3kuCSSdwORimKdsJPCvNyX_XH6rBgQt8Tz9sZNtN2IeKMiqvBqAm0JU8HinU65XRQtorjn3oONpjDNt8loEdoZliefGzIrBqOPErDe0ClBk59rfXHPLdoMWNwD2yhjn4pHEiZawFaWnJeXQYbKn8pngyCGdx_eil6V9b2Pw1vqmR7t4fXNjwSxikx0H8WLTuSEjueE0HktizmpwPF65DjNbKWr0WJYT5JeFyAb5uWiKJCsE1KRVIWAwwciXdV56HHhDgf09VlXkHBYEukYymDx_yU-x4MNjUwnLlUe1lG8_gdqBRgD9h87sPJiE31KUAmJgiVyUr7BiTR45A9-9EfxXAqvp6fJQaLP1H1mQAxCEjK32A1rF2bq8JJy6zWvfN2wQ_moYdOEtbxDuw50rlBkgQRQ_xpsK_J90S97crSuUjpcVDSSuDpJCLpxFFKAwahsvv8gIVoWYGq79bPFPFQyr-fz-4V8IthnY99Qkr6P_C7VPYitj7LQPWVLrGsEj4vBhhCmZws4H05wHTEDGD3noINo7jJSWL5aGdPqsCiruC9WEQT9qNXuMMuaNr7waYK-sBqRNK0ww9JHRHFFZ63WU1Df13leb_NZKeD1c90U8OAaE1Wora7a617O8A91wP7DmQPdtOc3vpJlc5bhDzInkUqIwkMoscvsbinUWr3SOIY4csELEKRfEmdFuR_pR4Ubi4vA-DLs5XalocuWiKN4q6tx7wPjtcT5oAwot4fR-KSHU4wxyMJ2mqGgrWg8BuM1ZhOGhwAKw"
+Exception Details: No Exception
+
+Logid - 0eccff02-9545-4424-827a-2290c4881ff1
+
+Date Time: 11-06-2025 05:20 PM
+Module Name: /api/stock/update
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kZZU16VpOD2-qoRe_m6T7AWfM2l1_qk75o4euWtGbqGV30K_0cXZxmST9PyNu7HxH-myScP6o7YIjmZSrsakFSASFxk-OJ0RhnKEYG_UL_CDBWyxCjFat0IAfua0XClJs84ML6ZwAOGJhvRbFagtnyEejKC-aOR0Ryoa_5HFet7sV9ovIGEV6Ds0OkIMD_LIu18hNAKYwBfp2gol4IVgLKoJGJqwaU9eSuHDeplDHyqHERmkAhGfANqCz1p9lx8Jf40x2BgC0t1XLt0oGyD5Z-zmjG8ugYOucZ7e1tSCAtUuMeux6GC0plH6hORVibUomlLeaCmfgeIGedfIUt_x75KnctCpyzKmGdsXWmdDc9ws-tLE667bdRCB2tgHYzEDx2LgFUVZ25qXCAS3wZxSRnWyMPLAvI764eRoU-hbSPmxiWkRmxvmH9c3kuCSSdwORimKdsJPCvNyX_XH6rBgQt8Tz9sZNtN2IeKMiqvBqAm0JU8HinU65XRQtorjn3oONpjDNt8loEdoZliefGzIrBqOPErDe0ClBk59rfXHPLdoMWNwD2yhjn4pHEiZawFaWnJeXQYbKn8pngyCGdx_eil6V9b2Pw1vqmR7t4fXNjwSxikx0H8WLTuSEjueE0HktizmpwPF65DjNbKWr0WJYT5JeFyAb5uWiKJCsE1KRVIWAwwciXdV56HHhDgf09VlXkHBYEukYymDx_yU-x4MNjUwnLlUe1lG8_gdqBRgD9h87sPJiE31KUAmJgiVyUr7BiTR45A9-9EfxXAqvp6fJQaLP1H1mQAxCEjK32A1rF2bq8JJy6zWvfN2wQ_moYdOEtbxDuw50rlBkgQRQ_xpsK_J90S97crSuUjpcVDSSuDpJCLpxFFKAwahsvv8gIVoWYGq79bPFPFQyr-fz-4V8IthnY99Qkr6P_C7VPYitj7LQPWVLrGsEj4vBhhCmZws4H05wHTEDGD3noINo7jJSWL5aGdPqsCiruC9WEQT9qNXuMMuaNr7waYK-sBqRNK0ww9JHRHFFZ63WU1Df13leb_NZKeD1c90U8OAaE1Wora7a617O8A91wP7DmQPdtOc3vpJlc5bhDzInkUqIwkMoscvsbinUWr3SOIY4csELEKRfEmdFuR_pR4Ubi4vA-DLs5XalocuWiKN4q6tx7wPjtcT5oAwot4fR-KSHU4wxyMJ2mqGgrWg8BuM1ZhOGhwAKw"
+Exception Details: No Exception
+
+Logid - 61ad29ce-fc1b-405b-8788-d62ad11d0449
+
+Date Time: 11-06-2025 05:20 PM
+Module Name: /api/stock/update
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kZZU16VpOD2-qoRe_m6T7AWfM2l1_qk75o4euWtGbqGV30K_0cXZxmST9PyNu7HxH-myScP6o7YIjmZSrsakFSASFxk-OJ0RhnKEYG_UL_CDBWyxCjFat0IAfua0XClJs84ML6ZwAOGJhvRbFagtnyEejKC-aOR0Ryoa_5HFet7sV9ovIGEV6Ds0OkIMD_LIu18hNAKYwBfp2gol4IVgLKoJGJqwaU9eSuHDeplDHyqHERmkAhGfANqCz1p9lx8Jf40x2BgC0t1XLt0oGyD5Z-zmjG8ugYOucZ7e1tSCAtUuMeux6GC0plH6hORVibUomlLeaCmfgeIGedfIUt_x75KnctCpyzKmGdsXWmdDc9ws-tLE667bdRCB2tgHYzEDx2LgFUVZ25qXCAS3wZxSRnWyMPLAvI764eRoU-hbSPmxiWkRmxvmH9c3kuCSSdwORimKdsJPCvNyX_XH6rBgQt8Tz9sZNtN2IeKMiqvBqAm0JU8HinU65XRQtorjn3oONpjDNt8loEdoZliefGzIrBqOPErDe0ClBk59rfXHPLdoMWNwD2yhjn4pHEiZawFaWnJeXQYbKn8pngyCGdx_eil6V9b2Pw1vqmR7t4fXNjwSxikx0H8WLTuSEjueE0HktizmpwPF65DjNbKWr0WJYT5JeFyAb5uWiKJCsE1KRVIWAwwciXdV56HHhDgf09VlXkHBYEukYymDx_yU-x4MNjUwnLlUe1lG8_gdqBRgD9h87sPJiE31KUAmJgiVyUr7BiTR45A9-9EfxXAqvp6fJQZrReL6neliNsRzmF_7i4vODD45ghrUkYpAZrt64GoOKor7Gk4HdjyjaILEg98cRYh-AsBu9tR0qZ_PV2q8-EzGpHst6IvYxGfmBjkO4XZqcvJVuCaDDNf64TvcGjcb64tmddgDFFiC9tX9KzdKj6_u7iaOxN04crT5qUf7KCLDBmD6QOcW1KPKQP0tSz3St8BjNq9kTUHeDv6Gsb1HXyxlyi4kLbRk0_m50K9TL7JFKMUi-CF-MDJon3JgZFS9e9pRXRY8cDxKPdXXdSIp1UnFmh_3poHOTow5kbRbZw2wUu2PwfVD6pw4DbdbrnHecIvHcsB3sFkeFUEJu6vOcVy20lK21EIKkPOc91kN5Z2NBxuf4kxfyCjEcQ7Y4Hla3chHW1mkhkqv4XWAlHdteMQ5nW88p3pCnrW7fBQ9LwpnJA"
+Exception Details: No Exception
+
+Logid - 328cc7c8-3acb-46f5-af85-206fffc3d2e7
+
+Date Time: 11-06-2025 05:45 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 3d1efec4-8d67-48f7-8e7a-cefd8786b588
+
+Date Time: 11-06-2025 05:45 PM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - 80159bad-f86f-4457-902b-cc5248a87bf2
+
+Date Time: 11-06-2025 05:45 PM
+Module Name: /api/stock/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - 7571cbf4-62a6-4a2c-a0b4-79e366dea8eb
+
+Date Time: 11-06-2025 05:45 PM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - 97ae14b0-a8a0-4710-9719-b5f033a1acd6
+
+Date Time: 11-06-2025 05:45 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79ro6xHLwSsfjPV6dPvkiIk1aPl_MPzpctmNZGJXw5znYUZ-dP1MVlb6QOxActvpxCJZzXnMxMp-7TCqjxmvKcaP8ecCKLywX9KBvmAsedNgNQ"
+Exception Details: No Exception
+
+Logid - b5cd101a-6e7e-4b96-bb2e-00e6f585cba7
+
+Date Time: 11-06-2025 05:45 PM
+Module Name: /api/notification/notifylist
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "YOY-57VsmXBkevHUdXJP2MuaUOr-uCb1Tnbp05I6BwOwJB-LNwBbIe642IjQm_f4LvioejeEbw1BHgHTS_diohpVdfCmx3ltyjFYN8zKmEPGQiS8TuUyxlHbIlFs88bLnFk2Xrsdo8CGR8fRdCNTfUN9-CjCamvwmjb-hDRJbeOJHNHGx5qvgK5cVYPqcMJYOve8P2QcmB5tysrDVYllQm9L-gwqsZYVGdGmBLzlizd_IsQDQAA0CeVPEK1DcZ179FtufOpYnPMmjljw8qvfbziRjI2IB3MS7XcEHzgaZWMAbPX-X2IZxcHqmu9Ijd40KtlIvEd8d27-TaKdPLcJuDQYrF_MDj1zBVDhze0ImU6D9ZnOiyybf67hoUB2x0rB8Ps3BDD9VVay_HOOukM2kXtKiwz5E56z6iWv-Ga8X-CE4M2gkoHz9_MOOwuawwid15lxKcyhL2dLG3zMGNIG0PXxx75fQKAXf0Lx3g_ICH5Fsa_WPqdfMnscRR7ydGH8QDzm1XsK2klhnuetvfqqodVgCeF_znlY0wc2vfKwSP6QVa1V_Z51WV7dT07roy-wj3uWIGIk55L2jnP7m4dCPObqNXhRGrOG2HxXCi7_x2K-LF8tndMjgh-8MFPlXeVFLS4sJmYABpZJn-5SZVYN-Ji7iZ6dSp78RFcw86s8Oha9fOHuIxb2zHazw8eRr21MPfofiyl54qpctl7rSx6MaA5_NbPcpUHOPG2-2x0vjk_kEEmvtsDRuEZTG4ZavUjweMhK872m4-2ICqIElFdpAnNxJRL1g5SDE8RKHjG6GIbyxyq_VEDSFpVhD-I_5uw3qbV0NlSEYKcZ-Ew24ifuemsPt8M8tz9wkZMO32KxO2R9WGPruaAQLV6o_K9-1ULUato7DIcy13O6JTk9T0yaBbohTYfkOpIVsZSKXASxaCATvzQNOwFWgiGOtp-Q7hqng_fYui8GVlfG6PugrxhXIMhoIRMAo23u9dSfROU45ABd3Ak2S4U2rZNtv-fGdIcaNtF3zdaMn668-jM_UTFoiEqJVHmJUN3U3Gb5he9LRvCe_bMpzS2Rav4epYyVxDVcwR6SZ2bA09TS2d7MampjwPINuVR2SV2RyO-zYK5N8UA"
+Exception Details: No Exception
+
+Logid - 662f78dd-4855-455f-aecd-ddd061442b9f
+
+Date Time: 11-06-2025 05:46 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qiov8hh2vuiecjal39cRPnPDlsXrObWoxVQZrlqiA_J9o-xnM43o95aKKVqoQx20tAvHAMJucQfp2oEmH5E9hA3BiEtxxuFrdECKL-jvRZsvZHizXO0Txm-qmux0-1Q6c"
+Exception Details: No Exception
+
+Logid - 9008aef5-15a2-4d1a-870a-b57c66bf36b9
+
+Date Time: 11-06-2025 05:46 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qiov8hh2vuiecjal39cRPnlFY8AQZ5ajMcFhvOzN6iFKWwMCKoIe8NbTSeM61d4zOhFLvf77XP7Mb-_gQJw4ZCWAOfXSPrrXTT2UwjExWtW0_eXSpdZaDZ98DL0rZJCJU"
+Exception Details: No Exception
+
+Logid - 308ee788-a9ea-44a4-be99-f90028af0ec6
+
+Date Time: 11-06-2025 05:46 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qrQAFAZv5IYot7RgYcRMiY_0zNJTVtlESP-8nvDFskRymtEXnU9WvU_Q6lsIGZmQbb7GjmHF40i7GX2Mu4-AXxYCFV8oAmzeq5QLPoRny_D6qX1cMfe6VVbr2ySPQkEGM"
+Exception Details: No Exception
+
+Logid - f1109e75-fef8-4771-9171-77fab552926d
+
+Date Time: 11-06-2025 05:46 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qrQAFAZv5IYot7RgYcRMiY_0zNJTVtlESP-8nvDFskR5EY6DXZjUI-iw0ciKVXlosU5qWBcwlhMgHAbIrq44B_FSqinZVUOTeK7oUU6C489eTJ46btKonHrghSO2D77Ks"
+Exception Details: No Exception
+
+Logid - 09b69699-e0ef-44d8-ab60-f97dbb152f50
+
+Date Time: 11-06-2025 05:46 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qrQAFAZv5IYot7RgYcRMiY_0zNJTVtlESP-8nvDFskRymtEXnU9WvU_Q6lsIGZmQbb7GjmHF40i7GX2Mu4-AXxYCFV8oAmzeq5QLPoRny_D6qX1cMfe6VVbr2ySPQkEGM"
+Exception Details: No Exception
+
+Logid - db0e2c41-fe76-477d-b268-b72f433ab953
+
+Date Time: 11-06-2025 05:46 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oACyp15v41KuGJPMoxxzA1Jr_ANbxh3L0Yi9FTvRr8lucrYdckeb2l-3EHMxoL0S02W3g4J8ACWiTWP3UYt8mMCl9B0_0BZpOSMeuUvWfphzaMkVrUl-AAjQUV-vO9QrQ"
+Exception Details: No Exception
+
+Logid - 7a5dae99-51bc-4fdd-aa66-484f94ec561b
+
+Date Time: 11-06-2025 05:46 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79oACyp15v41KuGJPMoxxzA1q-KcMvNJB-3PToW9hCUPAnvNrinZ-QU-P-cltFfDDNvQo75vlsI-1M5ytusb5Jt2K0WEQTCBQV4im8u69sGDRKPy1UFi8SN_EfKu6GDBGxM"
+Exception Details: No Exception
+
+Logid - 04bc2680-e992-4a6f-be3a-b42382854932
+
+Date Time: 11-06-2025 05:46 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - 0058f793-694c-4539-9598-1ce7f3db9535
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - 15641b49-c9da-44f2-8165-56c52185dce1
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - 73c97ba0-703e-499e-ade5-f79aed146209
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - a7ad2cc1-4abb-44bf-a2bf-390f01534be3
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - b789a4ff-36c9-41ed-9979-4a0294518f23
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - 3d9522fd-a4c9-498a-812f-cb8ad3eeb9a5
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - 504fc6f9-2651-4ea7-8f11-857a5ee84573
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - 60f04054-fb77-4384-9e57-ee8768c2c0a4
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - 59f51d95-3a86-4620-9c1b-9701276b32ef
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - 813f0fce-412d-4dce-be55-06a3d654322b
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - 1b98cf19-fa68-449d-8b3f-1a7b36cc41b9
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - 03640ae7-18a3-49a0-839e-b9bf903a9df2
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - 1ee747ad-a6b0-4aae-9a80-2964a124716e
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - 14e2b851-f84a-4ef0-8a70-e2dd5111592e
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - 6de12e38-d569-43f1-b44e-767a8199441a
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - 438f76b0-8697-4056-b281-fd6672dda4ae
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - 5b435ced-9936-4c2f-a6be-51b9080c7f3b
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - eb89d13b-94af-4e84-b2f7-d75b1def7e3c
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - f5a1cafb-4444-4a66-a977-716807d75afb
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - 6c00a50e-3327-442a-aae9-544c493f4367
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - 5790204b-6a5d-417b-81c1-bb2539216515
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception
+
+Logid - 0471a769-1790-4368-89cf-0765977113cf
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfz2auvWs4mv8UcOvNw8FYxmeWYkk3-SkBXB-Id2KvM22T7VpyKLtKZTPPqCTD8C-OIqnOQT_xwYq6gHDgvm7E2y0"
+Exception Details: No Exception
+
+Logid - b179b3be-55f8-4912-afb9-954f58593d88
+
+Date Time: 11-06-2025 05:47 PM
+Module Name: /api/discount/list
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: "of6dkbq3_GfUX8nq5DhunywG44h7qz6rPQhgsw_x79qpc-d7yf2RLIlh4mdO-fpAuj4Q4Z_mQD0xU5MM8jxfzz4AtvHbeHJEOrcTsvo8mU9ADQlOIGQlqxaD0kYlUfO6L1hRjdNxomPK3FqBgycilvB0MJu3hZHKv4SMivO3bQU"
+Exception Details: No Exception

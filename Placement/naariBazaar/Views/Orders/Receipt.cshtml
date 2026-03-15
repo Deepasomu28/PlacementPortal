@@ -1,0 +1,221 @@
+﻿@using Core.Entities
+@model OrderInfo
+
+@{
+    ViewData["Title"] = "Order Receipt";
+    Layout = null;   // <-- IMPORTANT: no sidebar/header/footer
+}
+@{
+    string paymentColor = Model.PaymentStatus == "Paid"
+        ? "color: green;"
+        : Model.PaymentStatus == "Pending"
+            ? "color: orange;"
+            : "color: gray;";
+}
+@{
+
+    string deliveryColor = Model.DeliveryStatus == "Delivered"
+        ? "color: green;"
+        : Model.DeliveryStatus == "Pending"
+            ? "color: orange;"
+            : "color: red;";
+}
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8" />
+    <title>Order Receipt</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 30px;
+            color: #333;
+        }
+
+        .invoice-box {
+            max-width: 800px;
+            margin: auto;
+            padding: 25px;
+            border: 1px solid #eee;
+            box-shadow: 0 0 10px rgba(0,0,0,0.15);
+            line-height: 24px;
+            font-size: 14px;
+        }
+
+        .title {
+            font-size: 24px;
+            font-weight: bold;
+            text-align: center;
+            margin-bottom: 20px;
+        }
+
+        .section-title {
+            font-weight: bold;
+            font-size: 16px;
+            margin-top: 20px;
+            border-bottom: 1px solid #ccc;
+            padding-bottom: 4px;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 12px;
+        }
+
+            table th {
+                background: #f5f5f5;
+                padding: 8px;
+                text-align: left;
+                border-bottom: 1px solid #ddd;
+            }
+
+            table td {
+                padding: 8px;
+                border-bottom: 1px solid #eee;
+            }
+
+        .total-row td {
+            font-weight: bold;
+            border-top: 2px solid #000;
+        }
+
+        .flex {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+        }
+
+        .label {
+            font-weight: bold;
+        }
+    </style>
+</head>
+
+<body>
+    <div class="invoice-box">
+
+        <div class="title">Order Receipt</div>
+
+      
+        <!-- CUSTOMER INFO -->
+        <div class="section-title">Customer Details</div>
+
+        <table style="width:100%; margin-top:10px; border-collapse:collapse;">
+            <tr>
+                <td style="width:50%; padding:5px; border-bottom:none;">
+                    <strong>Customer Name:</strong> @Model.CustomerName
+                </td>
+                <td style="width:50%; padding:5px; border-bottom:none;">
+                    <strong>Phone Number:</strong> @Model.PhoneNumber
+                </td>
+            </tr>
+            <tr>
+                <td style="padding:5px; border-bottom:none;">
+                    <strong>Order Date:</strong> @Model.OrderDate.ToString("dd-MMM-yyyy")
+                </td>
+                <td style="padding:5px; border-bottom:none;">
+                    <strong>City:</strong> @Model.City
+                </td>
+            </tr>
+            <tr>
+                <td style="padding:5px; border-bottom:none;">
+                    <strong>Address:</strong> @Model.AddressLine1, @Model.AddressLine2
+                </td>
+                <td style="padding:5px; border-bottom:none;">
+                    <strong>State:</strong> @Model.State
+                </td>
+            </tr>
+            <tr>
+                <td style="padding:5px; border-bottom:none;">
+                    <strong>Country:</strong> @Model.Country
+                </td>
+                <td style="padding:5px; border-bottom:none;">
+                    <strong>Zip Code:</strong> @Model.ZipCode
+                </td>
+            </tr>
+        </table>
+
+
+
+        <!-- ORDER ITEMS -->
+        <div class="section-title">Order Items</div>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Product Name</th>
+                    <th>Unit</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                    <th>Discount (%)</th>
+                    <th>GST (%)</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+
+            <tbody>
+                @{
+                    decimal pdfGrandTotal = 0M;   
+                }
+                @if (Model.Items != null && Model.Items.Any())
+{
+                    foreach (var item in Model.Items)
+                    {
+                        var baseAmount = item.Quantity * item.Price;
+                        var discountAmount = (baseAmount * item.Discount) / 100;
+                        var taxableAmount = baseAmount - discountAmount;
+                        var gstAmount = (taxableAmount * item.GST) / 100;
+                        var finalTotal = taxableAmount + gstAmount;
+                        pdfGrandTotal += finalTotal;   
+
+                        <tr>
+                            <td>
+                                @item.ProductName
+                            </td>
+                            <td>@item.Unit</td>
+                            <td>@item.Quantity</td>
+                            <td>@item.Price</td>
+                            <td>@item.Discount</td>
+                            <td>@item.GST</td>
+                            <td>@finalTotal.ToString("0.00")</td>
+                        </tr>
+                       }
+                    }
+                    else {
+                        <tr>
+                            <td colspan="6" style="text-align:center;">No items added yet.</td>
+                        </tr>
+                    }
+                <tr class="total-row">
+                    <td colspan="6" style="text-align:right;">Grand Total:</td>
+                    <td>@pdfGrandTotal.ToString("0.00")</td>   
+                </tr>
+            </tbody>
+        </table>
+
+        <!-- PAYMENT INFO -->
+        <div class="section-title">Payment Details</div>
+        <div class="flex"><span class="label">Payment Type:</span> <span>@Model.PaymentMethod</span></div>
+        <div class="flex">
+           <span class="label">Payment Status:</span> <span style="@paymentColor; font-weight: bold;">@Model.PaymentStatus</span>
+        </div>
+
+        <!-- DELIVERY -->
+        <div class="section-title">Delivery Details</div>
+        @if (!string.IsNullOrWhiteSpace(Model.DeliveryType))
+                {
+                       <div class="flex"><span class="label">Delivery Type:</span> <span>@Model.DeliveryType</span></div> 
+                }
+        <div class="flex">
+            <span class="label">Delivery Status:</span> <span style="@deliveryColor; font-weight: bold;">@Model.DeliveryStatus</span>
+        </div>
+        @if (!string.IsNullOrWhiteSpace(Model.DeliveryPerson))
+        {
+            <div class="flex"><span class="label">Delivery Person:</span> <span>@Model.DeliveryPerson</span></div>
+        }
+        
+    </div>
+</body>
+</html>

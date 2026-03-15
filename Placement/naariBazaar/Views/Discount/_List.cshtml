@@ -1,0 +1,71 @@
+﻿@using Core.Entities
+@model List<DiscountInfo>
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+@using Newtonsoft.Json
+@inject naariBazaar.Helper.SessionManager sessionManager
+
+@{
+    var permissionJson = sessionManager.PermissionList ?? "[]";
+    var permissions = JsonConvert.DeserializeObject<List<dynamic>>(permissionJson);
+
+    var orderPermission = permissions
+        .FirstOrDefault(p => p.Module != null && p.Module.ToString() == "Discounts");
+
+    bool canEdit = orderPermission != null && orderPermission.Edit == true;
+    bool canDelete = orderPermission != null && orderPermission.Delete == true;
+    bool canView = orderPermission != null && orderPermission.View == true;
+}
+@if (Model != null && Model.Count > 0)
+{
+    foreach (DiscountInfo discount in Model)
+    {
+        <tr class="hover:bg-gray-50 transition">
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700" style="display:none;">@discount.Id</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900 font-medium" style="display:none;">@discount.DiscountName</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700" style="display:none;">@discount.DiscountCode</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900 font-medium">
+                @(discount.DiscountName + " - " + discount.DiscountCode)
+            </td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@discount.DiscountType</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@discount.StartDate.ToString("dd-MM-yyyy")</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@discount.EndDate.ToString("dd-MM-yyyy")</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@discount.DiscountAmount</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@discount.Type</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm">
+                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full
+                   @(discount.IsActive
+                    ? "bg-green-100 text-green-800"
+                    : "bg-red-100 text-red-800")">
+                    @(discount.IsActive ? "Active" : "Inactive")
+                </span>
+            </td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm flex space-x-3">
+@if (canEdit)
+        {
+                <button onclick="window.top.location.href=baseURLPath+'/discount/detail?id=@discount.Id';"
+                        class="text-indigo-600 hover:text-indigo-900" title="Edit">
+                    <i class="fas fa-edit"></i>
+                </button>
+        }
+                @if (canDelete)
+                {
+                    <button onclick="DeleteDiscount(@discount.Id)"
+                    class="text-red-600 hover:text-red-800" title="Delete">
+                    <i class="fas fa-trash-alt"></i>
+                </button>}
+                @if (canView)
+                {
+                    <button onclick="window.top.location.href=baseURLPath+'/discount/view?id=@discount.Id';"
+                    class="view-icon" title="View">
+            <i class="fas fa-eye"></i>
+        </button>
+        }
+            </td>
+        </tr>
+    }
+}
+else
+{
+    @await Html.PartialAsync("~/Views/Shared/_nodatafound.cshtml", 5)
+}

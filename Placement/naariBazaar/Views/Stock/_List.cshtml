@@ -1,0 +1,98 @@
+﻿@using Core.Entities
+@model List<StockInfo>
+@using Newtonsoft.Json
+@inject naariBazaar.Helper.SessionManager sessionManager
+
+@{
+    var permissionJson = sessionManager.PermissionList ?? "[]";
+    var permissions = JsonConvert.DeserializeObject<List<dynamic>>(permissionJson);
+
+    var orderPermission = permissions
+        .FirstOrDefault(p => p.Module != null && p.Module.ToString() == "Stocks");
+
+    bool canEdit = orderPermission != null && orderPermission.Edit == true;
+    bool canDelete = orderPermission != null && orderPermission.Delete == true;
+    bool canView = orderPermission != null && orderPermission.View == true;
+}
+
+@if (Model != null && Model.Count > 0)
+{
+    foreach (StockInfo Stock in Model)
+    {
+        <tr class="hover:bg-gray-50 transition">
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-900 font-medium">
+                @{
+                    string displayText;
+
+                    if (Stock.UOM == "Box")
+                    {
+                        displayText =
+                        Stock.BrandName + " - " +
+                        Stock.CombinationName + " - " +
+                        Stock.Quantity + "'S (" +
+                        Stock.ItemQuantity + "*" + Stock.Quantity + "'S)";
+                    }
+                    else if (Stock.UOM == "Strip")
+                    {
+                        displayText =
+                        Stock.BrandName + " - " +
+                        Stock.CombinationName + " - " +
+                        Stock.Quantity + "'S";
+                    }
+                    else
+                    {
+                        displayText =
+                        Stock.BrandName + " - " +
+                        Stock.CombinationName + " - " +
+                        Stock.Quantity;
+                    }
+                }
+
+        @displayText
+    </td>
+
+             <td class="px-6 py-4 whitespace-nowrap text-sm text-gra y-700">@Stock.UOM</td> 
+            @* <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@Stock.CombinationName</td> *@
+            @* <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@Stock.Quantity</td> *@
+             <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@Stock.TotalQuantity</td> 
+            @*     <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@Stock.Location</td> *@
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700"> @Stock.ExpiredDate.ToString("dd-MM-yyyy")</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm">
+                <span class="px-2 inline-flex text-xs leading-5 font-semibold rounded-full
+    @(Stock.ExpiryStatus == "Active"
+        ? "bg-green-100 text-green-800"
+        : Stock.ExpiryStatus == "Expiring Soon"
+            ? "bg-yellow-100 text-yellow-800"
+            : "bg-red-100 text-red-800")">
+                    @Stock.ExpiryStatus
+                </span>
+
+            </td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm flex space-x-3">
+                @if (canEdit)
+                {
+                    <button onclick="window.top.location.href=baseURLPath+'/stock/detail?id=@Stock.Id';"
+                    class="text-indigo-600 hover:text-indigo-900" title="Edit">
+                    <i class="fas fa-edit"></i>
+                </button>}
+                @if (canDelete)
+                {
+                    <button onclick="DeleteStock(@Stock.Id)"
+                    class="text-red-600 hover:text-red-800" title="Delete">
+                    <i class="fas fa-trash-alt"></i>
+                </button>
+                }
+        @if (canView)
+                {
+                    <button onclick="window.top.location.href=baseURLPath+'/stock/view?id=@Stock.Id';"
+                    class="view-icon" title="View">
+                    <i class="fas fa-eye"></i>
+                </button>}
+            </td>
+        </tr>
+    }
+}
+else
+{
+    @await Html.PartialAsync("~/Views/Shared/_nodatafound.cshtml", 6)
+}

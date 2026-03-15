@@ -1,0 +1,111 @@
+﻿@using Core.Entities
+@model StockInfo
+
+@{
+    ViewData["Title"] = "Stock View";
+    ViewBag.HeaderTitle = "View Stock Details";
+    ViewBag.Description = "Detailed view of stock information";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6 relative">
+
+        <!-- 🔹 Back Button -->
+        <button type="button"
+                class="absolute top-4 left-4 flex items-center text-indigo-600 hover:text-indigo-800 font-medium"
+                onclick="window.location.href=baseURLPath + '/stock/list'">
+            <i class="fas fa-arrow-left mr-2"></i> Back
+        </button>
+
+        <h2 class="text-xl font-semibold text-gray-800 mb-6 text-center">Stock Information</h2>
+
+        <div class="space-y-3 text-gray-800">
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Product Name:</span>
+                <span class="text-gray-900">@Model.ProductName</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Batch Number:</span>
+                <span class="text-gray-900">@Model.BatchNumber</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Unit of Measurement:</span>
+                <span class="text-gray-900">@Model.UOM</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Way of Sale:</span>
+                <span class="text-gray-900">@Model.WayofSale</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Item Quantity:</span>
+                <span class="text-gray-900">@Model.ItemQuantity</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Quantity per Unit:</span>
+                <span class="text-gray-900">@Model.Quantity</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Total Quantity:</span>
+                <span class="text-gray-900">@Model.TotalQuantity</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Purchase Rate:</span>
+                <span class="text-gray-900">@Model.PurchaseRate.ToString("N2")</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Retail Price:</span>
+                <span class="text-gray-900">@Model.RetailPrice.ToString("N2")</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">MRP:</span>
+                <span class="text-gray-900">@Model.MRP.ToString("N2")</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Supplier Name:</span>
+                <span class="text-gray-900">@Model.CompanyName</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Manufacturing Date:</span>
+                <span class="text-gray-900">@(Model.MFD.ToString("dd-MMM-yyyy"))</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Expiry Date:</span>
+                <span class="text-gray-900">@(Model.ExpiredDate.ToString("dd-MMM-yyyy"))</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Location/Warehouse:</span>
+                <span class="text-gray-900">@Model.Location</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Description:</span>
+                <span class="text-gray-900 leading-relaxed">
+                    @(string.IsNullOrWhiteSpace(Model.Description) ? "—" : Model.Description)
+                </span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Ready To Sale:</span>
+                <span class="font-semibold @(Model.IsReadyToSale ? "text-green-600" : "text-red-500")">
+                    @(Model.IsReadyToSale ? "Yes" : "No")
+                </span>
+            </div>
+
+        </div>
+    </div>
+</div>

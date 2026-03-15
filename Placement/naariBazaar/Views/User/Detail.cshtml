@@ -1,0 +1,342 @@
+﻿@using Core.Entities
+@model UserInfo
+@using Newtonsoft.Json;
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+
+@{
+    ViewData["Title"] = "User Details";
+    ViewBag.HeaderTitle = "User Details";
+    ViewBag.Description = "Overview of current Users";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+
+        <div id="addUserForm" class="bg-white shadow-sm rounded-xl p-6">
+
+
+    <form id="userForm" class="space-y-6" novalidate>
+        <input type="text" id="txtUserId" style="display:none;" value="@Model.Id" />
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Name -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1"> Name <span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtName"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.Name"
+                       placeholder="Enter name"
+                       data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter name.</div>
+            </div>
+
+            <!-- Email -->
+            <div class="text-start">
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Email<span class="text-red-600">*</span></label>
+                <input type="email"
+                       id="txtEmail"
+                       autocomplete="off"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@(Model.Id > 0 ? Model.Email : "")"
+                       placeholder="e.g., user@example.com"
+                       data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter email.</div>
+            </div>
+
+                    <!-- Password -->
+                    @* <div class="text-start"> *@
+                    @*     <label class="block text-sm font-medium text-gray-700 mb-1">Password</label> *@
+                    @*     <div class="relative"> *@
+                    @*         <input type="password" *@
+                    @*                id="txtPassword" *@
+                    @*                autocomplete="new-password" *@
+                    @*                class="w-full border px-3 py-2 rounded-lg focus:ring-2 focus:ring-indigo-500 pr-10" *@
+                    @*                value="@(Model.Id > 0 ? Model.Password : "")" *@
+                    @*                placeholder="Enter Password" /> *@
+                    @*         <span class="absolute right-3 top-1 transform-translate-y-1/2 cursor-pointer" *@
+                    @*               onclick="togglePassword()"> *@
+                    @*             <i class="bi bi-eye-slash"></i> *@
+                    @*         </span> *@
+                    @*     </div> *@
+                    @*     <div id="passwordError" class="error-messages text-red-600 text-sm mt-1 hidden"> *@
+                    @*     </div> *@
+                    @* </div> *@
+
+
+            <!-- Phone --> 
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Mobile Number<span class="text-red-600">*</span></label>
+                <input type="text" 
+                    id="txtPhoneNumber" 
+                    class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                    value="@Model.Phone" 
+                    placeholder="e.g., 9876543210"
+                    data-validation-required="true" />
+                        <div class ="error-messages text-red-600 text-sm mt-1 hidden">Please enter mobile number.</div>
+                </div>
+
+            <!-- Role --> 
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Role Name <span class="text-red-600">*</span></label>
+
+                <textarea class="form-control" id="tagroleName" selecteditems="" placeholder="Select a role name" name="tagroleName" style="min-height: 35px;"></textarea>
+
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divroleid">Please select role name.</div>
+            </div>
+
+            <!-- Address 1 -->
+            <div class="text-start">
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Address Line 1<span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtAddressLine1"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.AddressLine1"
+                       placeholder="Street, Building"
+                       data-validation-required="true" />
+                        <div class ="error-messages text-red-600 text-sm mt-1 hidden">Please enter Address.</div>
+            </div>
+
+            <!-- Address 2 -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Address Line 2</label>
+                <input type="text"
+                       id="txtAddressLine2"
+                       class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.AddressLine2"
+                       placeholder="Landmark, Block" />
+            </div>
+
+            <!-- City -->
+            <div class="text-start">
+                    <label class="block text-sm font-medium text-gray-700 mb-1">City<span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtCity"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.City"
+                       data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter city.</div>
+            </div>
+                    <!-- Country Dropdown -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Country<span class="text-red-600">*</span></label>
+                        <select id="ddnCountry" class="form-input" required>
+                            <option value="">Select Country</option>
+                            @foreach (var country in (IEnumerable<SelectListItem>)ViewBag.Countries)
+                            {
+                                <option value="@country.Value">@country.Text</option>
+                            }
+                        </select>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divcountry">Please select country.</div>
+                    </div>
+           <!-- State Dropdown -->
+                    <div id="stateSection" class="text-start hidden">
+                <label class="block text-sm font-medium text-gray-700 mb-1">State<span class="text-red-600">*</span></label>
+                        <select id="ddnState" class="form-input" required>
+                    <option value="">Select State</option>
+                  
+                </select>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divstate">Please select state.</div>
+            </div>
+
+            
+
+            <!-- ZipCode -->
+            <div class="text-start">
+                    <label class="block text-sm font-medium text-gray-700 mb-1">Zip Code<span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtZipCode"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.ZipCode"
+                       data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter zip code.</div>
+            </div>
+
+            <!-- Employee ID -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Employee ID<span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtEmployeeId"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.EmployeeId"
+                       placeholder="Enter employee Id" data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter employee Id.</div>
+            </div>
+
+            
+            <!-- Status -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Status<span class="text-red-600">*</span></label>
+                    <select id="ddnStatus" class="form-input" required>
+                    <option value="">Select status</option>
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                </select>
+                        <div  id="divstatus" class="error-messages text-red-600 text-sm mt-1 hidden">Please select status.</div>
+            </div>
+
+              <!-- ProfilePic -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Profile Picture </label>
+
+
+                        <input type="file"
+                               id="imgProfilePic"
+                               name="fileupload"
+                               accept=".jpg, .jpeg, .png"
+                               class="hidden"
+                               onchange="uploadfile('profilepic',profilepicUploadCallBack)"
+                               uploadeddata="@(Model.ProfilePicData != null ? JsonConvert.SerializeObject(new List<AttachmentInfo> { Model.ProfilePicData }) : "")" />
+
+                        <div class="flex items-center w-full border border-gray-300 rounded-md px-3 py-2 bg-gray-50">
+                            <button type="button" id="profilepicButton"
+                                    class="bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-md text-sm font-medium text-gray-700">
+                                Choose File
+                            </button>
+                            <span id="fileName" class="ml-3 text-gray-600 text-sm">
+                                @((Model.ProfilePicData != null) ? Model.ProfilePicData.DisplayFileName : "No file chosen")
+                            </span>
+                        </div>
+
+
+                        @if (Model.ProfilePicData != null)
+                        {
+                            <div id="divUploadprofilepic" class="d-flex gap-3 pt-3 flex-wrap">
+                                <div class="position-relative">
+                                    <a href="@Model.ProfilePicData.FileUrl" target="_blank">
+                                        <img src="@Model.ProfilePicData.FileUrl" class="w-20 h-20 object-cover rounded-full" />
+                                    </a>
+                                    <img class="closeImg" style="cursor:pointer;"
+                                         src="~/images/uploadClose.svg"
+                                         aria-hidden="true" onclick="removeProfilePic('@Model.ProfilePicData.UniqueFileName')" />
+                                </div>
+                            </div>
+                        }
+                    </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex justify-end space-x-4 pt-6">
+            <button type="button"
+                    class="w-32 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-100"
+                    onclick="window.location.href = baseURLPath + '/user/list?from=detail';">
+                Cancel
+            </button>
+
+            <button type="button"
+                    class="w-32 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700"
+                    onclick="UserSave('field-validator','error-messages',event,'@Model.Id')">
+                    Save
+            </button>
+        </div>
+    </form>
+</div>
+</div>
+</div>
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="~/customscripts/validation.js"></script>
+<link href="~/js/tagify/tagify.min.css" rel="stylesheet" />
+<script src="~/js/tagify/jquery.tagify.min.js"></script>
+<script src="~/customscripts/customtagify.js"></script>
+<script src="~/customscripts/user.js"></script>
+<script src="~/customscripts/FileUpload.js"></script>
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+    $('#profilepicButton').click(function () {
+        $('#imgProfilePic').click();
+    });
+
+    $('#imgProfilePic').on('change', function () {
+        const fileName = this.files.length > 0 ? this.files[0].name : "No file chosen";
+        $('#fileName').text(fileName);
+    });
+        if (@Model.Id > 0) {
+            $("#ddnState").val("@Model.State");
+            $("#ddnCountry").val("@Model.Country");
+            $("#ddnStatus").val(@Html.Raw(JsonConvert.SerializeObject(Model.IsActive ? "Active" : "Inactive")));
+        }
+   
+          // Role list
+       let RoleList = @Html.Raw(Json.Serialize(Model.RoleList ?? new List<RoleInfo>()));
+        let roleListMapped = RoleList.map(x => ({
+             id: x.roleId || x.RoleId,       
+             value: x.name || x.Name
+        }));
+
+        let selectedList = [];
+
+    @if (Model.RoleId != 0)
+    {
+        <text>
+                    let preselectedRole = roleListMapped.find(r => r.id === @Model.RoleId);
+                    if(preselectedRole){
+                        selectedList.push({
+                            id: preselectedRole.id,
+                            value: preselectedRole.value
+                        });
+                    }
+        </text>
+    }
+
+        initializeTagify("tagroleName", null, roleListMapped, true, null, true, selectedList);
+
+            // Initialize profilePicData for edit mode
+    @if (Model.ProfilePicData != null && !string.IsNullOrEmpty(Model.ProfilePicData.UniqueFileName))
+    {
+        <text>
+                profilePicData = @Html.Raw(JsonConvert.SerializeObject(Model.ProfilePicData));
+                $('#imgProfilePicPreview').attr('src', profilePicData.FileUrl).show();
+        </text>
+    }
+    $("#stateSection").hide();
+
+     var countryStates = @Html.Raw(JsonConvert.SerializeObject(ViewBag.CountryStates));
+
+     function updateStates(selectedCountry) {
+         var stateDropdown = $('#ddnState');
+         stateDropdown.empty();
+         stateDropdown.append('<option value="">Select State</option>');
+
+         if (selectedCountry && countryStates[selectedCountry]) {
+             countryStates[selectedCountry].forEach(function (state) {
+                 stateDropdown.append('<option value="' + state + '">' + state + '</option>');
+             });
+         }
+     }
+
+     // On country change
+     $('#ddnCountry').on("change", function () {
+         const selectedCountry = $(this).val();
+         updateStates(selectedCountry);
+
+         if (selectedCountry) {
+             $("#stateSection").slideDown();
+         } else {
+             $("#stateSection").slideUp();
+             $("#ddnState").val("");
+         }
+     });
+
+     // ✅ Edit Mode Handling
+     @if (!string.IsNullOrEmpty(Model.Country))
+     {
+             <text>
+                 // Pre-populate states and select the correct one
+                 updateStates('@Model.Country');
+                 $('#ddnState').val('@Model.State');
+
+                 // Show state section if country exists
+                 if ('@Model.Country' !== '') {
+                     $("#stateSection").show();
+                 }
+             </text>
+     }
+    });
+</script>

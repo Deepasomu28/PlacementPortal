@@ -1,0 +1,130 @@
+﻿@using Core.Entities
+@model DiscountInfo
+
+@{
+    ViewData["Title"] = "Discount View";
+    ViewBag.HeaderTitle = "View Discount Details";
+    ViewBag.Description = "Detailed view of discount information";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6 relative">
+
+        <!-- 🔹 Back Button -->
+        <button type="button"
+                class="absolute top-4 left-4 flex items-center text-indigo-600 hover:text-indigo-800 font-medium"
+                  onclick="window.location.href = baseURLPath + '/discount/list?from=detail';">
+            <i class="fas fa-arrow-left mr-2"></i> Back
+        </button>
+
+        <h2 class="text-xl font-semibold text-gray-800 mb-6 text-center">Discount Information</h2>
+
+        <div class="space-y-3 text-gray-800">
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Discount Name:</span>
+                <span class="text-gray-900">@Model.DiscountName</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Discount Code:</span>
+                <span class="text-gray-900">@Model.DiscountCode</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Discount Type:</span>
+                <span class="text-gray-900">@Model.DiscountType</span>
+            </div>
+
+            <!-- 🔥 Select Type Output -->
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Select Type:</span>
+                <span class="text-gray-900">@Model.Type</span>
+            </div>
+
+            @* ---------------- CATEGORY ---------------- *@
+            @if (Model.Type == "Category")
+            {
+                <div class="flex items-start">
+                    <span class="w-56 font-medium text-gray-600">Category:</span>
+                    <span class="text-gray-900">@Model.Category</span>
+                </div>
+            }
+
+            @* ---------------- PHARMACY ---------------- *@
+            @if (Model.Type == "Pharmacy")
+            {
+                <div class="flex items-start">
+                    <span class="w-56 font-medium text-gray-600">Pharmacies:</span>
+                    <span class="text-gray-900">
+                        @if (Model.Pharmacy != null && Model.Pharmacy.Any())
+                        {
+                            @string.Join(", ", Model.Pharmacy.Select(p => p.PharmacyName))
+                        }
+                        else
+                        {
+                            <span class="italic text-gray-500">No Pharmacy selected.</span>
+                        }
+                    </span>
+                </div>
+            }
+
+            @* ---------------- PRODUCT ---------------- *@
+            @if (Model.Type == "Product")
+            {
+                <div class="flex items-start">
+                    <span class="w-56 font-medium text-gray-600">Discount For:</span>
+                    <span class="text-gray-900">@Model.DiscountFor</span>
+                </div>
+
+                @if (Model.DiscountFor == "Specific")
+                {
+                    <div class="flex items-start">
+                        <span class="w-56 font-medium text-gray-600">Dosage Form:</span>
+                        <span class="text-gray-900">@Model.DosageForm</span>
+                    </div>
+
+                    <div class="flex items-start">
+                        <span class="w-56 font-medium text-gray-600">Products:</span>
+                        <span class="text-gray-900">
+                            @if (Model.Products != null && Model.Products.Any())
+                            {
+                                @string.Join(", ", Model.Products.Select(p => p.ProductName))
+                            }
+                            else
+                            {
+                                <span class="italic text-gray-500">No products selected.</span>
+                            }
+                        </span>
+                    </div>
+                }
+            }
+
+       
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Discount Amount:</span>
+                <span class="text-gray-900">@Model.DiscountAmount.ToString("N2")</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Start Date:</span>
+                <span class="text-gray-900">@(Model.StartDate.ToString("dd-MMM-yyyy"))</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">End Date:</span>
+                <span class="text-gray-900">@(Model.EndDate.ToString("dd-MMM-yyyy"))</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Status:</span>
+                <span class="font-semibold @(Model.IsActive ? "text-green-600" : "text-red-500")">
+                    @(Model.IsActive ? "Active" : "Inactive")
+                </span>
+            </div>
+
+        </div>
+    </div>
+</div>

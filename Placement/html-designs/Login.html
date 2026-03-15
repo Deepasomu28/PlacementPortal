@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PharmaPort Login</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f0f2f5; /* Light gray background */
+        }
+        /* Custom styles for focus states */
+        input:focus {
+            outline: none;
+            box-shadow: 0 0 0 3px rgba(66, 153, 225, 0.5); /* Blue outline on focus */
+            border-color: #4299e1; /* Blue border on focus */
+        }
+    </style>
+</head>
+<body class="flex items-center justify-center min-h-screen p-4">
+    <div class="bg-white p-8 rounded-xl shadow-lg w-full max-w-md">
+        <!-- Pharma Connect Logo Placeholder -->
+        <div class="flex justify-center mb-1">
+          <img src="PharmaPort.png" alt="Logo" class="h-40 w-auto">
+        </div>
+
+        <h2 id="formTitle" class="text-3xl font-bold text-center text-gray-800 mb-2">Secure Login</h2>
+        <!-- <p id="formSubtitle" class="text-center text-gray-600 mb-8">Secure Login</p> -->
+
+        <!-- Message Box for feedback -->
+        <div id="messageBox" class="hidden mb-4 p-3 rounded-md text-sm text-center" role="alert"></div>
+
+        <!-- Login Form Section -->
+        <div id="loginSection">
+            <form id="loginForm">
+                <div class="mb-4">
+                    <label for="loginEmail" class="block text-gray-700 text-sm font-medium mb-2">Email Address</label>
+                    <input type="email" id="loginEmail" name="email" placeholder="Enter your email"
+                           class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200">
+                </div>
+
+                <div class="mb-6">
+                    <label for="loginPassword" class="block text-gray-700 text-sm font-medium mb-2">Password</label>
+                    <input type="password" id="loginPassword" name="password" placeholder="Enter your password"
+                           class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200">
+                </div>
+
+                <div class="flex items-center justify-between mb-6">
+                    <div class="flex items-center">
+                    
+                    </div>
+                    <a href="#" id="forgotPasswordLink" class="text-sm text-blue-600 hover:text-blue-800 font-medium">Forgot Password?</a>
+                </div>
+
+                <button type="submit"
+                        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 rounded-md transition duration-300 ease-in-out shadow-md hover:shadow-lg">
+                    Login
+                </button>
+            </form>
+
+        </div>
+
+        <!-- Forgot Password Section (initially hidden) -->
+        <div id="forgotPasswordSection" class="hidden">
+            <form id="forgotPasswordForm">
+                <div class="mb-4">
+                    <label for="forgotEmail" class="block text-gray-700 text-sm font-medium mb-2">Email Address</label>
+                    <input type="email" id="forgotEmail" name="email" placeholder="Enter your email" required
+                           class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200">
+                </div>
+
+                <button type="button" id="sendOtpButton"
+                        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 rounded-md transition duration-300 ease-in-out shadow-md hover:shadow-lg">
+                    Send OTP
+                </button>
+            </form>
+            <div class="mt-6 text-center">
+                <p class="text-gray-600 text-sm">Remember your password? <a href="#" id="backToLoginFromForgot" class="text-blue-600 hover:text-blue-800 font-medium">Back to Login</a></p>
+            </div>
+        </div>
+
+        <!-- Verify OTP Section (initially hidden) -->
+        <div id="verifyOtpSection" class="hidden">
+            <p class="text-center text-gray-600 mb-8">
+                A One-Time Password (OTP) has been sent to <span id="otpEmailDisplay" class="font-semibold text-gray-800"></span>.
+                Please enter it below to proceed.
+            </p>
+            <form id="verifyOtpForm">
+                <div class="mb-4">
+                    <label for="otpInput" class="block text-gray-700 text-sm font-medium mb-2">Enter OTP</label>
+                    <input type="text" id="otpInput" name="otp" placeholder="Enter the 6-digit OTP" required
+                           class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200"
+                           maxlength="6">
+                </div>
+                <button type="submit" id="verifyOtpButton"
+                        class="w-full bg-green-600 hover:bg-green-700 text-white font-semibold py-3 px-4 rounded-md transition duration-300 ease-in-out shadow-md hover:shadow-lg">
+                    Verify OTP
+                </button>
+            </form>
+            <div class="mt-6 text-center">
+                <p class="text-gray-600 text-sm">Didn't receive the OTP? <a href="#" id="resendOtpLink" class="text-blue-600 hover:text-blue-800 font-medium">Resend OTP</a></p>
+                <p class="text-gray-600 text-sm mt-2"><a href="#" id="backToLoginFromOtp" class="text-blue-600 hover:text-blue-800 font-medium">Back to Login</a></p>
+            </div>
+        </div>
+
+        <!-- Set New Password Section (initially hidden) -->
+        <div id="setPasswordSection" class="hidden">
+            <form id="setPasswordForm">
+                <div class="mb-4">
+                    <label for="newPassword" class="block text-gray-700 text-sm font-medium mb-2">New Password</label>
+                    <input type="password" id="newPassword" name="newPassword" placeholder="Enter your new password" required
+                           class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200">
+                </div>
+
+                <div class="mb-6">
+                    <label for="confirmPassword" class="block text-gray-700 text-sm font-medium mb-2">Confirm New Password</label>
+                    <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Confirm your new password" required
+                           class="w-full px-4 py-2 border border-gray-300 rounded-md focus:ring-2 focus:ring-blue-500 focus:border-blue-500 transition duration-200">
+                </div>
+
+                <button type="submit" id="resetPasswordButton"
+                        class="w-full bg-blue-600 hover:bg-blue-700 text-white font-semibold py-3 px-4 rounded-md transition duration-300 ease-in-out shadow-md hover:shadow-lg">
+                    Reset Password
+                </button>
+            </form>
+            <div class="mt-6 text-center">
+                <p class="text-gray-600 text-sm"><a href="#" id="backToLoginFromSetPassword" class="text-blue-600 hover:text-blue-800 font-medium">Back to Login</a></p>
+            </div>
+        </div>
+
+        <div class="mt-8 pt-6 border-t border-gray-200 text-center text-gray-500 text-xs">
+            <p>&copy; 2025 PharmaPort. All rights reserved.</p>
+            <p class="mt-2">Connecting the World of Pharma</p>
+        </div>
+    </div>
+
+    <script>
+        // --- Element References ---
+        const formTitle = document.getElementById('formTitle');
+        const formSubtitle = document.getElementById('formSubtitle');
+        const messageBox = document.getElementById('messageBox');
+
+        // Sections
+        const loginSection = document.getElementById('loginSection');
+        const forgotPasswordSection = document.getElementById('forgotPasswordSection');
+        const verifyOtpSection = document.getElementById('verifyOtpSection');
+        const setPasswordSection = document.getElementById('setPasswordSection');
+
+        // Login Form Elements
+        const loginForm = document.getElementById('loginForm');
+        const loginEmailInput = document.getElementById('loginEmail');
+        const loginPasswordInput = document.getElementById('loginPassword');
+        const forgotPasswordLink = document.getElementById('forgotPasswordLink');
+
+        // Forgot Password Form Elements
+        const forgotEmailInput = document.getElementById('forgotEmail');
+        const sendOtpButton = document.getElementById('sendOtpButton');
+        const backToLoginFromForgot = document.getElementById('backToLoginFromForgot');
+        let emailForOtp = ''; // Store email for OTP process
+
+        // Verify OTP Form Elements
+        const otpEmailDisplay = document.getElementById('otpEmailDisplay');
+        const otpInput = document.getElementById('otpInput');
+        const verifyOtpButton = document.getElementById('verifyOtpButton');
+        const resendOtpLink = document.getElementById('resendOtpLink');
+        const backToLoginFromOtp = document.getElementById('backToLoginFromOtp');
+        const simulatedCorrectOtp = '123456'; // For testing purposes
+
+        // Set New Password Form Elements
+        const newPasswordInput = document.getElementById('newPassword');
+        const confirmPasswordInput = document.getElementById('confirmPassword');
+        const setPasswordForm = document.getElementById('setPasswordForm');
+        const backToLoginFromSetPassword = document.getElementById('backToLoginFromSetPassword');
+
+        // --- Utility Functions ---
+
+        // Function to display messages
+        function showMessage(message, type) {
+            messageBox.textContent = message;
+            messageBox.classList.remove('hidden', 'bg-red-100', 'text-red-700', 'bg-green-100', 'text-green-700', 'bg-blue-100', 'text-blue-700');
+            if (type === 'error') {
+                messageBox.classList.add('bg-red-100', 'text-red-700');
+            } else if (type === 'success') {
+                messageBox.classList.add('bg-green-100', 'text-green-700');
+            } else if (type === 'info') {
+                messageBox.classList.add('bg-blue-100', 'text-blue-700');
+            }
+            messageBox.style.display = 'block';
+        }
+
+        // Function to hide messages
+        function hideMessage() {
+            messageBox.classList.add('hidden');
+            messageBox.style.display = 'none';
+        }
+
+        // Function to show a specific section and hide others
+        function showSection(sectionId) {
+            loginSection.classList.add('hidden');
+            forgotPasswordSection.classList.add('hidden');
+            verifyOtpSection.classList.add('hidden');
+            setPasswordSection.classList.add('hidden');
+
+            hideMessage(); // Clear any previous messages
+
+            if (sectionId === 'login') {
+                loginSection.classList.remove('hidden');
+                formTitle.textContent = ' Login';
+                formSubtitle.textContent = 'Secure Login';
+                loginEmailInput.value = ''; // Clear login fields
+                loginPasswordInput.value = '';
+            } else if (sectionId === 'forgotPassword') {
+                forgotPasswordSection.classList.remove('hidden');
+                formTitle.textContent = 'Forgot Password?';
+                formSubtitle.textContent = 'Enter your email address to receive a One-Time Password (OTP).';
+                forgotEmailInput.value = ''; // Clear forgot email
+                forgotEmailInput.disabled = false;
+                sendOtpButton.disabled = false;
+                sendOtpButton.classList.remove('opacity-50', 'cursor-not-allowed');
+            } else if (sectionId === 'verifyOtp') {
+                verifyOtpSection.classList.remove('hidden');
+                formTitle.textContent = 'Verify OTP';
+                formSubtitle.textContent = ''; // Subtitle handled by OTP section itself
+                otpInput.value = ''; // Clear OTP input
+                otpEmailDisplay.textContent = emailForOtp; // Display the email OTP was sent to
+            } else if (sectionId === 'setPassword') {
+                setPasswordSection.classList.remove('hidden');
+                formTitle.textContent = 'Set New Password';
+                formSubtitle.textContent = 'Please enter and confirm your new password.';
+                newPasswordInput.value = ''; // Clear password fields
+                confirmPasswordInput.value = '';
+            }
+        }
+
+        // --- Event Listeners ---
+
+        // Login Form Submission
+        loginForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const email = loginEmailInput.value.trim();
+            const password = loginPasswordInput.value.trim();
+
+            if (email === '' || password === '') {
+                showMessage('Please enter both email and password.', 'error');
+            } else {
+                showMessage('Login successful!', 'success');
+                console.log('Attempting login with:', { email, password });
+                // In a real app, you'd send credentials to a server and redirect to dashboard
+                setTimeout(() => window.location.href = 'Dashboard.html', 1500);
+            }
+            setTimeout(hideMessage, 3000);
+        });
+
+        // Forgot Password Link Click
+        forgotPasswordLink.addEventListener('click', function(event) {
+            event.preventDefault();
+            showSection('forgotPassword');
+        });
+
+        // Send OTP Button Click
+        sendOtpButton.addEventListener('click', function() {
+            const email = forgotEmailInput.value.trim();
+            if (!email) {
+                showMessage('Please enter your email address.', 'error');
+                return;
+            }
+            if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) {
+                showMessage('Please enter a valid email address.', 'error');
+                return;
+            }
+
+            emailForOtp = email; // Store email for OTP verification step
+            showMessage(`OTP sent to ${email}.`, 'info');
+            console.log(`Simulating OTP sent to: ${email}`);
+
+            forgotEmailInput.disabled = true;
+            sendOtpButton.disabled = true;
+            sendOtpButton.classList.add('opacity-50', 'cursor-not-allowed');
+
+            // Simulate OTP sending delay before showing OTP verification section
+            setTimeout(() => {
+                showSection('verifyOtp');
+            }, 1500);
+        });
+
+        // Verify OTP Form Submission
+        verifyOtpForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const otp = otpInput.value.trim();
+            if (!otp) {
+                showMessage('Please enter the OTP.', 'error');
+                return;
+            }
+
+            if (otp === simulatedCorrectOtp) {
+                showMessage('OTP verified successfully! Proceeding to set new password...', 'success');
+                console.log('OTP verified. Proceed to set new password.');
+                setTimeout(() => {
+                    showSection('setPassword');
+                }, 1500);
+            } else {
+                showMessage('Invalid OTP. Please try again.', 'error');
+                console.log('Invalid OTP entered.');
+            }
+            setTimeout(hideMessage, 3000);
+        });
+
+        // Resend OTP Link Click (Simulated)
+        resendOtpLink.addEventListener('click', function(event) {
+            event.preventDefault();
+            if (emailForOtp) {
+                showMessage(`New OTP sent to ${emailForOtp}.`, 'info');
+                console.log(`Simulating new OTP sent to: ${emailForOtp}`);
+                otpInput.value = ''; // Clear OTP input for new entry
+            } else {
+                showMessage('Please go back and enter your email first.', 'error');
+            }
+            setTimeout(hideMessage, 3000);
+        });
+
+        // Set New Password Form Submission
+        setPasswordForm.addEventListener('submit', function(event) {
+            event.preventDefault();
+            const newPassword = newPasswordInput.value;
+            const confirmPassword = confirmPasswordInput.value;
+
+            if (newPassword === '' || confirmPassword === '') {
+                showMessage('Please fill in both password fields.', 'error');
+                return;
+            }
+            if (newPassword !== confirmPassword) {
+                showMessage('Passwords do not match. Please try again.', 'error');
+                return;
+            }
+            if (newPassword.length < 6) { // Basic strength check
+                showMessage('Password must be at least 6 characters long.', 'error');
+                return;
+            }
+
+            showMessage('Password has been reset successfully! Redirecting to login...', 'success');
+            console.log('Password reset successful. New password:', newPassword);
+
+            // In a real application, you would send the new password to your backend
+            setTimeout(() => {
+                showSection('login'); // Redirect to login page
+            }, 2000);
+        });
+
+        // Back to Login Links
+        backToLoginFromForgot.addEventListener('click', function(event) {
+            event.preventDefault();
+            showSection('login');
+        });
+        backToLoginFromOtp.addEventListener('click', function(event) {
+            event.preventDefault();
+            showSection('login');
+        });
+        backToLoginFromSetPassword.addEventListener('click', function(event) {
+            event.preventDefault();
+            showSection('login');
+        });
+
+        // Initialize by showing the login section
+        showSection('login');
+    </script>
+</body>
+</html>

@@ -1,0 +1,444 @@
+﻿@using Core.Entities
+@model DiscountInfo
+@using Newtonsoft.Json;
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+
+@{
+    ViewData["Title"] = "Discount Details";
+    ViewBag.HeaderTitle = "Discount Details";
+    ViewBag.Description = "Overview of current Discounts";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+
+        <div id="addDiscountForm" class="bg-white shadow-sm rounded-xl p-6">
+
+
+            <form id="discountForm" class="space-y-6" novalidate>
+                <input type="text" id="txtDiscountId" style="display:none;" value="@Model.Id" />
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                    <!-- Discount Name -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1"> Discount Name <span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtDiscountName"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.DiscountName"
+                               placeholder="Enter discount name"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter discount name.</div>
+                    </div>
+
+                    <!-- Discount Code -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1"> Discount Code <span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtDiscountCode"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.DiscountCode"
+                               placeholder="Enter discount code"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter discount code.</div>
+                    </div>
+
+                    <!-- Start Date -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Start Date <span class="text-red-600">*</span> </label>
+                        <input type="date"
+                               id="txtStartDate"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               data-validation-required="true"
+                               min="@DateTime.Now.ToString("yyyy-MM-dd")"
+                               max="9999-12-31"
+                               value="@(Model.StartDate.ToString("yyyy-MM-dd") != "0001-01-01" ? Model.StartDate.ToString("yyyy-MM-dd") : "")" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please select start date.</div>
+                    </div>
+
+                    <!-- End Date -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">End Date <span class="text-red-600">*</span> </label>
+                        <input type="date"
+                               id="txtEndDate"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               data-validation-required="true"
+                               min="@DateTime.Now.ToString("yyyy-MM-dd")"
+                               max="9999-12-31"
+                               value="@(Model.EndDate.ToString("yyyy-MM-dd") != "0001-01-01" ? Model.EndDate.ToString("yyyy-MM-dd") : "")" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please select end date.</div>
+                    </div>
+
+
+                    <!-- Discount Amount -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Discount Amount <span class="text-red-600">*</span></label>
+                        <input type="number"
+                               id="txtDiscountAmount"
+                               min="0"
+                               data-validation-between="true"
+                               data-min="0"
+                               data-max="99999999"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@((Model.DiscountAmount == 0) ? "" : Model.DiscountAmount)" data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter discount amount.</div>
+                    </div>
+
+                    <!-- Status -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Status<span class="text-red-600">*</span></label>
+                        <select id="ddnStatus" class="form-input" required>
+                            <option value="">Select status</option>
+                            <option value="Active">Active</option>
+                            <option value="Inactive">Inactive</option>
+                        </select>
+                        <div id="divstatus" class="error-messages text-red-600 text-sm mt-1 hidden">Please select status.</div>
+                    </div>
+
+                    <!-- Discount Type Radio-->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Discount Type <span class="text-red-600">*</span></label>
+                        <div class="flex space-x-6 mt-2">
+                            <label class="inline-flex items-center">
+                                <input type="radio"
+                                       name="discountType"
+                                       value="Percentage"
+                                       id="rdbPercentage"
+                                       class="field-validator text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded"
+                                @(Model.DiscountType == "Percentage" ? "checked" : "") checked/>
+                                <span class="ml-2">Percentage</span>
+                            </label>
+
+                            <label class="inline-flex items-center">
+                                <input type="radio"
+                                       name="discountType"
+                                       value="INR"
+                                       id="rdbINR"
+                                       class="field-validator text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded"
+                                @(Model.DiscountType == "INR" ? "checked" : "") />
+                                <span class="ml-2">INR</span>
+                            </label>
+                        </div>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divdiscountype">Please select discount type.</div>
+                    </div>
+                    <div class="text-start mb-6">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Select Type <span class="text-red-600">*</span></label>
+                        <select id="ddnSelectType" class="form-input w-full border-gray-300 rounded">
+                            <option value="">Select Type</option>
+                            <option value="Category">Category</option>
+                            <option value="Pharmacy">Pharmacy</option>
+                            <option value="Product">Product</option>
+                        </select>
+                        <div id="divtype" class="error-messages text-red-600 text-sm mt-1 hidden">Please select type.</div>
+                    </div>
+
+                    <!-- Category (was Dosage Form) -->
+                    <div id="divCategory" class="hidden mb-6">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Category</label>
+                        <select id="ddnCategory" class="form-input w-full">
+                            <option value="">Select Category</option>
+                            <option value="Tablet">Tablet</option>
+                            <option value="Capsule">Capsule</option>
+                            <option value="Liquid/Syrup">Liquid/Syrup</option>
+                            <option value="Injection">Injection</option>
+                            <option value="Cream/Ointment">Cream/Ointment</option>
+                            <option value="Cosmetics">Cosmetics</option>
+                            <option value="Food">Food</option>
+                            <option value="Surgical">Surgical</option>
+                        </select>
+                    </div>
+
+
+                    <!-- Pharmacy List (for Pharmacy) -->
+                    <!-- Pharmacy List (Tagify) -->
+                    <div id="divPharmacyList" class="hidden mb-6">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Pharmacy</label>
+                        <textarea id="tagPharmacyList"
+                                  selecteditems=""
+                                  class="form-control w-full"
+                                  placeholder="Select Pharmacy"
+                                  style="min-height: 35px;"></textarea>
+                        <div class="text-red-600 text-sm mt-1 hidden" id="pharmacyError">
+                            No pharmacy available.
+                        </div>
+                    </div>
+
+                    <!-- Discount For Radio -->
+                    <div id="divDiscountFor" class="hidden space-y-6">
+                    <div class="text-start ">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Discount For <span class="text-red-600">*</span></label>
+                        <div class="flex space-x-6 mt-2">
+                            <label class="inline-flex items-center">
+                                <input type="radio"
+                                       name="discountFor"
+                                       value="All"
+                                       id="rdbAll"
+                                       class="field-validator text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded"
+                                @(Model.DiscountFor == "All" ? "checked" : "") 
+                                       checked />
+                                <span class="ml-2">All</span>
+                            </label>
+
+                            <label class="inline-flex items-center">
+                                <input type="radio"
+                                       name="discountFor"
+                                       value="Specific"
+                                       id="rdbSpecific"
+                                       class="field-validator text-indigo-600 focus:ring-indigo-500 border-gray-300 rounded" 
+                                       @(Model.DiscountFor == "Specific" ? "checked" : "") />
+                                <span class="ml-2">Specific</span>
+                            </label>
+                        </div>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divdiscountfor">Please select discount for option.</div>
+                    </div>
+
+                    <div id="specificFields" class="hidden space-y-6">
+                        <!-- Dosage Form -->
+                        <div class="text-start w-full">
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Dosage Form</label>
+                            <select id="ddnDosageForm" class="form-input w-full">
+                                <option value="">Select Dosage Form</option>
+                                <option value="Tablet">Tablet</option>
+                                <option value="Capsule">Capsule</option>
+                                <option value="Liquid/Syrup">Liquid/Syrup</option>
+                                <option value="Injection">Injection</option>
+                                <option value="Cream/Ointment">Cream/Ointment</option>
+                                <option value="Cosmetics">Cosmetics</option>
+                                <option value="Food">Food</option>
+                                <option value="Surgical">surgical</option>
+                            </select>
+                            @* <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divdosageform">Please select dosage form.</div> *@
+                        </div>
+
+                        <!-- Product Name -->
+                        <div class="text-start w-full">
+                            <label class="block text-sm font-medium text-gray-700 mb-1">Products</label>
+                            <textarea class="form-control w-full" id="tagproductName" selecteditems="" placeholder="Select a product name" name="tagproductName" style="min-height: 35px;"></textarea>
+                            @* <div id="divproductid" class="error-messages text-red-600 text-sm mt-1 hidden">Please select product name.</div> *@
+                            <div id="divNoProducts" class="error-messages text-red-600 text-sm mt-1 hidden">No Products Available.</div>
+                        </div>
+                    </div>   
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="flex justify-end space-x-4 pt-6">
+                    <button type="button" 
+                            class="w-32 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-100"
+                          onclick="window.location.href = baseURLPath + '/discount/list?from=detail';">
+                        Cancel
+                    </button>
+
+                    <button type="button"
+                            class="w-32 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700"
+                            onclick="DiscountSave('field-validator','error-messages',event,'@Model.Id')">
+                        Save
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+<!-- Scripts -->
+<script src="~/customscripts/discount.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="~/customscripts/validation.js"></script>
+<script src="~/scripts/jquery-3.7.1.min.js"></script>
+<link href="~/js/tagify/tagify.min.css" rel="stylesheet" />
+<script src="~/js/tagify/jquery.tagify.min.js"></script>
+<script src="~/customscripts/customtagify.js"></script>
+
+<script type="text/javascript">
+        let tagBatchInstance = null;
+         let selectedForm = null;
+         let tagPharmacyInstance = null;
+    $(document).ready(function () {
+    
+          if (@Model.Id > 0) {
+          $("#ddnStatus").val(@Html.Raw(JsonConvert.SerializeObject(Model.IsActive ? "Active" : "Inactive")));
+           }
+         let discountFor = "@Model.DiscountFor";
+
+        if (discountFor === 'Specific') {
+              $('#specificFields').removeClass('hidden');
+            let DosageForm = "@Model.DosageForm";
+             if (DosageForm) {
+                $('#ddnDosageForm').val(DosageForm);
+            }
+            handleProducts(DosageForm);
+        }else{
+            $('#specificFields').addClass('hidden');
+        }
+         $('input[name="discountFor"]').on('change', function () {
+                if ($('#rdbSpecific').is(':checked')) {
+                    $('#specificFields').removeClass('hidden');
+                } else {
+                    $('#specificFields').addClass('hidden');
+                    $('#ddnDosageForm').val('');
+                    tagBatchInstance.removeAllTags();
+                }
+         });
+              if ($('#rdbSpecific').is(':checked')) {
+                      $('#specificFields').removeClass('hidden');
+                   }
+                 $('#ddnDosageForm').on('change', function () {
+                    selectedForm = $(this).val();
+        
+                    if (!selectedForm) {
+                    tagBatchInstance.whitelist = [];
+                    tagBatchInstance.removeAllTags();
+                    return;
+                   }
+                   handleProducts(selectedForm);
+        
+                });
+      const selectType = $("#ddnSelectType");
+    const divCategory = $("#divCategory");
+    const divPharmacy = $("#divPharmacyList");
+    const divDiscountFor = $("#divDiscountFor");
+
+    // Function to manage visibility based on selected type
+    function handleSelectTypeChange() {
+        const value = selectType.val();
+
+        // Hide all by default
+        divCategory.addClass("hidden");
+        divPharmacy.addClass("hidden");
+        divDiscountFor.addClass("hidden");
+
+        if (value === "Category") {
+            divCategory.removeClass("hidden");
+        } else if (value === "Pharmacy") {
+            divPharmacy.removeClass("hidden");
+                loadPharmacyList();
+        } else if (value === "Product") {
+            divDiscountFor.removeClass("hidden");
+        }
+    }
+
+    // On page load (edit mode)
+    handleSelectTypeChange();
+
+    // On change event
+    selectType.on("change", handleSelectTypeChange);
+        // ✅ Populate saved Type / Category / Pharmacy during edit
+    let savedType = "@Model.Type";
+    let savedCategory = "@Model.Category";
+   
+    // Preselect the Type (if editing)
+    if (savedType) {
+        $("#ddnSelectType").val(savedType);
+        handleSelectTypeChange();
+
+        // Set inner field values based on Type
+        if (savedType === "Category" && savedCategory) {
+            $("#ddnCategory").val(savedCategory);
+        }
+        else if (savedType === "Pharmacy") {
+         loadPharmacyList();
+        }
+        else if (savedType === "Product") {
+            $("#divDiscountFor").removeClass("hidden");
+        } 
+        
+        if (!tagPharmacyInstance || tagPharmacyInstance.whitelist.length === 0) 
+        {
+           $("#pharmacyError").text("Pharmacy not available").removeClass("hidden");
+           $("#tagPharmacyList").prop("disabled", true);
+        } 
+          else 
+        {
+           $("#pharmacyError").addClass("hidden");
+           $("#tagPharmacyList").prop("disabled", false);
+        }
+    }
+    });
+    function handleProducts(selectedForm){
+        callAjax("GET", "/discount/getproductslist?DosageForm=" + encodeURIComponent(selectedForm), null, function (response) {
+            if (response.status === 1 && response.data) {
+                if (response.data.length === 0) {
+                    $("#divNoProducts").removeClass("hidden");
+                } else {
+                    $("#divNoProducts").addClass("hidden");
+                }
+                const newBatchWhitelist = response.data.map(el => ({
+                    id: el.productId,
+                    value: el.productName
+                }));
+
+                let selectedList = [];
+                if (selectedForm == "@Model.DosageForm") {
+                    let batchList = @Html.Raw(Json.Serialize(Model.Products as List<DiscountForProductsInfo>));
+                    if (batchList) {
+                        selectedList = batchList.map(el => ({
+                            id: el.productId,
+                            value: el.productName
+                        }));
+                    }
+                }
+
+                if (!tagBatchInstance) {
+                    tagBatchInstance = initializeTagify("tagproductName", null, newBatchWhitelist, true, null, false, selectedList);
+                } else {
+                    tagBatchInstance.removeAllTags();
+                    tagBatchInstance.whitelist = newBatchWhitelist;
+                    if (selectedList.length > 0) {
+                        tagBatchInstance.addTags(selectedList);
+                    }
+                }
+            } else if (response.status === 2) {
+                displayUnauthorized();
+            }
+        }, false);
+    }
+    
+    function loadPharmacyList() {
+
+        callAjax("GET", "/discount/getpharmacylist", null, function (response) {
+            if (response.status === 1 && response.data) {
+                const pharmacyWhitelist = response.data.map(el => ({
+                   id: el.PharmacyId || el.pharmacyId,
+                   value: el.PharmacyName || el.pharmacyName
+                }));
+
+                let selectedPharmacyList = [];
+                let savedType = "@Model.Type";
+                let savedPharmacy = @Html.Raw(JsonConvert.SerializeObject(Model.Pharmacy as List<DiscountForPharmacyInfo>));
+                if (savedType ===  "Pharmacy" && savedPharmacy) {
+                    try {
+                        selectedPharmacyList = savedPharmacy.map(el => ({
+                            id: el.PharmacyId || el.pharmacyId,
+                            value: el.PharmacyName || el.pharmacyName
+                        }));
+                    } catch (err) {
+                        // If savedPharmacy is a single string
+                        selectedPharmacyList = [{ value: savedPharmacy }];
+                    }
+                }
+
+                if (!tagPharmacyInstance) {
+                    tagPharmacyInstance = initializeTagify(
+                        "tagPharmacyList",
+                        null,
+                        pharmacyWhitelist,
+                        true, // allow multiple
+                        null,
+                        false,
+                        selectedPharmacyList
+                    );
+                } else {
+                    tagPharmacyInstance.removeAllTags();
+                    tagPharmacyInstance.whitelist = pharmacyWhitelist;
+                    if (selectedPharmacyList.length > 0) {
+                        tagPharmacyInstance.addTags(selectedPharmacyList);
+                    }
+                }
+            }
+        }, false);
+
+    }
+</script>

@@ -1,0 +1,112 @@
+﻿<!-- Sidebar -->
+<aside class="w-64 sidebar text-white flex flex-col rounded-tr-lg rounded-br-lg shadow-lg relative z-30">
+    <div class="p-6 border-b border-gray-700 flex items-center">
+
+        <!-- Title & Subtitle -->
+        <div class="menu-icon mr-6">
+            <h1 class="text-2xl font-bold text-indigo-400">naariBazaar</h1>
+            <p class="text-sm text-gray-400">Management Panel</p>
+        </div>
+
+     
+    </div>
+
+    <nav class="flex-1 mt-4">
+        <ul id="sidebarMenu">
+            <li><a href="javascript:void(0)" data-url="dashboard" class="menu-item accordion-body"><i class="fas fa-tachometer-alt"></i> Dashboard</a></li>
+            <li><a href="javascript:void(0)" data-url="category/list" class="menu-item"><i class="fas fa-box"></i> Category</a></li>
+            <li><a href="javascript:void(0)" data-url="subcategory/list" class="menu-item"><i class="fas fa-pills"></i> SubCategory</a></li>
+            <li><a href="javascript:void(0)" data-url="products/list" class="menu-item"><i class="fas fa-user"></i> Products</a></li>
+                   </ul>
+    </nav>
+
+
+    <div class="mt-auto mb-4">
+        <a id="logoutLink" href="#" class="logout text-red-400 hover:bg-red-600 hover:text-white">
+            <i class="fas fa-sign-out-alt"></i> Logout
+        </a>
+    </div>
+</aside>
+<script src="~/scripts/jquery-3.7.1.min.js"></script>
+<script>
+    $(document).ready(function () {
+
+        // Build URLs
+        $("#sidebarMenu a").each(function () {
+            const rel = $(this).data("url");
+            if (rel) this.href = baseURLPath + "/" + rel;
+        });
+
+        $('#logoutLink').attr('href', baseURLPath + '/logout');
+       
+
+
+        // Active menu
+        let currentPath = window.location.pathname.toLowerCase();
+        let relativePath = currentPath.replace(baseURLPath.toLowerCase(), "").replace(/^\/+/, "");
+        let currentRoot = relativePath.split('/')[0];
+
+        $('#sidebarMenu a.menu-item').each(function () {
+            let root = $(this).data('url').split('/')[0].toLowerCase();
+            if (root === currentRoot) {
+                $('.menu-item').removeClass('active');
+                $(this).addClass('active');
+            }
+        });
+
+        if (!Array.isArray(permissionList)) {
+            $("#sidebarMenu").show();
+            return;
+        }
+
+        const allowedModules = permissionList.map(p => p.Module.toLowerCase());
+        const moduleMap = {
+            dashboard: "dashboard",
+            stock: "stocks",
+            product: "products",
+            user: "users",
+            supplier: "suppliers",
+            customer: "customer",
+            orders: "orders",
+            role: "roles",
+            report: "reports",
+            discount: "discounts",
+            settings: "settings",
+            notification: "notifications"
+        };
+
+        const isFirstLoad = sessionStorage.getItem("isFirstLoad");
+
+        // 🔵 FIRST LOGIN LOAD ONLY
+        if (isFirstLoad === "true") {
+
+            $("#sidebarMenu").show();
+
+            $("#sidebarMenu a.menu-item").each(function () {
+                const key = $(this).data("url").split('/')[0].toLowerCase();
+                if (key === "dashboard") return;
+
+                const moduleName = moduleMap[key];
+                if (!allowedModules.includes(moduleName)) {
+                    $(this).closest("li").remove();
+                }
+            });
+
+            sessionStorage.setItem("isFirstLoad", "false");
+
+        } else {
+            // 🟢 All page navigations
+            $("#sidebarMenu a.menu-item").each(function () {
+                const key = $(this).data("url").split('/')[0].toLowerCase();
+                if (key === "dashboard") return;
+
+                const moduleName = moduleMap[key];
+                if (!allowedModules.includes(moduleName)) {
+                    $(this).closest("li").remove();
+                }
+            });
+
+            $("#sidebarMenu").show();
+        }
+    });
+</script>

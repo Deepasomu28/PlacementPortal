@@ -1,0 +1,188 @@
+
+Logid - 04bbe649-24cb-4525-a04c-0034ca15d939
+
+Date Time: 01-23-2026 06:11 PM
+Module Name: UserController :: UpdateProfile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+  "PharmacyId" : 53,
+  "AgencyId" : 0,
+  "LoginType":"Pharmacy",
+  "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+  "OwnerName": "Ajay Singh",
+  "DrugLicenseData": { "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="},
+  "Email" : "ajaysingh@gmail.com",
+  "ContactNumber" : "9876543214",
+  "LogoData": {
+    "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+  "GSTNumber": "XYZ123",
+  "ProfileImageData": {
+    "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+
+Exception Details: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+ Stack Trace -    at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at API.Controllers.UserController.UploadToS3(AttachmentInfo file) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 2186
+   at API.Controllers.UserController.UpdateProfile(PharmacyInfo inputModel) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 1258
+
+Logid - 85f1854e-caca-41b3-a976-6b9c0439852e
+
+Date Time: 01-23-2026 06:17 PM
+Module Name: UserController :: UpdateProfile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+ Stack Trace -    at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at API.Controllers.UserController.UploadToS3(AttachmentInfo file) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 2186
+   at API.Controllers.UserController.UpdateProfile(PharmacyInfo inputModel) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 1258
+
+Logid - a0aaba41-8f59-492e-a207-daa6c315cc74
+
+Date Time: 01-23-2026 06:19 PM
+Module Name: UserController :: UpdateProfile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+ Stack Trace -    at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at API.Controllers.UserController.UploadToS3(AttachmentInfo file) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 2186
+   at API.Controllers.UserController.UpdateProfile(PharmacyInfo inputModel) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 1258
+
+Logid - 0473a090-cd72-4c8a-9f04-d4c1f913adf3
+
+Date Time: 01-23-2026 06:21 PM
+Module Name: UserController :: UpdateProfile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+ Stack Trace -    at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at API.Controllers.UserController.UploadToS3(AttachmentInfo file) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 2186
+   at API.Controllers.UserController.UpdateProfile(PharmacyInfo inputModel) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 1258
+
+Logid - ceed1a68-4fe0-40b6-8f4c-c6c5c9654e10
+
+Date Time: 01-23-2026 06:26 PM
+Module Name: UserController :: UpdateProfile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: The input is not a valid Base-64 string as it contains a non-base 64 character, more than two padding characters, or an illegal character among the padding characters.
+ Stack Trace -    at System.Convert.FromBase64CharPtr(Char* inputPtr, Int32 inputLength)
+   at System.Convert.FromBase64String(String s)
+   at API.Controllers.UserController.UploadToS3(AttachmentInfo file) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 2186
+   at API.Controllers.UserController.UpdateProfile(PharmacyInfo inputModel) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 1258

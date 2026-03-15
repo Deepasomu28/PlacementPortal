@@ -1,0 +1,182 @@
+﻿@using Core.Entities
+@model OrderInfo
+
+@{
+    ViewData["Title"] = "Order View";
+    ViewBag.HeaderTitle = "View Order Details";
+    ViewBag.Description = "Detailed view of Order information";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<style>
+  
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 12px;
+    }
+
+        table th {
+            background: #f5f5f5;
+            padding: 8px;
+            text-align: left;
+            border-bottom: 1px solid #ddd;
+        }
+
+        table td {
+            padding: 8px;
+            border-bottom: 1px solid #eee;
+        }
+
+    .total-row td {
+        font-weight: bold;
+        border-top: 2px solid #000;
+    }
+
+    .section-title {
+        font-weight: bold;
+        font-size: 16px;
+        margin-top: 20px;
+        border-bottom: 1px solid #ccc;
+        padding-bottom: 4px;
+    }
+</style>
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6 relative">
+
+        <!-- 🔹 Back Button -->
+        <button type="button"
+                class="absolute top-4 left-4 flex items-center text-indigo-600 hover:text-indigo-800 font-medium"
+                onclick="window.location.href=baseURLPath +'/orders/list'">
+            <i class="fas fa-arrow-left mr-2"></i> Back
+        </button>
+
+        <h2 class="text-xl font-semibold text-gray-800 mb-6 text-center">Orders Information</h2>
+
+        <div class="space-y-3 text-gray-800">
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Customer Name:</span>
+                <span class="text-gray-900">@Model.CustomerName</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600"> Order Date:</span>
+                <span class="text-gray-900">@(Model.OrderDate.ToString("dd-MMM-yyyy"))</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Phone Number:</span>
+                <span class="text-gray-900">@Model.PhoneNumber</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">AddressLine1:</span>
+                <span class="text-gray-900">@Model.AddressLine1</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">AddressLine2:</span>
+                <span class="text-gray-900">@(string.IsNullOrEmpty(Model.AddressLine2) ? "—" : Model.AddressLine2)</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">City:</span>
+                <span class="text-gray-900">@Model.City</span>
+            </div>
+            
+
+                <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Country:</span>
+                <span class="text-gray-900">@Model.Country</span>
+                </div>
+                <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">State:</span>
+                <span class="text-gray-900">@Model.State</span>
+                </div>
+                <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Zip Code:</span>
+                <span class="text-gray-900">@Model.ZipCode</span>
+                </div>
+                <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Total Amount:</span>
+                <span class="text-gray-900">@Model.TotalAmount.ToString("N2")</span>
+                </div>
+                <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Payment Type:</span>
+                <span class="text-gray-900">@Model.PaymentMethod</span>
+                </div>
+                <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Payment Status:</span>
+                <span class="px-2 inline-flex text-l leading-5 font-semibold rounded-full @(Model.PaymentStatus == "Paid"
+                                  ? "bg-green-100 text-green-800"
+                                  : Model.PaymentStatus == "Pending"
+                                      ? "bg-yellow-100 text-yellow-800"
+                                      : "bg-gray-100 text-gray-800")">@Model.PaymentStatus</span>
+                </div>
+                <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Delivery Status:</span>
+                <span class="px-2 inline-flex text-l leading-5 font-semibold rounded-full @(Model.DeliveryStatus == "Delivered"
+                              ? "bg-green-100 text-green-800"
+                              : Model.DeliveryStatus == "Pending"
+                                  ? "bg-yellow-100 text-yellow-800"
+                                  : "bg-red-100 text-red-800")">@Model.DeliveryStatus</span>
+                </div>
+            <!-- ORDER ITEMS -->
+            <div class="section-title">Order Items</div>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Product Name</th>
+                        <th>Unit</th>
+                        <th>Qty</th>
+                        <th>Price</th>
+                        <th>Discount (%)</th>
+                        <th>GST (%)</th>
+                        <th>Total</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+                    @{
+                        decimal pdfGrandTotal = 0M;
+                    }
+                    @if (Model.Items != null && Model.Items.Any())
+                    {
+                        foreach (var item in Model.Items)
+                        {
+                            var baseAmount = item.Quantity * item.Price;
+                            var discountAmount = (baseAmount * item.Discount) / 100;
+                            var taxableAmount = baseAmount - discountAmount;
+                            var gstAmount = (taxableAmount * item.GST) / 100;
+                            var finalTotal = taxableAmount + gstAmount;
+                            pdfGrandTotal += finalTotal;
+
+                            <tr>
+                                <td>
+                                    @item.ProductName
+                                </td>
+                                <td>@item.Unit</td>
+                                <td>@item.Quantity</td>
+                                <td>@item.Price</td>
+                                <td>@item.Discount</td>
+                                <td>@item.GST</td>
+                                <td>@finalTotal.ToString("0.00")</td>
+                            </tr>
+                        }
+                    }
+                    else
+                    {
+                        <tr>
+                            <td colspan="6" style="text-align:center;">No items added yet.</td>
+                        </tr>
+                    }
+
+                    <tr class="total-row">
+                        <td colspan="6" style="text-align:right;">Grand Total:</td>
+                        <td>@pdfGrandTotal.ToString("0.00")</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+    </div>
+</div>

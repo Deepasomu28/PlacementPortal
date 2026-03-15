@@ -1,0 +1,45 @@
+
+Logid - 1360ff0e-b4b9-4d27-9e74-9f4134fc03cf
+
+Date Time: 11-05-2025 10:34 AM
+Module Name: /api/User/myordercheckoutdetailhttps://localhost:7010/api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 0e553521-675e-412d-97fd-20c7d91b029f
+
+Date Time: 11-05-2025 10:35 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - d7189807-1053-43fc-bc1b-1ad096d79e0a
+
+Date Time: 11-05-2025 10:39 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - a8f0d3e7-a4a2-4670-804e-a7643f3af633
+
+Date Time: 11-05-2025 10:41 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - fb527dc8-b4f5-4ded-b305-42030906dc57
+
+Date Time: 11-05-2025 10:45 AM
+Module Name: /api/User/myordercheckoutdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception

@@ -1,0 +1,207 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\naariBazaar\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|d:\\naaribazaar\\naaribazaar\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|solutionrelative:naaribazaar\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|d:\\naaribazaar\\naaribazaar\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
+      "RelativeMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|solutionrelative:naaribazaar\\wwwroot\\css\\style.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|d:\\naaribazaar\\naaribazaar\\views\\home\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|solutionrelative:naaribazaar\\views\\home\\forgotpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|d:\\naaribazaar\\naaribazaar\\views\\home\\otpverification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|solutionrelative:naaribazaar\\views\\home\\otpverification.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|d:\\naaribazaar\\naaribazaar\\views\\home\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|solutionrelative:naaribazaar\\views\\home\\resetpassword.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|d:\\naaribazaar\\naaribazaar\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|solutionrelative:naaribazaar\\views\\home\\dashboard.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|d:\\naaribazaar\\naaribazaar\\views\\shared\\_sidemenubar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|solutionrelative:naaribazaar\\views\\shared\\_sidemenubar.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|d:\\naaribazaar\\naaribazaar\\constants\\apiinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|solutionrelative:naaribazaar\\constants\\apiinfo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|d:\\naaribazaar\\naaribazaar\\filters\\authorizeactionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{AE014518-FFCC-456F-A437-D67A162F0D6E}|naariBazaar\\naariBazaar.csproj|solutionrelative:naaribazaar\\filters\\authorizeactionfilter.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F008E0-1C88-4D50-ABB9-61532EDDF872}|Api\\API.csproj|d:\\naaribazaar\\api\\appsettings.local.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{22F008E0-1C88-4D50-ABB9-61532EDDF872}|Api\\API.csproj|solutionrelative:api\\appsettings.local.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{22F008E0-1C88-4D50-ABB9-61532EDDF872}|Api\\API.csproj|d:\\naaribazaar\\api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{22F008E0-1C88-4D50-ABB9-61532EDDF872}|Api\\API.csproj|solutionrelative:api\\appsettings.development.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "style.css",
+              "DocumentMoniker": "D:\\naariBazaar\\naariBazaar\\wwwroot\\css\\style.css",
+              "RelativeDocumentMoniker": "naariBazaar\\wwwroot\\css\\style.css",
+              "ToolTip": "D:\\naariBazaar\\naariBazaar\\wwwroot\\css\\style.css*",
+              "RelativeToolTip": "naariBazaar\\wwwroot\\css\\style.css*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAAA9AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2026-03-13T04:08:22.857Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Dashboard.cshtml",
+              "DocumentMoniker": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\Dashboard.cshtml",
+              "RelativeDocumentMoniker": "naariBazaar\\Views\\Home\\Dashboard.cshtml",
+              "ToolTip": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\Dashboard.cshtml",
+              "RelativeToolTip": "naariBazaar\\Views\\Home\\Dashboard.cshtml",
+              "ViewState": "AgIAABkBAAAAAAAAAAAAAFsAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:54:32.597Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ResetPassword.cshtml",
+              "DocumentMoniker": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\ResetPassword.cshtml",
+              "RelativeDocumentMoniker": "naariBazaar\\Views\\Home\\ResetPassword.cshtml",
+              "ToolTip": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\ResetPassword.cshtml",
+              "RelativeToolTip": "naariBazaar\\Views\\Home\\ResetPassword.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAAB0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:54:12.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "OTPVerification.cshtml",
+              "DocumentMoniker": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\OTPVerification.cshtml",
+              "RelativeDocumentMoniker": "naariBazaar\\Views\\Home\\OTPVerification.cshtml",
+              "ToolTip": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\OTPVerification.cshtml",
+              "RelativeToolTip": "naariBazaar\\Views\\Home\\OTPVerification.cshtml",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAuwB0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:53:48.982Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ForgotPassword.cshtml",
+              "DocumentMoniker": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\ForgotPassword.cshtml",
+              "RelativeDocumentMoniker": "naariBazaar\\Views\\Home\\ForgotPassword.cshtml",
+              "ToolTip": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\ForgotPassword.cshtml",
+              "RelativeToolTip": "naariBazaar\\Views\\Home\\ForgotPassword.cshtml",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAAAB0AAABKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:53:26.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "naariBazaar\\Views\\Home\\Index.cshtml",
+              "ToolTip": "D:\\naariBazaar\\naariBazaar\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "naariBazaar\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAABQAAAAAAAAAAAAAACMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:52:54.919Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "_SideMenubar.cshtml",
+              "DocumentMoniker": "D:\\naariBazaar\\naariBazaar\\Views\\Shared\\_SideMenubar.cshtml",
+              "RelativeDocumentMoniker": "naariBazaar\\Views\\Shared\\_SideMenubar.cshtml",
+              "ToolTip": "D:\\naariBazaar\\naariBazaar\\Views\\Shared\\_SideMenubar.cshtml",
+              "RelativeToolTip": "naariBazaar\\Views\\Shared\\_SideMenubar.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-03-13T03:50:28.424Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "AuthorizeActionFilter.cs",
+              "DocumentMoniker": "D:\\naariBazaar\\naariBazaar\\Filters\\AuthorizeActionFilter.cs",
+              "RelativeDocumentMoniker": "naariBazaar\\Filters\\AuthorizeActionFilter.cs",
+              "ToolTip": "D:\\naariBazaar\\naariBazaar\\Filters\\AuthorizeActionFilter.cs",
+              "RelativeToolTip": "naariBazaar\\Filters\\AuthorizeActionFilter.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:41:51.411Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "ApiInfo.cs",
+              "DocumentMoniker": "D:\\naariBazaar\\naariBazaar\\Constants\\ApiInfo.cs",
+              "RelativeDocumentMoniker": "naariBazaar\\Constants\\ApiInfo.cs",
+              "ToolTip": "D:\\naariBazaar\\naariBazaar\\Constants\\ApiInfo.cs",
+              "RelativeToolTip": "naariBazaar\\Constants\\ApiInfo.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-03-13T03:40:31.287Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "appsettings.Local.json",
+              "DocumentMoniker": "D:\\naariBazaar\\API\\appsettings.Local.json",
+              "RelativeDocumentMoniker": "API\\appsettings.Local.json",
+              "ToolTip": "D:\\naariBazaar\\API\\appsettings.Local.json",
+              "RelativeToolTip": "API\\appsettings.Local.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T03:40:12.361Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "appsettings.Development.json",
+              "DocumentMoniker": "D:\\naariBazaar\\API\\appsettings.Development.json",
+              "RelativeDocumentMoniker": "API\\appsettings.Development.json",
+              "ToolTip": "D:\\naariBazaar\\API\\appsettings.Development.json",
+              "RelativeToolTip": "API\\appsettings.Development.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2026-03-13T03:40:08.844Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

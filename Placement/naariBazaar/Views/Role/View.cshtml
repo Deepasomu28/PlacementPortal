@@ -1,0 +1,98 @@
+﻿@using Core.Entities
+@model RoleInfo
+
+@{
+    ViewData["Title"] = "Role View";
+    ViewBag.HeaderTitle = "View Role Details";
+    ViewBag.Description = "Detailed view of role information";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6 relative">
+
+        <!-- 🔹 Back Button -->
+        <button type="button"
+                class="absolute top-4 left-4 flex items-center text-indigo-600 hover:text-indigo-800 font-medium"
+                onclick="window.location.href=baseURLPath +'/role/list'">
+            <i class="fas fa-arrow-left mr-2"></i> Back
+        </button>
+
+        <h2 class="text-xl font-semibold text-gray-800 mb-6 text-center">Role Information</h2>
+
+        <div class="space-y-3 text-gray-800">
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Role Name:</span>
+                <span class="text-gray-900">@Model.Name</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Status:</span>
+                <span class="font-semibold @(Model.Status == "Active" ? "text-green-600" : "text-red-500")">
+                    @Model.Status
+                </span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Description:</span>
+                <span class="text-gray-900 leading-relaxed">
+                    @(!string.IsNullOrEmpty(Model.Description) ? Model.Description : "—")
+                </span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-56 font-medium text-gray-600">Modules:</span>
+                <div class="flex flex-wrap gap-2">
+                    @if (Model.Permissions != null && Model.Permissions.Count > 0)
+                    {
+                        foreach (var module in Model.Permissions.Select(p => p.Module).Distinct())
+                        {
+                            <span class="bg-indigo-100 text-indigo-800 px-3 py-1 rounded-full text-sm font-medium">@module</span>
+                        }
+                    }
+                    else
+                    {
+                        <span class="text-gray-500 italic">No modules assigned</span>
+                    }
+                </div>
+            </div>
+
+        </div>
+
+        @if (Model.Permissions != null && Model.Permissions.Count > 0)
+        {
+            <div class="mt-6">
+                <h3 class="text-lg font-semibold text-gray-800 mb-3">Module Permissions</h3>
+                <div class="overflow-x-auto">
+                    <table class="min-w-full border border-gray-200 text-sm text-gray-800">
+                        <thead class="bg-indigo-100 text-gray-700 font-semibold">
+                            <tr>
+                                <th class="px-4 py-2 text-left">Module</th>
+                                <th class="px-4 py-2 text-center">Add</th>
+                                <th class="px-4 py-2 text-center">Edit</th>
+                                <th class="px-4 py-2 text-center">Delete</th>
+                                <th class="px-4 py-2 text-center">View</th>
+                                <th class="px-4 py-2 text-center">Approval</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            @foreach (var perm in Model.Permissions)
+                            {
+                                <tr class="border-t border-gray-200">
+                                    <td class="px-4 py-2">@perm.Module</td>
+                                    <td class="text-center px-4 py-2">@(perm.Add ? "✔️" : "—")</td>
+                                    <td class="text-center px-4 py-2">@(perm.Edit ? "✔️" : "—")</td>
+                                    <td class="text-center px-4 py-2">@(perm.Delete ? "✔️" : "—")</td>
+                                    <td class="text-center px-4 py-2">@(perm.View ? "✔️" : "—")</td>
+                                    <td class="text-center px-4 py-2">@(perm.Approval ? "✔️" : "—")</td>
+                                </tr>
+                            }
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        }
+
+    </div>
+</div>

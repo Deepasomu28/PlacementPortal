@@ -1,0 +1,20 @@
+﻿@using Core.Entities
+@model List<NotificationInfo>
+
+@if (Model != null && Model.Count > 0)
+{
+    foreach (NotificationInfo notification in Model)
+    {
+        <tr class="hover:bg-gray-50 transition">
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700" style="display:none;">@notification.Id</td>
+         
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@notification.Title</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@notification.Message</td>
+            <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-700">@notification.NotificationType</td>        
+        </tr>
+    }
+}
+else
+{
+    @await Html.PartialAsync("~/Views/Shared/_nodatafound.cshtml", 5)
+}

@@ -1,0 +1,552 @@
+﻿@using Core.Entities
+@model StockInfo
+
+@{
+    ViewData["Title"] = "Stock Details";
+    ViewBag.HeaderTitle = "Stock Details";
+    ViewBag.Description = "Track and maintain stock information.";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+        <div id="addStockForm" class="bg-white shadow-sm rounded-xl p-6">
+
+
+            <form id="stockForm" class="space-y-6" novalidate>
+                <input type="hidden" id="editId" value="@Model.Id" />
+                <input type="hidden" id="hdnIsReadyToSale" value="@(Model.IsReadyToSale ? 1 : 0)" />
+
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Product Name <span class="text-red-600">*</span></label>
+
+                        <textarea class="form-control" id="tagproductName" selecteditems="" placeholder="Select a product name" name="tagproductName" style="min-height: 35px;"></textarea>
+
+                        <div id="divproductid" class="error-messages text-red-600 text-sm mt-1 hidden">Please select product name.</div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Batch Number <span class="text-red-600">*</span></label>
+                        <input type="text"
+                        id="txtbatch"
+                        class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                        value="@Model.BatchNumber"
+                        data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter batch number.</div>
+                    </div>
+
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Unit Of Measurement <span class="text-red-600">*</span></label>
+
+                        <select id="txtUom" class="form-input" required>
+                            <option value="">Select Type</option>
+                            <option value="Box">Box</option>
+                            <option value="Strip">Strip</option>
+                            <option value="Bottle">Bottle</option>
+                           @*  <option value="Tablet">Tablet</option> *@
+                        </select>
+                        <div id="divuom" class="error-messages text-red-600 text-sm mt-1 hidden">Please select unit of measurement.</div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Item Quantity<span class="text-red-600">*</span></label>
+                        <input type="number"
+                        id="txtitemquantity"
+                        class=" field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                        value="@((Model.ItemQuantity == 0) ? "" : Model.ItemQuantity)" 
+                        data-validation-required="true"
+                        data-validation-numeric="true"
+                        data-validation-between="true"
+                        data-min="0"
+                        data-max="99999999"
+                        onkeypress="return AllowNumericOnly(event);" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter item quantity.</div>
+                    </div>
+
+                    <div class="text-start" id="wayOfSaleWrapper">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Way Of Sale <span class="text-red-600">*</span></label>
+
+                        <select id="txtwayofsale" class="form-input">
+                            <option value="">Select Way Of Sale</option>
+                            <option value="Strip">Strip</option>
+                            <option value="Tablet">Tablet</option>
+                            <option value="Capsule">Capsule</option>
+                        </select>
+                        <div id="divwos" class="error-messages text-red-600 text-sm mt-1 hidden">Please select way of sale.</div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Quantity Per Unit <span class="text-red-600">*</span></label>
+                        <input type="number"
+                        id="txtQuantity"
+                        class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                        value="@((Model.Quantity == 0) ? "" : Model.Quantity)" 
+                        data-validation-required="true" 
+                        data-validation-numeric="true"
+                        data-validation-between="true"
+                        data-min="0"
+                        data-max="99999999"
+                        onkeypress="return AllowNumericOnly(event);" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter quantity.</div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Total Quantity</label>
+                        <input type="number"
+                        id="txtTotalQuantity"
+                        class="w-full border border-gray-300 rounded-lg px-3 py-2 bg-gray-100 focus:outline-none"
+                        readonly />
+                    </div>
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Purchase Rate <span class="text-red-600">*</span></label>
+                        <input type="number"
+                        id="txtpr"
+                        min="0"
+                        data-validation-between="true"
+                        data-min="0"
+                        data-max="99999999"
+                        class=" field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                        value="@((Model.PurchaseRate == 0) ? "" : Model.PurchaseRate)"
+                        data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter purchase rate.</div>
+                    </div>
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Retail Price <span class="text-red-600">*</span></label>
+                        <input type="number"
+                        id="txtRp"
+                        min="0"
+                        data-validation-between="true"
+                        data-min="0"
+                        data-max="99999999"
+                        class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                        value="@((Model.RetailPrice == 0) ? "" : Model.RetailPrice)" data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter retail price.</div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Manufacture Retail Price <span class="text-red-600">*</span></label>
+                        <input type="number"
+                        id="txtmrp"
+                        min="0"
+                        data-validation-between="true"
+                        data-min="0"
+                        data-max="99999999"
+                        class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                        value="@((Model.MRP == 0) ? "" : Model.MRP)" data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter mrp.</div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Manufacturer Name<span class="text-red-600">*</span></label>
+
+                        <textarea class="form-control" id="tagsupplier" selecteditems="" placeholder="Select a supplier name" name="tagsupplier" style="min-height: 35px;"></textarea>
+                        <div id="divsupplierid" class="error-messages text-red-600 text-sm mt-1 hidden">Please select supplier name.</div>
+
+                    </div>
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Manufacturing Date <span class="text-red-600">*</span></label>
+                        <input type="date"
+                        id="txtmfd"
+                        max="@DateTime.Now.ToString("yyyy-MM-dd")"
+                        class=" field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                        data-validation-required="true" value="@(Model.MFD.ToString("yyyy-MM-dd") != "0001-01-01" ? Model.MFD.ToString("yyyy-MM-dd") : "")" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please select mfd.</div>
+                        <div id="date-error" class="error-messages text-red-600 text-sm mt-1 hidden">Manufacturing date cannot be in the future.</div>
+                    </div>
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Expiry Date <span class="text-red-600">*</span> </label>
+                        <input type="date"
+                        id="txtExpirydate"
+                        min="@DateTime.Now.ToString("yyyy-MM-dd")"
+                        max="9999-12-31"
+                        class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                        data-validation-required="true" value="@(Model.ExpiredDate.ToString("yyyy-MM-dd") != "0001-01-01" ? Model.ExpiredDate.ToString("yyyy-MM-dd") : "")" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please select expiry date.</div>
+                    </div>
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Description</label>
+
+                        <textarea id="txtdescription"
+                        class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                        rows="3">@Model.Description</textarea>
+                    </div>
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Location/Warehouse <span class="text-red-600">*</span> </label>
+                        <p id="selectedLocation"></p>
+                        <div id="divlocation" class="error-messages text-red-600 text-sm mt-1 hidden">Please enter location.</div>
+                    </div>
+
+
+                </div>
+
+                <!-- Buttons -->
+                <div class="flex justify-end space-x-4 pt-6">
+                    <button type="button"
+                    class="w-32 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-100"
+                    onclick="window.location.href = baseURLPath + '/stock/list?from=detail';">
+                        Cancel
+                    </button>
+                    @if (!Model.IsReadyToSale)
+                    {
+                        <button type="button"
+                        class="w-32 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700"
+                        onclick="StockSave('field-validator','error-messages',event,@Model.Id,false)">
+                            Save As Draft
+                        </button>
+                    }
+                    <button type="button"
+                            id="btnReadyToSale"
+                            class="px-3 py-1.5 text-sm bg-green-600 text-white rounded-md hover:bg-green-700 whitespace-nowrap"
+                            onclick="StockSave('field-validator','error-messages',event,@Model.Id,true)">
+                                @(Model.IsReadyToSale ? "Update Ready To Sale" : "Ready To Sale")
+                    </button>
+                </div>
+            </form>
+        </div>
+
+        @if (Model.IsReadyToSale)
+        {
+            <div class="mb-4 p-3 bg-yellow-100 border border-yellow-400 text-yellow-800 rounded">
+                <strong>Note:</strong> This stock is marked as <b>Ready To Sale</b>. Only quantity changes are allowed.
+            </div>
+        }
+
+    </div>
+</div>
+<!-- Scripts -->
+<script src="~/customscripts/validation.js"></script>
+<link href="~/js/tagify/tagify.min.css" rel="stylesheet" />
+<script src="~/js/tagify/jquery.tagify.min.js"></script>
+<script src="~/customscripts/customtagify.js"></script>
+<script src="~/customscripts/common.js"></script>
+<script src="~/customscripts/Stock.js"></script>
+
+<script type="text/javascript">
+      $(document).ready(function () {
+           if (@Model.Id > 0) {
+            $("#txtUom").val("@Model.UOM");
+        }
+        // Product list
+       let ProductList = @Html.Raw(Json.Serialize(Model.ProductList ?? new List<ProductInfo>()));
+        let productListMapped = ProductList.map(x => ({
+            id: x.productId,
+            value: x.productName
+        }));
+        let selectedList = [];
+
+    @if (Model.ProductId != 0)
+    {
+            <text>
+                    let preselectedProduct = productListMapped.find(p => p.id === @Model.ProductId);
+                    if(preselectedProduct){
+                        selectedList.push({
+                            id: preselectedProduct.id,
+                            value: preselectedProduct.value
+                        });
+                    }
+            </text>
+    }
+
+    let tagProductInstance = initializeTagify("tagproductName", null, productListMapped, true, null, true, selectedList);
+    function validateProduct()
+    {
+        if (!productListMapped || productListMapped.length === 0)
+        {
+            $("#divproductid").removeClass("hidden").text("Product not available, Please Add Product");
+            tagProductInstance.setReadonly(true);
+            return false;
+        }
+        $("#divproductid").addClass("hidden");
+        tagProductInstance.setReadonly(false);
+        return true;
+    }
+    tagProductInstance.on("add", validateProduct);
+    tagProductInstance.on("remove", validateProduct);
+
+    $("#stockForm").on("submit", function (e) 
+    {
+        if (!validateProduct()) e.preventDefault();
+    });
+    validateProduct();
+
+    let supplierList = @Html.Raw(Json.Serialize(Model.SupplierList ?? new List<SupplierInfo>()));
+    let filteredSupplierList = supplierList.map(el => {
+        return {
+            id: el.supplierId,
+            value: el.companyName,
+            data: el
+        }
+    });
+        // Supplier selection
+          let selectedSupplier = [];
+    if (@Model.SupplierId != 0) {
+        let selectedSupplierData = filteredSupplierList.filter(t => t.id == @Model.SupplierId);
+        if (selectedSupplierData.length > 0) {
+            $("#selectedLocation").html(selectedSupplierData[0].data.location);  // auto populate location
+            selectedSupplier.push(selectedSupplierData[0]);
+        }
+    }
+    initializeTagify("tagsupplier", populateLocation, filteredSupplierList, true, null, true, selectedSupplier);
+
+        function populateLocation(selectedData, isRemove, tagifyControlId) {
+        if (isRemove) {
+            $("#selectedLocation").html("");
+        }
+        else {
+            $("#selectedLocation").html(selectedData.data.location);
+        }
+    }
+
+    let tagSupplierInstance = initializeTagify("tagsupplier", populateLocation, filteredSupplierList, true, null, true, selectedSupplier);
+     
+    function validateSupplier() 
+    {
+        if (!filteredSupplierList || filteredSupplierList.length === 0)
+        {
+            $("#divsupplierid").removeClass("hidden").text("Supplier not available, Please Add Supplier");
+            tagSupplierInstance.setReadonly(true);
+            return false;
+        }
+        $("#divsupplierid").addClass("hidden");
+        return true;
+    }
+    tagSupplierInstance.on("add", validateSupplier);
+    tagSupplierInstance.on("remove", validateSupplier);
+
+    $("#stockForm").on("submit", function (e) 
+    {
+        if (!validateSupplier()) e.preventDefault();
+    });
+    validateSupplier();
+
+
+    let selectedLoc = '@Model.Location';
+    if (selectedLoc) {
+        document.getElementById("selectedLocation").textContent = selectedLoc;
+    }
+
+    if (@Model.Id > 0) {
+         $("#txtUom").val("@Model.UOM");
+     }
+
+     function setupUnitSelection() {
+         const $unitSelect = $('#txtUom');
+         const $wayOfSaleWrapper = $('#wayOfSaleWrapper');
+         const $wayOfSaleSelect = $('#txtwayofsale');
+
+         function populateWayOfSale(options) {
+             $wayOfSaleSelect.empty();
+             $wayOfSaleSelect.append($('<option>', { value: '', text: 'Select Way of Sale' }));
+             $.each(options, function (i, opt) {
+                 $wayOfSaleSelect.append($('<option>', { value: opt, text: opt }));
+             });
+         }
+
+         $unitSelect.on('change', function () {
+             const value = $(this).val();
+             if (value === 'Box') {
+                 populateWayOfSale(['Strip']);
+                 $wayOfSaleWrapper.show();
+             } else if (value === 'Strip') {
+                 populateWayOfSale(['Tablet']);
+                 $wayOfSaleWrapper.show();
+             } else {
+                 $wayOfSaleWrapper.hide();
+             }
+
+             // ✅ After population, set Way of Sale if editing
+             if (@Model.Id > 0) {
+                 $("#txtwayofsale").val("@Model.WayofSale");
+             }
+         });
+
+         // ✅ Trigger change after binding
+         if ($unitSelect.val()) {
+             $unitSelect.trigger('change');
+         }
+     }
+
+     setupUnitSelection();
+         function applyTagifyReadonly(key, makeReadonly) {
+        if (!window.tagifyInstances || !window.tagifyInstances[key]) return;
+        const t = window.tagifyInstances[key];
+
+        // 1) Prefer official API if available
+        try {
+            if (typeof t.setReadonly === "function") {
+                t.setReadonly(makeReadonly);
+            } else {
+                // Fallback for versions that use settings.readonly
+                t.settings = t.settings || {};
+                t.settings.readonly = makeReadonly;
+            }
+        } catch (e) {
+            // ignore if API not present
+        }
+
+        // 2) Force-disable the internal input element (Tagify creates this)
+        try {
+            if (t.DOM && t.DOM.input) {
+                if (makeReadonly) {
+                    t.DOM.input.setAttribute("readonly", "readonly");
+                    t.DOM.input.setAttribute("disabled", "disabled");
+                    // Remove focus and blur any active element
+                    t.DOM.input.blur();
+                } else {
+                    t.DOM.input.removeAttribute("readonly");
+                    t.DOM.input.removeAttribute("disabled");
+                }
+            }
+        } catch (e) { }
+
+        // 3) Hide dropdown and prevent it from showing
+        try {
+            if (t.dropdown && typeof t.dropdown.hide === "function") {
+                t.dropdown.hide();
+            }
+            // Unbind the dropdown open events (some Tagify versions use 'dropdown:show')
+            try { t.off && t.off("dropdown:show"); } catch (e) { }
+            // Also unbind click that may open list
+            try { t.off && t.off("click"); } catch (e) { }
+        } catch (e) { }
+
+        // 4) Add or remove a transparent overlay DOM element to block clicks (failsafe)
+        try {
+            const $scope = $(t.DOM && t.DOM.scope ? t.DOM.scope : t.DOM.originalInput || t.DOM.input).closest(".tagify");
+            if (makeReadonly) {
+                if ($scope.find(".tagify-overlay").length === 0) {
+                    $scope.css("position", "relative");
+                    $scope.append('<div class="tagify-overlay" aria-hidden="true"></div>');
+                    $scope.find(".tagify-overlay").css({
+                        position: "absolute",
+                        top: 0,
+                        left: 0,
+                        right: 0,
+                        bottom: 0,
+                        "z-index": 50,
+                        "background-color": "transparent",
+                        "cursor": "not-allowed"
+                    });
+                    $scope.addClass("opacity-80");
+                }
+            } else {
+                $scope.find(".tagify-overlay").remove();
+                $scope.removeClass("opacity-80");
+            }
+        } catch (e) { }
+    }
+       // --- Disable or enable fields based on IsReadyToSale ---
+    const isReadyToSale = $("#hdnIsReadyToSale").val() === "1";
+
+     // Fields allowed when ready to sale
+     const editableFields = ["#txtQuantity", "#txtitemquantity"];
+
+      if (isReadyToSale) {
+        // Disable all inputs except buttons
+        $("#stockForm :input").not("button").prop("disabled", true);
+
+        // Enable only quantity fields
+        editableFields.forEach(f => $(f).prop("disabled", false));
+
+        // Disable Tagify fields if initialized
+         disableTagifyField("tagproductName");
+         disableTagifyField("tagsupplier");
+
+        // Buttons remain clickable
+        $("#btnReadyToSale").show();
+    } else {
+        $("#stockForm :input").not("button").prop("disabled", false);
+
+            enableTagifyField("tagproductName");
+            enableTagifyField("tagsupplier");
+             
+        $("#btnReadyToSale").show();
+    }
+
+    function calculateTotalQuantity() {
+            var itemQty = parseFloat($("#txtitemquantity").val()) || 0;
+            var qtyPerUnit = parseFloat($("#txtQuantity").val()) || 0;
+            var total = itemQty * qtyPerUnit;
+
+            if (total > 0)
+                $("#txtTotalQuantity").val(total);
+            else
+                $("#txtTotalQuantity").val('');
+        }
+
+        $("#txtitemquantity, #txtQuantity").on("input", function () {
+            calculateTotalQuantity();
+        });
+
+    calculateTotalQuantity();
+
+    $("#txtmfd").on("change", function () {
+        var selectedDate = new Date(this.value);
+        selectedDate.setHours(0, 0, 0, 0);
+
+        var today = new Date();
+        today.setHours(0, 0, 0, 0);
+
+        if (selectedDate > today) {
+            Swal.fire({
+                icon: "warning",
+                title: "Invalid Date",
+                text: "Manufacturing Date can be today or a past date only.",
+                timer: 2000,
+                showConfirmButton: false
+            });
+            $(this).val("");
+        }
+    });
+    
+    function validateExpiryDate() {
+            const mfdVal = $("#txtmfd").val();
+            const expVal = $("#txtExpirydate").val();
+
+            if (!mfdVal || !expVal) return true;
+
+            const mfdDate = new Date(mfdVal);
+            const expDate = new Date(expVal);
+
+            if (expDate <= mfdDate) {
+                Swal.fire({
+                    icon: "warning",
+                    title: "Invalid Expiry Date!",
+                    text: "Expiry Date must be after Manufacturing Date.",
+                    showConfirmButton: false,
+                    timer: 1800
+                });
+                $("#txtExpirydate").val('');
+                return false;
+            }
+
+            const monthsDiff = (expDate.getFullYear() - mfdDate.getFullYear()) * 12 + (expDate.getMonth() - mfdDate.getMonth());
+
+            if (monthsDiff < 3 || monthsDiff > 36)
+            {
+                Swal.fire({
+                    icon: "warning",
+                    title: "Invalid Expiry Date Range!",
+                    text: "Expiry Date must be at least 3 months and at most 3 years after Manufacturing Date.",
+                    showConfirmButton: false,
+                    timer: 2800
+                });
+                $("#txtExpirydate").val('');
+                return false;
+            }
+
+            return true;
+        }
+
+
+        const originalStockSave = window.StockSave;
+        window.StockSave = function (validationField, errorField, event, Id, isReadyToSale)
+        {
+            if (!validateExpiryDate()) return;
+            originalStockSave(validationField, errorField, event, Id, isReadyToSale);
+        }
+    });
+</script>

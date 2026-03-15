@@ -1,0 +1,77 @@
+﻿@using Core.Entities
+@model UserInfo
+@{
+    ViewData["Title"] = "User View";
+    ViewBag.HeaderTitle = "View User Details";
+    ViewBag.Description = "Detailed view of user information";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6 relative">
+
+        <!-- 🔹 Back Button (top-left corner with icon) -->
+        <button type="button"
+                class="absolute top-4 left-4 flex items-center text-indigo-600 hover:text-indigo-800 font-medium"
+                onclick="window.location.href=baseURLPath +'/user/list'">
+            <i class="fas fa-arrow-left mr-2"></i> Back
+        </button>
+
+        <h2 class="text-xl font-semibold text-gray-800 mb-6 text-center">User Information</h2>
+
+        <div class="space-y-3 text-gray-800">
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Name:</span>
+                <span class="text-gray-900">@Model.Name</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Email:</span>
+                <span class="text-gray-900">@Model.Email</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Mobile Number:</span>
+                <span class="text-gray-900">@Model.Phone</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Role:</span>
+                <span class="text-gray-900">@Model.RoleName</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Address:</span>
+                <span class="text-gray-900 leading-relaxed">
+                    @Model.AddressLine1, @Model.AddressLine2,
+                    @Model.City, @Model.State, @Model.Country - @Model.ZipCode
+                </span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Employee ID:</span>
+                <span class="text-gray-900">@Model.EmployeeId</span>
+            </div>
+
+            <div class="flex items-start">
+                <span class="w-48 font-medium text-gray-600">Status:</span>
+                <span class="font-semibold @(Model.IsActive ? "text-green-600" : "text-red-500")">
+                    @(Model.IsActive ? "Active" : "Inactive")
+                </span>
+            </div>
+
+            <div class="flex items-center mt-2">
+                <span class="w-48 font-medium text-gray-600">Profile Picture:</span>
+                @if (Model.ProfilePicData != null && !string.IsNullOrEmpty(Model.ProfilePicData.FileUrl))
+                {
+                    <img src="@Model.ProfilePicData.FileUrl" class="w-16 h-16 object-cover rounded-full border" alt="Profile Picture" />
+                }
+                else
+                {
+                    <span class="text-gray-500 italic">No profile picture uploaded.</span>
+                }
+            </div>
+        </div>
+    </div>
+</div>

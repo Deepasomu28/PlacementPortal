@@ -1,0 +1,224 @@
+﻿@using Core.Entities
+@model ProductInfo
+@using Newtonsoft.Json;
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+
+@{
+    ViewData["Title"] = "Product Details";
+    ViewBag.HeaderTitle = "Product Details";
+    ViewBag.Description = "Overview of current Products items";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+
+        <div id="addProductForm" class="bg-white shadow-sm rounded-xl p-6">
+
+    <form id="productForm" class="space-y-6" novalidate>
+        <input type="text" id="txtproductId" style="display:none;" value="@Model.Id" />
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+            <!-- Brand Name -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Brand Name <span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtBrandName"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.BrandName"
+                       placeholder="Enter Brand Name"
+                       data-validation-required="true"/>
+                       <div class="error-messages text-red-600 text-sm mt-1 hidden" >Please enter brand name.</div>
+                    </div>
+
+            <!-- Combination Name -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Combination Name<span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtCombinationName"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.CombinationName"
+                       placeholder="e.g., Ibuprofen 200mg" 
+                       data-validation-required="true"/>
+                       <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter combination name.</div>
+            </div>
+
+            <!-- Therapeutic Area -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Therapeutic Area<span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtTherapeuticArea"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.TherapeuticArea"
+                       placeholder="e.g., Analgesics, Antibiotics"
+                       data-validation-required="true"/>
+                       <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter therapeutic area.</div>
+            </div>
+
+            <!-- SKU -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">SKU<span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtSKU"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.SKU"
+                       placeholder="e.g., IBU-200"
+                       data-validation-required="true"/>
+                       <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter sku.</div>
+            </div>
+
+            <!-- Dosage Form -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Category<span class="text-red-600">*</span></label>
+                <select id="ddnDosageForm" class="form-input">
+                    <option value="">Select Category</option>
+                    <option value="Tablet">Tablet</option>
+                    <option value="Capsule">Capsule</option>
+                    <option value="Liquid/Syrup">Liquid/Syrup</option>
+                    <option value="Injection">Injection</option>
+                    <option value="Cream/Ointment">Cream/Ointment</option>
+                    <option value="Cosmetics">Cosmetics</option>
+                    <option value="Food">Food</option>
+                    <option value="Surgical">Surgical</option>
+                </select>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divdosageform">Please select dosage form.</div>
+            </div>
+
+            <!-- Strength -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Strength<span class="text-red-600">*</span></label>
+                <input type="text"
+                       id="txtStrength"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@Model.Strength"
+                       placeholder="e.g., 200mg"
+                       data-validation-required="true"/>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter strength.</div>
+            </div>
+
+            <!-- Low Stock Alert Threshold-->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Low Stock Alert Threshold<span class="text-red-600">*</span></label>
+                <input type="number"
+                       id="txtLowStockAlertThreshold"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                       value="@((Model.LowStockAlertThreshold == 0) ? "" : Model.LowStockAlertThreshold)"
+                       data-validation-required="true"
+                       data-validation-numeric="true"
+                       data-validation-between="true"
+                       data-min="0"
+                       data-max="99999999"
+                       onkeypress="return AllowNumericOnly(event);" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter low stock alert threshold.</div>
+            </div>
+
+            <!-- Status -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Status<span class="text-red-600">*</span></label>
+               <select id="ddnStatus" class="form-input">
+                    <option value="">Select status</option>
+                    <option value="Active">Active</option>
+                    <option value="Inactive">Inactive</option>
+                    <option value="Discontinued">Discontinued</option>
+                </select>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divstatus">Please select status.</div>
+            </div>
+
+            <!-- Description -->
+            <div class="text-start">
+                <label class="block text-sm font-medium text-gray-700 mb-1">Description</label>
+                <textarea id="txtDescription"
+                       class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                          rows="3">@Model.Description</textarea>
+            </div>
+
+            <!-- ProductImage -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Product Image</label>
+
+                        <input type="file"
+                               id="imgProductImage"
+                               name="fileupload"
+                               accept=".jpg, .jpeg, .png"
+                               class="hidden"
+                               onchange="uploadfile('productimage',productimageUploadCallBack)"
+                               uploadeddata="@(Model.ProductImageData != null ? JsonConvert.SerializeObject(new List<AttachmentInfo> { Model.ProductImageData }) : "")" />
+
+                        <div class="flex items-center w-full border border-gray-300 rounded-md px-3 py-2 bg-gray-50">
+                            <button type="button" id="productimageButton"
+                                    class="bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-md text-sm font-medium text-gray-700">
+                                Choose File
+                            </button>
+                            <span id="fileName" class="ml-3 text-gray-600 text-sm">
+                                @((Model.ProductImageData != null) ? Model.ProductImageData.DisplayFileName : "No file chosen")
+                            </span>
+                        </div>
+
+                        @if (Model.ProductImageData != null)
+                        {
+                            <div id="divUploadproductimage" class="d-flex gap-3 pt-3 flex-wrap">
+                                <div class="position-relative">
+                                    <a href="@Model.ProductImageData.FileUrl" target="_blank">
+                                        <img src="@Model.ProductImageData.FileUrl" class="w-20 h-20 object-cover rounded-full" />
+                                    </a>
+                                    <img class="closeImg" style="cursor:pointer;"
+                                         src="~/images/uploadClose.svg"
+                                         aria-hidden="true" onclick="removeProductImage('@Model.ProductImageData.UniqueFileName')" />
+                                </div>
+                            </div>
+                        }
+                    </div>
+        </div>
+
+        <!-- Buttons -->
+        <div class="flex justify-end space-x-4 pt-6">
+            <button type="button"
+                    class="w-32 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-100"
+                    onclick="window.location.href = baseURLPath + '/product/list?from=detail';">
+                   Cancel
+            </button>
+
+            <button type="button"
+                    class="w-32 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700"
+                    onclick="productsave('field-validator','error-messages',event,@Model.Id)">
+                Save
+            </button>
+        </div>
+    </form>
+</div>
+</div>
+</div>
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="~/customscripts/validation.js"></script>
+<script src="~/customscripts/product.js"></script>
+<script src="~/customscripts/FileUpload.js"></script>
+
+
+<script type="text/javascript">
+    $(document).ready(function () {
+         $('#productimageButton').click(function () {
+        $('#imgProductImage').click();
+    });
+    $('#imgProductImage').on('change', function () {
+        const fileName = this.files.length > 0 ? this.files[0].name : "No file chosen";
+        $('#fileName').text(fileName);
+    });
+        if (@Model.Id > 0) {
+            $("#ddnDosageForm").val("@Model.DosageForm");
+            $("#ddnStatus").val("@Model.Status");
+        }
+        // Initialize productImageData for edit mode
+    @if (Model.ProductImageData != null && !string.IsNullOrEmpty(Model.ProductImageData.UniqueFileName))
+    {
+        <text>
+                    productImageData = @Html.Raw(JsonConvert.SerializeObject(Model.ProductImageData));
+                        $('#txtProductImagefile').val(productImageData.DisplayFileName).show();
+        </text>
+    }
+    });
+</script>

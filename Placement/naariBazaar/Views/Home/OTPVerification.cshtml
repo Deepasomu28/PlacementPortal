@@ -1,0 +1,108 @@
+﻿@using Microsoft.Extensions.Configuration;
+@inject IConfiguration Configuration
+@{
+    var basePath = Configuration["BasePath"] ?? "";
+    ViewData["Title"] = "OTP Verification";
+    Layout = null;
+}
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, shrink-to-fit=no" />
+
+    <link rel="stylesheet" href="~/css/bootstrap.min.css" />
+    <link rel="stylesheet" href="~/css/Style.css"   />
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <script>
+        const baseURLPath = "@basePath";
+    </script>
+</head>
+<body>
+    <div class="spinner-center" style="display:none;">
+        <img src="~/images/loader.gif" style="height: 150px; width: 150px;" />
+    </div>
+
+    <div class="login-wrapper">
+        <div class="login-card">
+            <div class="flex justify-center mb-1">
+                <img src="~/images/Logo.jpeg" alt="Logo" class="login-logo">
+            </div>
+
+            <h3 class="text-center">Verify OTP</h3>
+            <p class="text-center mb-4">A One-Time Password (OTP) has been sent to email. Please enter it below to proceed.</p>
+
+            <!-- OTP Input Fields -->
+            <form id="otpVerificationForm" novalidate>
+                <input type="hidden" id="txtEmail" value="@ViewBag.Email" />
+
+                <div class="mb-3">
+                    <div class="d-flex justify-content-center gap-2">
+                        <input type="text" pattern="[0-9]*" inputmode="numeric" class="otp-input form-control field-validator" placeholder="" data-validation-required="true" maxlength="1" onkeydown="moveNext(0, event)" id="otp1">
+                        <input type="text" pattern="[0-9]*" inputmode="numeric" class="otp-input form-control field-validator" placeholder="" data-validation-required="true" maxlength="1" onkeydown="moveNext(1, event)" id="otp2">
+                        <input type="text" pattern="[0-9]*" inputmode="numeric" class="otp-input form-control field-validator" placeholder="" data-validation-required="true" maxlength="1" onkeydown="moveNext(2, event)" id="otp3">
+                        <input type="text" pattern="[0-9]*" inputmode="numeric" class="otp-input form-control field-validator" placeholder="" data-validation-required="true" maxlength="1" onkeydown="moveNext(3, event)" id="otp4">
+                        <input type="text" pattern="[0-9]*" inputmode="numeric" class="otp-input form-control field-validator" placeholder="" data-validation-required="true" maxlength="1" onkeydown="moveNext(4, event)" id="otp5">
+                        <input type="text" pattern="[0-9]*" inputmode="numeric" class="otp-input form-control field-validator" placeholder="" data-validation-required="true" maxlength="1" onkeydown="moveNext(5, event)" id="otp6">
+                    </div>
+                    <div id="errorOTPMessage" class="error-messages" style="display:none; color:red">A Valid OTP is required</div>
+                </div>
+
+                <div class="d-flex gap-2 mb-3">
+                    <button type="button" class="btn btn-primary flex-grow-1" id="verifyOtpBtn" onclick="verifyOTP('field-validator', 'error-messages', event)">Verify OTP</button>
+                    <button type="button" class="btn btn-outline-primary flex-grow-1" onclick="redirectToLogin()">Cancel</button>
+                </div>
+
+                <div class="text-center mb-3">
+                    <span>Didn't receive the OTP? </span>
+                    <a href="javascript:void(0);" style="color: red; font-weight: bold; cursor: pointer; text-decoration: underline;" onclick="resendOTP()">Resend OTP</a>
+                </div>
+
+                <!-- Success Message -->
+                <div id="successOTPMessage" class="alert alert-success mt-3" style="display: none;">
+                    OTP sent successfully
+                </div>
+                <!-- Error Message -->
+                <div id="errorOTPMessage" class="alert alert-danger mt-3" style="display: none;">
+                    Your account is locked for 1 hour
+                </div>
+            </form>
+
+            <div class="footer-text mt-4 text-center">
+                © 2025 naariBazaar. All rights reserved.<br />
+                Connecting the World of Pharma
+            </div>
+        </div>
+    </div>
+
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/twitter-bootstrap/5.1.3/js/bootstrap.bundle.min.js"></script>
+    <script src="~/customscripts/validation.js"></script>
+    <script src="~/customscripts/forgotPassword.js"></script>
+    <script src="~/customscripts/common.js"></script>
+
+    <script>
+        function redirectToLogin() {
+            window.location.href = baseURLPath+'/login';
+        }
+
+        function moveNext(index, event) {
+            let inputs = document.querySelectorAll(".otp-input");
+            let key = event.key;
+
+            if (key === "Backspace") {
+                if (index > 0) {
+                    inputs[index].value = "";
+                    inputs[index - 1].focus();
+                }
+            } else if (event.inputType !== "deleteContentBackward") {
+                if (index < inputs.length - 1 && inputs[index].value !== "") {
+                    inputs[index + 1].focus();
+                }
+            }
+        }
+    </script>
+</body>
+</html>

@@ -1,0 +1,174 @@
+﻿@using Core.Entities;
+@using Core.Models
+@model FilterParamInfo
+@inject naariBazaar.Helper.SessionManager sessionData
+@using Newtonsoft.Json
+@{
+    ViewData["Title"] = "Product Management";
+    ViewBag.HeaderTitle = "Product Management";
+    ViewBag.Description = "Overview of current Products";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+
+    var from = Context.Request.Query["from"].ToString();
+    var isFromDetail = string.Equals(from, "detail", StringComparison.OrdinalIgnoreCase);
+    var permissionJson = sessionData.PermissionList ?? "[]";
+    var permissions = JsonConvert.DeserializeObject<List<dynamic>>(permissionJson);
+
+    var orderPermission = permissions
+        .FirstOrDefault(p => p.Module != null && p.Module.ToString() == "Products");
+    bool canAdd = orderPermission != null && orderPermission.Add == true;
+
+}
+
+<div class="p-6">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+
+        <div id="productListSection" class="overflow-x-auto">
+
+            <!-- Search + Add Button -->
+            <div class="flex flex-col md:flex-row justify-between items-start md:items-center mb-6 gap-4">
+                <!-- Search Bar -->
+                <div class="flex items-center">
+                    <div class="relative w-full md:w-60">
+                        <input id="searchInput"
+                               type="text"
+                               placeholder="Search"
+                               class="w-full border rounded-l focus:outline-none focus:ring-2 focus:ring-indigo-400 pr-12 h-10 px-3"
+                               value="@Model.SearchKey" />
+
+                        <!-- Clear button inside input -->
+                        <button id="clearSearchBtn"
+                                type="button"
+                                class="absolute right-2 top-1/2 transform -translate-y-1/2 flex items-center justify-center
+                                text-red-500 hover:text-red-700 hidden h-8 w-8 rounded-full">
+                            <i class="fas fa-times text-lg pointer-events-none"></i>
+                        </button>
+                    </div>
+
+                    <!-- Search Button -->
+                    <button id="SearchFields"
+                            class="h-10 px-4 bg-indigo-600 text-white rounded-r hover:bg-indigo-700 flex items-center shrink-0 ml-[-1px]">
+                        <i class="fas fa-search mr-1"></i> 
+                    </button>
+                    <!-- Status Filter Dropdown -->
+                    
+                    @* <select id="ddnFilterProduct" class="border rounded-md h-10 px-4  ml-3 focus:ring-2 focus:ring-indigo-400 focus:outline-none">
+                        <option value="0">Filter by product</option>
+                        @if (Model.ProductList != null)
+                        {
+                            foreach (var prod in Model.ProductList)
+                            {
+                                <option value="@prod.ProductId">@prod.ProductName</option>
+                            }
+                        }
+                    </select> *@
+                    <select id="ddnFilterCategory"
+                            class="border rounded-md h-10 px-4 ml-3 focus:ring-2 focus:ring-indigo-400 focus:outline-none">
+                        <option value="">Select Category</option>
+                        <option value="Tablet">Tablet</option>
+                        <option value="Capsule">Capsule</option>
+                        <option value="Liquid/Syrup">Liquid/Syrup</option>
+                        <option value="Injection">Injection</option>
+                        <option value="Cream/Ointment">Cream/Ointment</option>
+                        <option value="Cosmetics">Cosmetics</option>
+                        <option value="Food">Food</option>
+                        <option value="Surgical">Surgical</option>
+                    </select>
+                    <select id="ddnFilterStatus"
+                            class="border rounded-md h-10 px-4 ml-3 focus:ring-2 focus:ring-indigo-400 focus:outline-none">
+                        <option value="">Filter by status</option>
+                        <option value="Active">Active</option>
+                        <option value="Inactive">Inactive</option>
+                    </select>
+                </div>
+
+                <!-- Add Product Button -->
+                <div class="flex justify-end w-full md:w-auto">
+                     @if (canAdd){
+                    <button id="AddProductBtn"
+                            class="px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 transition-colors duration-200 flex items-center"
+                            type="button"
+                            onclick="window.location.href=baseURLPath+'/product/detail'">
+                        <i class="fas fa-plus mr-2"></i> Add New
+                    </button>
+                     }
+                </div>
+            </div>
+
+
+            <!-- Product Table -->
+            <table class="min-w-full divide-y divide-gray-200">
+                <thead class="bg-indigo-100 font-bold text-gray-800">
+                    <tr>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" style="display:none;">Id</th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="BrandName">Product Name<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        @* <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="CombinationName">Combination Name<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th> *@
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="Strength">Strength<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        @* <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="TherapeuticArea">Therapeutic Area<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th> *@
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="SKU">SKU<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="DosageForm">Category<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider sortable" data-column="Status">Status<span class="sort-icon"><i class="fas fa-sort" data-order="asc"></i></span></th>
+                        <th class="px-6 py-3 text-left text-xs font-medium text-gray-900 uppercase tracking-wider">Actions</th>
+                    </tr>
+                </thead>
+                <tbody id="tblPageList" class="bg-white divide-y divide-gray-200">
+                    @* @await Html.PartialAsync("~/Views/Product/_List.cshtml", Model.ItemList) *@
+                    @if (!isFromDetail)
+                    {
+                         @await Html.PartialAsync("~/Views/Product/_List.cshtml", Model.ItemList) 
+                    }
+                    else
+                    {
+                        @* Coming from detail: JS will fill this via filterStockList, so keep empty *@
+                    }
+                </tbody>
+            </table>
+
+            <!-- Pagination -->
+            <div class="flex justify-between items-center flex-wrap gap-2 mt-4">
+                @await Html.PartialAsync("~/Views/Shared/_displayOption.cshtml", "filterProductList")
+            </div>
+        </div>
+    </div>
+
+</div>
+
+        <!-- Scripts -->
+        <script src="~/customscripts/product.js"></script>
+
+        @* <script type="text/javascript"> *@
+        @*     $(document).ready(function () { *@
+        @*         currentSortBy = '@Model.SortBy'; *@
+        @*         currentSortOrder = '@Model.SortOrder'; *@
+        @*         currentSearchKey = '@Model.SearchKey'; *@
+
+        @*         //initializeDataTable("tblPageList", filterProductList); *@
+        @*         initializeProductDataTable(); *@
+        @*         loadPagerList(@Model.TotalCount, @Model.PageNo, filterProductList); *@
+
+        @*         $("#SearchFields").on("click", function () { *@
+        @*             handleProductSearch(); *@
+        @*         }); *@
+
+        @*         $("#searchInput").on("input", function () { *@
+        @*             const searchValue = $(this).val().trim(); *@
+        @*             if (searchValue === "") { *@
+        @*                 $("#clearSearchBtn").addClass("hidden"); *@
+        @*                 currentSearchKey = ""; *@
+        @*                 filterProductList(1); *@
+        @*             } else { *@
+        @*                 $("#clearSearchBtn").removeClass("hidden"); *@
+        @*             } *@
+        @*         }); *@
+
+        @*         $("#clearSearchBtn").on("click", function () { *@
+        @*             $("#searchInput").val(""); *@
+        @*             $(this).addClass("hidden"); *@
+        @*             currentSearchKey = ""; *@
+        @*             filterProductList(1); *@
+        @*         }); *@
+        @*         $("#ddnFilterStatus, #ddnFilterProduct").on("change", function () { *@
+        @*          filterProductList(1); *@
+        @*         }); *@
+        @*     }); *@
+        @* </script> *@

@@ -1,0 +1,9 @@
+{
+  "JwtSetting": {
+    "Issuer": "SkillMe",
+    "AccessTokenExpireMinutes": "1",
+    "RefreshTokenExpireDays": "1",
+    "AccessTokenRefreshMinutes": "10",
+    "SecretKey": "eyJhbGciOiJIUzI1NiJ9.eyJSb2xlIjoiQWRtaW4iLCJJc3N1ZXIiOiJSTVMiLCJVc2VybmFtZSI6IkphdmFJblVzZSIsImV4cCI6MTYxNDc4NTg0NCwiaWF0IjoxNjE0Nzg1ODQ0fQ.ABBMxJPvMCq-q6g4hwouKuHKg0bvItvZEk-9CxOTBJY"
+  }
+}

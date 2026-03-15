@@ -1,0 +1,18 @@
+
+Logid - e0bb18eb-ea9b-43ff-8e14-892ed4e4083b
+
+Date Time: 11-06-2025 05:07 AM
+Module Name: UserController :: GetcheckoutDetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {"PharmacyId" : 1,
+"CheckoutId" : 1,
+"PaymentMethod" : "online"}
+Exception Details: Cannot access a closed Stream.
+ Stack Trace -    at System.IO.MemoryStream.Write(Byte[] buffer, Int32 offset, Int32 count)
+   at System.Security.Cryptography.CryptoStream.FlushFinalBlockAsync(Boolean useAsync, CancellationToken cancellationToken)
+   at System.Security.Cryptography.CryptoStream.FlushFinalBlock()
+   at System.Security.Cryptography.CryptoStream.Dispose(Boolean disposing)
+   at System.IO.Stream.Close()
+   at API.EncryptionDecryptionInfo.DecryptString(String cipherText) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\EncryptionDecryptionInfo.cs:line 116
+   at API.Controllers.UserController.GetcheckoutDetail(String inputjsonData) in D:\Deepa\Project\pharma-connect\PharmaConnect\Api\Controllers\UserController.cs:line 1910

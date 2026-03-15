@@ -1,0 +1,408 @@
+﻿@using Core.Entities
+@model SettingInfo
+@using Newtonsoft.Json;
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+
+@{
+    ViewData["Title"] = "Settings";
+    ViewBag.HeaderTitle = "Settings";
+    Layout = "~/Views/Shared/_Layout.cshtml";
+}
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+
+        <div id="addSettingForm" class="bg-white shadow-sm rounded-xl p-6">
+
+            <form id="settingForm" class="space-y-6" novalidate>
+                <input type="text" id="txtsettingId" style="display:none;" value="@Model.Id" />
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+
+                    <!-- Company Name -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Company Name <span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtCompanyName"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.CompanyName"
+                               placeholder="Enter Company Name"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter company name.</div>
+                    </div>
+
+                    <!-- Contact Person Name -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Contact Person Name<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtContactPersonName"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.ContactPersonName"
+                               placeholder="Enter Contact Person Name"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter contact perosn name.</div>
+                    </div>
+
+                    <!-- Contact Email -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1"> Contact Email<span class="text-red-600">*</span></label>
+                        <input type="email"
+                               id="txtContactEmail"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.ContactEmail"
+                               placeholder="e.g., contact@example.com"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter contact email.</div>
+                    </div>
+
+                    <!-- Contact Number -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Contact Number<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtContactNumber"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.ContactNo"
+                               placeholder="e.g., 9876543210"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter contact number.</div>
+                    </div>
+
+                    <!-- Support Email -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1"> Support Email<span class="text-red-600">*</span></label>
+                        <input type="email"
+                               id="txtSupportEmail"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.SupportEmail"
+                               placeholder="e.g., support@example.com"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter support email.</div>
+                    </div>
+
+                    <!-- Support Contact Number -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Support Contact Number<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtSupportContactNumber"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.SupportContactNo"
+                               placeholder="e.g., 9876543210"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter support contact number.</div>
+                    </div>
+
+                    <!-- Address 1 -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Address Line 1<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtAddressLine1"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.AddressLine1"
+                               placeholder="Street, Building"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter address.</div>
+                    </div>
+
+                    <!-- Address 2 -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Address Line 2</label>
+                        <input type="text"
+                               id="txtAddressLine2"
+                               class="w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.AddressLine2"
+                               placeholder="Landmark, Block" />
+                    </div>
+
+                    <!-- City -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">City<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtCity"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.City"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter city.</div>
+                    </div>
+
+                   
+
+                    <!-- Country Dropdown -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Country<span class="text-red-600">*</span></label>
+                        <select id="ddnCountry" class="form-input" required>
+                            <option value="">Select Country</option>
+                            @foreach (var country in (IEnumerable<SelectListItem>)ViewBag.Countries)
+                            {
+                                <option value="@country.Value">@country.Text</option>
+                            }
+                        </select>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divcountry">Please select country.</div>
+                    </div>
+                    <!-- State Dropdown -->
+                    <div id="stateSection" class="text-start hidden">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">State<span class="text-red-600">*</span></label>
+                        <select id="ddnState" class="form-input" required>
+                            <option value="">Select State</option>
+
+                        </select>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divstate">Please select state.</div>
+                    </div>
+                    <!-- ZipCode -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Zip Code<span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtZipCode"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.ZipCode"
+                               data-validation-required="true" />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter zip code.</div>
+                    </div>
+                    <!-- License Number -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">License Number</label>
+                        <input type="text"
+                               id="txtLicenseNumber"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.LicenseNumber"
+                               placeholder="Enter License Number"
+                                />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter license number.</div>
+                    </div>
+                    <!-- GST Number -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">GST Number</label>
+                        <input type="text"
+                               id="txtGSTNumber"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.GSTNumber"
+                               placeholder="Enter GST Number"
+                                />
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden">Please enter GST number.</div>
+                    </div>
+                    <!-- Currency Type Dropdown -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Currency Type</label>
+                        <select id="ddnCurrencyType" class="form-input">
+                            <option value="">Select Currency Type</option>
+                            <option value="INR">INR(₹)</option>
+                            <option value="Dollars">Dollars($)</option>
+                        </select>
+                        <div class="error-messages text-red-600 text-sm mt-1 hidden" id="divcountry">Please select country.</div>
+                    </div>
+                    <!-- Logo -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Logo</label>
+
+                        <input type="file"
+                               id="imgLogo"
+                               name="fileupload"
+                               accept=".jpg, .jpeg, .png"
+                               class="hidden"
+                               onchange="uploadfile('logo',logoUploadCallBack)"
+                               uploadeddata="@(Model.LogoData != null ? JsonConvert.SerializeObject(new List<AttachmentInfo> { Model.LogoData }) : "")" />
+
+                        <div class="flex items-center w-full border border-gray-300 rounded-md px-3 py-2 bg-gray-50">
+                            <button type="button" id="logoButton"
+                                    class="bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-md text-sm font-medium text-gray-700">
+                                Choose File
+                            </button>
+                            <span id="fileName" class="ml-3 text-gray-600 text-sm">
+                                @((Model.LogoData != null) ? Model.LogoData.DisplayFileName : "No file chosen")
+                            </span>
+                        </div>
+
+                        @if (Model.LogoData != null)
+                        {
+                            <div id="divUploadlogo" class="d-flex gap-3 pt-3 flex-wrap">
+                                <div class="position-relative">
+                                    <a href="@Model.LogoData.FileUrl" target="_blank">
+                                        <img src="@Model.LogoData.FileUrl" class="w-20 h-20 object-cover rounded-full" />
+                                    </a>
+                                    <img class="closeImg" style="cursor:pointer;"
+                                         src="~/images/uploadClose.svg"
+                                         aria-hidden="true" onclick="removeLogo('@Model.LogoData.UniqueFileName')" />
+                                </div>
+                            </div>
+                        }
+                    </div>
+                    <!-- LicenseImage -->
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">License Image</label>
+
+                        <input type="file"
+                               id="imgLicenseImage"
+                               name="fileupload"
+                               accept=".jpg, .jpeg, .png"
+                               class="hidden"
+                               onchange="uploadfile('licenseimage',LicenseImageUploadCallBack)"
+                               uploadeddata="@(Model.LicenseImageData != null ? JsonConvert.SerializeObject(new List<AttachmentInfo> { Model.LicenseImageData }) : "")" />
+
+                        <div class="flex items-center w-full border border-gray-300 rounded-md px-3 py-2 bg-gray-50">
+                            <button type="button" id="licenseimageButton"
+                                    class="bg-gray-200 hover:bg-gray-300 px-4 py-2 rounded-md text-sm font-medium text-gray-700">
+                                Choose File
+                            </button>
+                            <span id="licenseFileName" class="ml-3 text-gray-600 text-sm">
+                                @((Model.LicenseImageData != null) ? Model.LicenseImageData.DisplayFileName : "No file chosen")
+                            </span>
+                        </div>
+
+                        @if (Model.LicenseImageData != null)
+                        {
+                            <div id="divUploadlicenseimage" class="d-flex gap-3 pt-3 flex-wrap">
+                                <div class="position-relative">
+                                    <a href="@Model.LicenseImageData.FileUrl" target="_blank">
+                                        <img src="@Model.LicenseImageData.FileUrl" class="w-20 h-20 object-cover rounded-full" />
+                                    </a>
+                                    <img class="closeImg" style="cursor:pointer;"
+                                         src="~/images/uploadClose.svg"
+                                         aria-hidden="true" onclick="removeLicenseImage('@Model.LicenseImageData.UniqueFileName')" />
+                                </div>
+                            </div>
+                        }
+                    </div>
+                </div>
+
+                <!-- Buttons -->
+                <div class="flex justify-end space-x-4 pt-6">
+                    @if (ViewBag.IsAdmin != null && ViewBag.IsAdmin)
+                    {
+                    <button type="button"
+                            class="w-32 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700"
+                            onclick="settingsave('field-validator','error-messages',event,@Model.Id)">
+                        Save
+                    </button>
+                }
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<!-- Scripts -->
+<script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+<script src="~/customscripts/validation.js"></script>
+<script src="~/customscripts/setting.js"></script>
+<script src="~/customscripts/FileUpload.js"></script>
+
+
+<script type="text/javascript">
+      var logoData = { UniqueFileName: "" };
+    var licenseImageData = { UniqueFileName: "" };
+    $(document).ready(function () {
+        // File selection triggers
+        $('#logoButton').click(function () {
+            $('#imgLogo').click();
+        });
+
+        $('#licenseimageButton').click(function () {
+            $('#imgLicenseImage').click();
+        });
+
+        // File name display after choosing files
+        $('#imgLogo').on('change', function () {
+            const fileName = this.files.length > 0 ? this.files[0].name : "No file chosen";
+            $('#fileName').text(fileName);
+        });
+
+        $('#imgLicenseImage').on('change', function () {
+            const fileName = this.files.length > 0 ? this.files[0].name : "No file chosen";
+            $('#licenseFileName').text(fileName);
+        });
+
+        // Bind dropdown values when editing existing record
+        if (@Model.Id > 0) {
+            $("#ddnState").val("@Model.State");
+            $("#ddnCountry").val("@Model.Country");
+            $("#ddnCurrencyType").val("@Model.CurrencyType");
+        }
+
+        var countryStates = @Html.Raw(JsonConvert.SerializeObject(ViewBag.CountryStates));
+
+     function updateStates(selectedCountry) {
+         var stateDropdown = $('#ddnState');
+         stateDropdown.empty();
+         stateDropdown.append('<option value="">Select State</option>');
+
+         if (selectedCountry && countryStates[selectedCountry]) {
+             countryStates[selectedCountry].forEach(function (state) {
+                 stateDropdown.append('<option value="' + state + '">' + state + '</option>');
+             });
+         }
+     }
+
+     // On country change
+     $('#ddnCountry').on("change", function () {
+         const selectedCountry = $(this).val();
+         updateStates(selectedCountry);
+
+         if (selectedCountry) {
+             $("#stateSection").slideDown();
+         } else {
+             $("#stateSection").slideUp();
+             $("#ddnState").val("");
+         }
+     });
+
+     // ✅ Edit Mode Handling
+     @if (!string.IsNullOrEmpty(Model.Country))
+     {
+                     <text>
+                         // Pre-populate states and select the correct one
+                         updateStates('@Model.Country');
+                         $('#ddnState').val('@Model.State');
+
+                         // Show state section if country exists
+                         if ('@Model.Country' !== '') {
+                             $("#stateSection").show();
+                         }
+                     </text>
+     }
+        @if (Model.LogoData != null && !string.IsNullOrEmpty(Model.LogoData.UniqueFileName))
+        {
+                <text>
+                     logoData = @Html.Raw(JsonConvert.SerializeObject(Model.LogoData));
+                     $("#imgLogo").attr("uploadeddata", JSON.stringify(logoData));
+                     $('#txtLogofile').val(logoData.DisplayFileName).show();
+                </text>
+        }
+        @if (Model.LicenseImageData != null && !string.IsNullOrEmpty(Model.LicenseImageData.UniqueFileName))
+        {
+                    <text>
+                               licenseImageData = @Html.Raw(JsonConvert.SerializeObject(Model.LicenseImageData));
+                               $("#imgLicenseImage").attr("uploadeddata", JSON.stringify(licenseImageData));
+                                    $('#txtLicensefile').val(licenseImageData.DisplayFileName).show();
+                    </text>
+        }
+    });
+
+    $(document).ready(function ()
+    {
+
+    var isAdmin = '@(ViewBag.IsAdmin != null && ViewBag.IsAdmin ? "true" : "false")' === "true";
+
+            if (!isAdmin) 
+            {
+        $('#settingForm input[type="text"], #settingForm input[type="email"]')
+            .prop('readonly', true)
+            .addClass('bg-gray-100 cursor-not-allowed');
+
+        $('#settingForm select')
+            .prop('disabled', true)
+            .addClass('bg-gray-100 cursor-not-allowed');
+
+        $('#imgLogo, #imgLicenseImage').prop('disabled', true);
+
+        $('#logoButton, #licenseimageButton').hide();
+
+        $('.closeImg').hide();
+    }
+
+    });
+
+</script>
+
+
+

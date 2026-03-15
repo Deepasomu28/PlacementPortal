@@ -1,0 +1,81 @@
+
+Logid - 5bf034b8-48ba-4700-8c3b-185c50f5fd85
+
+Date Time: 08-11-2025 07:10 PM
+Module Name: /api/user/getdashboarddata
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 3d2af1bb-cf99-4df2-b2e1-57007c2cd8d6
+
+Date Time: 08-11-2025 07:34 PM
+Module Name: /api/user/getdashboarddata
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 1e07f675-1601-485d-b1d9-8ec9f1749d8a
+
+Date Time: 08-11-2025 08:02 PM
+Module Name: /api/user/getdashboarddata
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - dbfabd6a-8305-47e3-837a-3f85b14e1414
+
+Date Time: 08-11-2025 08:17 PM
+Module Name: /api/user/getallproducts
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 5f6c50a2-7464-478b-b926-43c68ddc37b0
+
+Date Time: 08-11-2025 08:19 PM
+Module Name: /api/user/getallproducts
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - e5572c31-badc-4939-8b36-fe10efb36a9a
+
+Date Time: 08-11-2025 08:20 PM
+Module Name: /api/user/getallproducts
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - bb46af35-a05a-4d44-8816-993a54c33448
+
+Date Time: 08-11-2025 08:21 PM
+Module Name: /api/user/getallproducts
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 35e64bf2-cf7f-47e2-b81c-63017e486b22
+
+Date Time: 08-11-2025 08:22 PM
+Module Name: /api/user/getallproducts
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 084244fb-5489-4a98-b538-4c03aa0b0d9e
+
+Date Time: 08-11-2025 08:22 PM
+Module Name: /api/user/getallproducts
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception

@@ -1,0 +1,18 @@
+
+Logid - 42bdb87e-e33a-493b-a824-ab59a5f26d16
+
+Date Time: 11-10-2025 07:41 AM
+Module Name: /api/User/myorderdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 3f670ee9-cb9a-4fae-b007-3d2c9bc4a7cf
+
+Date Time: 11-10-2025 08:01 AM
+Module Name: /api/User/myorderdetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception

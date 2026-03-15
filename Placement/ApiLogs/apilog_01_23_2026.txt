@@ -1,0 +1,432 @@
+
+Logid - 4365d0b9-71ed-4595-b4b0-ac00f639709c
+
+Date Time: 01-23-2026 11:42 AM
+Module Name: /api/User/getprofiledetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 0bf61851-2605-40db-9ab4-89efa8a9555a
+
+Date Time: 01-23-2026 11:49 AM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+  "PharmacyId" : 43,
+  "AgencyId" : 0,
+  "LoginType":"Pharmacy",
+  "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+  "OwnerName": "Ajay Singh",
+  "DrugLicenseData": null,
+  "Email" : "ajaysingh@gmail.com",
+  "ContactNumber" : "9876543214",
+  "LogoData": {
+    "DisplayFileName": null,
+    "FileType": null,
+    "Base64": null
+    },
+  "GSTNumber": "XYZ123",
+  "ProfileImageData": {
+    "DisplayFileName": null,
+    "FileType": null,
+    "Base64": null
+    }
+}
+
+Exception Details: No Exception
+
+Logid - ee07d4e3-227b-4827-b8f6-ec1c101abcd8
+
+Date Time: 01-23-2026 11:50 AM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+  "PharmacyId" : 53,
+  "AgencyId" : 0,
+  "LoginType":"Pharmacy",
+  "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+  "OwnerName": "Ajay Singh",
+  "DrugLicenseData": null,
+  "Email" : "ajaysingh@gmail.com",
+  "ContactNumber" : "9876543214",
+  "LogoData": {
+    "DisplayFileName": null,
+    "FileType": null,
+    "Base64": null
+    },
+  "GSTNumber": "XYZ123",
+  "ProfileImageData": {
+    "DisplayFileName": null,
+    "FileType": null,
+    "Base64": null
+    }
+}
+
+Exception Details: No Exception
+
+Logid - 8462f133-8544-4bef-91e3-29d1d930c1c2
+
+Date Time: 01-23-2026 11:58 AM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+  "PharmacyId" : 53,
+  "AgencyId" : 0,
+  "LoginType":"Pharmacy",
+  "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+  "OwnerName": "Ajay Singh",
+  "DrugLicenseData": null,
+  "Email" : "ajaysingh@gmail.com",
+  "ContactNumber" : "9876543214",
+  "LogoData": {
+    "DisplayFileName": null,
+    "FileType": null,
+    "Base64": null
+    },
+  "GSTNumber": "XYZ123",
+  "ProfileImageData": {
+    "DisplayFileName": null,
+    "FileType": null,
+    "Base64": null
+    }
+}
+
+Exception Details: No Exception
+
+Logid - 6dc3ee33-c897-4beb-90d2-bcb41d671085
+
+Date Time: 01-23-2026 12:02 PM
+Module Name: /api/User/getprofiledetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - b692de05-7252-4589-8171-b33baee9f6c8
+
+Date Time: 01-23-2026 06:06 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+  "PharmacyId" : 53,
+  "AgencyId" : 0,
+  "LoginType":"Pharmacy",
+  "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+  "OwnerName": "Ajay Singh",
+  "DrugLicenseData": { "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="},
+  "Email" : "ajaysingh@gmail.com",
+  "ContactNumber" : "9876543214",
+  "LogoData": {
+    "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+  "GSTNumber": "XYZ123",
+  "ProfileImageData": {
+    "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+
+Exception Details: No Exception
+
+Logid - 8e6110d5-ec19-40da-b7d9-9b7c8f86e2a4
+
+Date Time: 01-23-2026 06:13 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: No Exception
+
+Logid - 8428ef4d-3da1-4a03-877d-24f6f7ea6c1d
+
+Date Time: 01-23-2026 06:18 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: No Exception
+
+Logid - 298bb229-81f4-4638-bf7e-4dda81899c0a
+
+Date Time: 01-23-2026 06:19 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: No Exception
+
+Logid - e3dff16b-f1c1-4d6f-b587-74badbcadbe5
+
+Date Time: 01-23-2026 06:26 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: No Exception
+
+Logid - eea331c1-abb9-46f2-86f9-846114211c36
+
+Date Time: 01-23-2026 06:28 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: No Exception
+
+Logid - 0107b411-216b-401a-ae58-9ee53b268a3e
+
+Date Time: 01-23-2026 06:30 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData": {
+         "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+ 
+         },
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: No Exception
+
+Logid - 5e406d2b-3693-44f4-9298-c666b6ad8b8f
+
+Date Time: 01-23-2026 06:31 PM
+Module Name: /api/User/getprofiledetail
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: 
+Exception Details: No Exception
+
+Logid - 41e6b294-530c-46d0-849e-1c70f7b8a0c8
+
+Date Time: 01-23-2026 06:34 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData":null,
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": {
+        "DisplayFileName": "logo.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    },
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: No Exception
+
+Logid - 080583ab-129f-42af-8cc3-c8f9b832510b
+
+Date Time: 01-23-2026 06:36 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData":null,
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": null,
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: No Exception
+
+Logid - ac7c94a5-fff8-45f1-aed6-8d1c3e2cf75b
+
+Date Time: 01-23-2026 06:38 PM
+Module Name: /api/User/updateprofile
+Log Message: Input request
+Input Details: 
+IP Address: ::1JSON Data: {
+    "PharmacyId": 53,
+    "AgencyId": 0,
+    "LoginType": "Pharmacy",
+    "PharmacyName": "Medical Pharmacy Pvt. Ltd.",
+    "OwnerName": "Deepa",
+    "Email": "deepa@yopmail.com",
+    "ContactNumber": "9876543214",
+      "LogoData":null,
+    "GSTNumber": "XYZ123hjkhjlhjklhjlkhjklhlkj",
+    "ProfileImageData": null,
+    "DrugLicenseData": {
+        "DisplayFileName": "test-image.jpg",
+        "FileType": "jpeg",
+        "Base64": "data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/2wCEAAkGBxAQEBAPEA8QDw8PDw8PDw8PDw8PDw8PFREWFhURFRUYHSggGBolGxUVITEhJSkrLi4uFx8zODMsNygtLisBCgoKDg0OFRAQFSsdFR0rKy0rLS0rKy0tLSstLS0rKy0rLS0tLS0rLS0rLS0tLS0tLS0rLS0tLS0tLf/AABEIAJ8BPgMBIgACEQEDEQH/xAAWAAEBAQAAAAAAAAAAAAAAAAAABgP/xAAfEAACAQMFAAAAAAAAAAAAAAABAgMABBEFBhIhMYH/xAAVAQEBAAAAAAAAAAAAAAAAAAADBP/EABoRAAICAwAAAAAAAAAAAAAAAAABAhEDBBL/2gAMAwEAAhEDEQA/AK2Z7t2Pp6RzqTzjM3GZPjUoYxJcY0P0KZfZ8xZ8G3N0n1F0m2jZ0vQzP2m9s1N7y+QZk8g3dQ6c1s+uE0Z2yY4ZQ8n0K0m8f/9k="
+    }
+}
+Exception Details: No Exception

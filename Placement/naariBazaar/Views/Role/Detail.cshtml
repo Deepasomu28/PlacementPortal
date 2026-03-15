@@ -1,0 +1,253 @@
+﻿@using Core.Entities;
+@model RoleInfo
+@using Newtonsoft.Json;
+@using Microsoft.Extensions.Configuration
+@inject IConfiguration Configuration
+@{
+    ViewData["Title"] = "Role Details";
+    ViewBag.HeaderTitle = "Role Details";
+    ViewBag.Description = "Manage the Roles.";
+}
+
+
+<div class="p-6 bg-gray-100 min-h-screen">
+    <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+        <div id="addStockForm" class="bg-white shadow-sm rounded-xl p-6">
+
+
+            <form id="stockForm" class="space-y-6" novalidate>
+                <input type="hidden" id="editId" value="@Model.Id" />
+
+                <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                 
+
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Role Name <span class="text-red-600">*</span></label>
+                        <input type="text"
+                               id="txtname"
+                               class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                               value="@Model.Name"
+                               data-validation-required="true" />
+                        <div id="divRoleName" class="error-messages text-red-600 text-sm mt-1 hidden">Please enter role name.</div>
+                    </div>
+
+
+                    <div class="text-start" >
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Status <span class="text-red-600">*</span></label>
+
+                        <select id="ddlstatus" class="form-input">
+                            <option value="">Select status</option>
+                            <option value="Active">Active</option>
+                            <option value="In Active">In Active</option>
+                        </select>
+                        <div id="divstatus" class="error-messages text-red-600 text-sm mt-1 hidden">Please select status.</div>
+                    </div>
+
+              
+                
+            
+                    <div class="text-start">
+                        <label class="block text-sm font-medium text-gray-700 mb-1">Description</label>
+
+                        <textarea id="txtdescription"
+                                  class="field-validator w-full border border-gray-300 rounded-lg px-3 py-2 focus:ring-2 focus:ring-indigo-500 focus:outline-none"
+                                  rows="3">@Model.Description</textarea>
+                    </div>
+                    <!-- Permissions Dropdown -->
+                    <div class="text-start">
+                        <label for="permissionDropdown" class="form-label fw-semibold">Modules <span class="text-red-600">*</span></label>
+                      
+                            <textarea id="permissionDropdown" class="form-control role" placeholder="Type application name to search" selecteditems=""></textarea>
+
+                    </div>
+
+                    <!-- Add Permission Button (hidden initially) -->
+                    <div class="text-start" id="addPermissionWrapper" style="display:none;">
+                        <button type="button" id="btnAddPermission"
+                                class="px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700 flex items-center justify-center space-x-2">
+                            <i class="bi bi-plus-circle text-lg"></i>         
+                            <span>Add Permission</span>
+                        </button>
+                    </div>
+
+                </div>
+                <!-- Permissions Table (hidden initially) -->
+                <div class="table-responsive" id="permissionTableWrapper" style="display:none;">
+                <table class="min-w-full divide-y divide-gray-200">
+                    <thead class="bg-indigo-100 font-bold text-gray-800">
+                            <tr>
+                                <th>Module</th>
+                                <th class="text-center">Add</th>
+                                <th class="text-center">Edit</th>
+                                <th class="text-center">Delete</th>
+                                <th class="text-center">View</th>
+                                <th class="text-center">Approval</th>
+                            </tr>
+                    </thead>
+                        <tbody id="permissionTableBody" class="bg-white divide-y divide-gray-200">
+                      
+                    </tbody>
+                </table>
+                </div>
+                <!-- Buttons -->
+                <div class="flex justify-end space-x-4 pt-6 border-t">
+                    <button type="button"
+                            class="w-32 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-100"
+                            onclick="window.location.href = baseURLPath + '/role/list?from=detail';">
+                        Cancel
+                    </button>
+
+                    <button type="button"
+                            class="w-32 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700"
+                            onclick="rolesave('field-validator','error-messages',event,@Model.Id)">
+                        Save
+                    </button>
+                </div>
+            </form>
+        </div>
+    </div>
+</div>
+
+
+<!-- Custom Scripts -->
+
+<script src="~/customscripts/validation.js"></script>
+<link href="~/js/tagify/tagify.min.css" rel="stylesheet" />
+<script src="~/js/tagify/jquery.tagify.min.js"></script>
+<script src="~/customscripts/customtagify.js"></script>
+<script src="~/customscripts/common.js"></script>
+<script src="~/customscripts/role.js"></script>
+
+
+
+<script>
+     var tagify;
+              $(document).ready(function () {
+        if (@Model.Id > 0) {
+            $("#ddlstatus").val("@Model.Status");
+        }
+
+        // Build module list from backend
+        let ModuleList = @Html.Raw(Json.Serialize(Model.ModuleList ?? new List<ModuleInfo>()));
+        let ModuleListMapped = ModuleList.map(x => ({
+            id: x.id,
+            value: x.name
+        }));
+
+        // Initialize Tagify first with empty selection
+         tagify = initializeTagify(
+            "permissionDropdown",   // textarea id
+            null,                   // callback
+            ModuleListMapped,       // whitelist
+            true,                   // show dropdown
+            null,                   // ajax not needed
+            false,                  // multiple select allowed
+            []                      // start with empty selection
+        );
+
+    @if (Model.Permissions != null && Model.Permissions.Count > 0)
+    {
+        <text>
+                    let existingPermissions = @Html.Raw(JsonConvert.SerializeObject(Model.Permissions));
+
+                    // Map into Tagify format
+                    let selectedList = existingPermissions.map(function (perm) {
+                        return { id: perm.ModuleId, value: perm.Module };
+                    });
+
+                    // ✅ Bind preselected modules into Tagify
+                    tagify.addTags(selectedList);
+
+                    // Fill permission table
+                    existingPermissions.forEach(function (perm) {
+                        let row = `
+                            <tr data-module-id="${perm.ModuleId}" data-module-name="${perm.Module}">
+                                <td>${perm.Module}</td>
+                                <td class="text-center"><input type="checkbox" ${perm.Add ? "checked" : ""} /></td>
+                                <td class="text-center"><input type="checkbox" ${perm.Edit ? "checked" : ""} /></td>
+                                <td class="text-center"><input type="checkbox" ${perm.Delete ? "checked" : ""} /></td>
+                                <td class="text-center"><input type="checkbox" ${perm.View ? "checked" : ""} /></td>
+                                <td class="text-center"><input type="checkbox" ${perm.Approval ? "checked" : ""} /></td>
+                            </tr>`;
+                        $("#permissionTableBody").append(row);
+                    });
+
+                    if (existingPermissions.length > 0) {
+                        $("#permissionTableWrapper").show();
+                    }
+        </text>
+    }
+
+    $("#btnAddPermission").on("click", function () {
+         if (!tagify) return;
+
+         let selectedModules = tagify.value;
+         if (!selectedModules.length) return;
+
+         $("#permissionTableWrapper").show();
+
+         selectedModules.forEach(function (m) {
+             let moduleId = m.id || m.value;
+             let moduleName = m.value;
+
+             // ✅ Improved duplicate check
+             let exists = $("#permissionTableBody tr").filter(function () {
+                 let rowId = $(this).attr("data-module-id");
+                 let rowName = $(this).attr("data-module-name");
+                 return rowId == moduleId || rowName.toLowerCase() === moduleName.toLowerCase();
+             }).length > 0;
+
+             if (!exists) {
+                 let row = `
+                     <tr data-module-id="${moduleId}" data-module-name="${moduleName}">
+                         <td>${moduleName}</td>
+                         <td class="text-center"><input type="checkbox" /></td>
+                         <td class="text-center"><input type="checkbox" /></td>
+                         <td class="text-center"><input type="checkbox" /></td>
+                         <td class="text-center"><input type="checkbox" /></td>
+                         <td class="text-center"><input type="checkbox" /></td>
+                     </tr>`;
+                 $("#permissionTableBody").append(row);
+             }
+         });
+
+         tagify.removeTags(selectedModules.filter(m => !$("#permissionTableBody tr[data-module-id='" + (m.id||m.value) + "']").length === 0));
+
+         $("#addPermissionWrapper").show();
+     });
+
+        // Show/Hide Add button
+        tagify.on("add", function () {
+            if (tagify.value.length > 0) {
+                $("#addPermissionWrapper").show();
+            }
+        });
+
+            tagify.on("remove", function (e) {
+        // e.detail.data contains the removed tag object {id, value}
+        let removed = e.detail.data;
+
+        // Remove the corresponding row from the permissions table
+        $("#permissionTableBody tr").filter(function () {
+            let rowId = $(this).data("module-id");
+            let rowName = $(this).data("module-name");
+            return rowId == removed.id || rowName.toLowerCase() === removed.value.toLowerCase();
+        }).remove();
+
+        // Hide Add button if no tags left
+        if (tagify.value.length === 0) {
+            $("#addPermissionWrapper").hide();
+        }
+
+        // Hide permission table if all rows removed
+        if ($("#permissionTableBody tr").length === 0) {
+            $("#permissionTableWrapper").hide();
+        }
+    });
+
+    });
+
+
+</script>
+
+

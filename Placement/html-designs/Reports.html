@@ -1,0 +1,803 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PharmaPort - Reports</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <script src="https://cdn.tailwindcss.com"></script>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          fontFamily: {
+            inter: ['Inter', 'sans-serif']
+          },
+          colors: {
+            'pharma-primary': '#4f46e5',
+            'pharma-secondary': '#1f2937',
+            'pharma-accent': '#10b981',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .sidebar {
+      background-image: linear-gradient(to bottom, #1f2937, #111827);
+    }
+    .nav-item.active {
+      background-color: #4f46e5;
+    }
+    .nav-item:not(.active):hover {
+      background-color: #374151;
+    }
+    .form-input {
+      width: 100%;
+      padding: 0.5rem 0.75rem;
+      border: 1px solid #d1d5db;
+      border-radius: 0.375rem;
+      background-color: #f9fafb;
+    }
+    .form-input:focus {
+      outline: none;
+      border-color: #6366f1;
+      box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.2);
+    }
+    .report-card {
+      transition: all 0.3s ease;
+      border-left: 4px solid #4f46e5;
+    }
+    .report-card:hover {
+      transform: translateY(-5px);
+      box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1);
+    }
+    .chart-container {
+      background: white;
+      border-radius: 0.5rem;
+      box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+    }
+    .status-badge {
+      padding: 0.25rem 0.75rem;
+      border-radius: 9999px;
+      font-size: 0.75rem;
+      font-weight: 500;
+      display: inline-block;
+    }
+    .status-active { background-color: #dcfce7; color: #166534; }
+    .status-expired { background-color: #fee2e2; color: #b91c1c; }
+    .status-warning { background-color: #fef3c7; color: #b45309; }
+    .status-completed { background-color: #dbeafe; color: #1d4ed8; }
+    .status-pending { background-color: #f3e8ff; color: #7e22ce; }
+    .download-options {
+      opacity: 0;
+      transform: translateY(10px);
+      transition: all 0.3s ease;
+    }
+    .download-options.show {
+      opacity: 1;
+      transform: translateY(0);
+    }
+    .download-btn {
+      transition: all 0.2s ease;
+    }
+    .download-btn:hover {
+      transform: scale(1.05);
+    }
+    .preview-container {
+      max-height: 0;
+      overflow: hidden;
+      transition: max-height 0.5s ease-out;
+    }
+    .preview-container.show {
+      max-height: 1000px;
+    }
+    .report-icon {
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      border-radius: 10px;
+      margin-right: 15px;
+    }
+    .inventory-icon { background-color: #e0f2fe; color: #0ea5e9; }
+    .products-icon { background-color: #dcfce7; color: #22c55e; }
+    .orders-icon { background-color: #fef3c7; color: #f59e0b; }
+    .expiry-icon { background-color: #fee2e2; color: #ef4444; }
+    .selling-icon { background-color: #ede9fe; color: #8b5cf6; }
+  </style>
+</head>
+<body class="flex min-h-screen bg-gray-50 font-inter">
+  <!-- Sidebar -->
+  <aside class="w-64 sidebar text-white flex flex-col rounded-tr-lg rounded-br-lg shadow-lg">
+    <div class="p-6 border-b border-gray-700">
+      <h1 class="text-2xl font-bold text-indigo-400">PharmaPort</h1>
+      <p class="text-sm text-gray-400">Management Panel</p>
+    </div>
+    <nav class="flex-1 px-4 py-6 space-y-2">
+      <a href="Dashboard.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-home mr-3"></i>Dashboard</a>
+      <a href="Stock.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-clipboard-list mr-3"></i>Stock</a>
+      <a href="product.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-box mr-3"></i>Products</a>
+      <a href="User.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-users mr-3"></i>User</a>
+      <a href="Supplier.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-truck mr-3"></i>Supplier</a>
+      <a href="Orders.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-shopping-cart mr-3"></i>Orders</a>
+      <a href="Roles.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-user-cog mr-3"></i>Roles</a>
+      <a href="Reports.html" class="nav-item active flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-chart-bar mr-3"></i>Reports</a>
+      <a href="Settings.html" class="nav-item flex items-center w-full px-4 py-2 rounded-md transition-colors duration-200"><i class="fas fa-cog mr-3"></i>Settings</a>
+    </nav>
+    <div class="p-4 border-t border-gray-700">
+      <a href="login.html" class="flex items-center w-full px-4 py-2 rounded-md text-left text-gray-300 hover:bg-gray-700 hover:text-white transition-colors duration-200"><i class="fas fa-sign-out-alt mr-3"></i>Logout</a>
+    </div>
+  </aside>
+
+  <!-- Main Content -->
+  <main class="flex-1 overflow-y-auto">
+    <header class="bg-white shadow-sm p-4 flex justify-between items-center">
+      <h2 class="text-2xl font-semibold text-gray-800 capitalize">Reports</h2>
+      <div class="flex items-center space-x-4">
+        <span class="text-gray-600">Welcome, Admin!</span>
+        <img src="https://ui-avatars.com/api/?name=Admin&background=4f46e5&color=fff" alt="Admin Avatar" class="w-10 h-10 rounded-full border-2 border-indigo-400"/>
+      </div>
+    </header>
+
+   <div class="p-6">
+      <div class="bg-white rounded-lg shadow-md p-6 mb-6">
+       
+      <!-- Report Filters -->
+      <div class=" bg-gray-50 border border-gray-200  rounded-lg shadow-md p-6 mb-6">
+        <h3 class="text-lg font-semibold text-gray-800 mb-4">Generate Reports</h3>
+        <div class="grid grid-cols-1 md:grid-cols-4 gap-4">
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Report Type <span class="text-red-600">*</span></label>
+            <select id="reportType" class="form-input" required>
+              <option value="">Select Report Type</option>
+              <option value="inventory">Inventory Report</option>
+              <option value="products">Products Report</option>
+              <option value="orders">Orders Report</option>
+              <option value="expiry">Product Expiry Report</option>
+              <option value="most-selling">Most Selling Product Report</option>
+              <option value="least-selling">Low Selling Product Report</option>
+            </select>
+          </div>
+          <div>
+            <label class="block text-sm font-medium text-gray-700 mb-1">Date Range <span class="text-red-600">*</span></label>
+            <select id="dateRange" class="form-input" required>
+              <option value="">Select Date Range</option>
+              <option value="today">Today</option>
+              <option value="week">This Week</option>
+              <option value="month">This Month</option>
+              <option value="quarter">This Quarter</option>
+              <option value="year">This Year</option>
+              <option value="custom">Custom Range</option>
+            </select>
+          </div>
+          <div id="startDateContainer" class="hidden">
+            <label class="block text-sm font-medium text-gray-700 mb-1">Start Date <span class="text-red-600">*</span></label>
+            <input type="date" id="startDate" class="form-input">
+          </div>
+          <div id="endDateContainer" class="hidden">
+            <label class="block text-sm font-medium text-gray-700 mb-1">End Date <span class="text-red-600">*</span></label>
+            <input type="date" id="endDate" class="form-input">
+          </div>
+        </div>
+        <div class="flex justify-end mt-4 space-x-3">
+          <button id="resetBtn" class="w-40 px-4 py-2 border border-gray-300 text-gray-700 rounded-md hover:bg-gray-50">Reset</button>
+          <button id="generateBtn" class="w-40 px-4 py-2 bg-indigo-600 text-white rounded-md hover:bg-indigo-700">Generate Report</button>
+        </div>
+        
+        <!-- Download Options -->
+        <div id="downloadOptions" class="download-options mt-6 p-4 bg-gray-50 rounded-lg border border-gray-200">
+          <div class="flex items-center justify-between mb-3">
+            <h4 class="text-md font-medium text-gray-800">Report Generated Successfully!</h4>
+            <span id="reportDetails" class="text-sm text-gray-600"></span>
+          </div>
+          <div class="flex space-x-3">
+            <button class="download-btn px-4 py-2 bg-red-600 text-white rounded-md flex items-center">
+              <i class="fas fa-file-pdf mr-2"></i> Download PDF
+            </button>
+            <button class="download-btn px-4 py-2 bg-blue-600 text-white rounded-md flex items-center">
+              <i class="fas fa-file-word mr-2"></i> Download DOC
+            </button>
+            <button class="download-btn px-4 py-2 bg-green-600 text-white rounded-md flex items-center">
+              <i class="fas fa-file-excel mr-2"></i> Download Excel
+            </button>
+          </div>
+        </div>
+      </div>
+      
+      <!-- Report Preview -->
+      <div id="reportPreview" class="preview-container hidden  bg-gray-50 border border-gray-200  rounded-lg shadow-md p-6">
+        <div class="flex justify-between items-center mb-4">
+          <h3 class="text-xl font-semibold text-gray-800 flex items-center">
+            <span id="previewIcon" class="report-icon">
+              <i class="fas fa-box"></i>
+            </span>
+            <span id="previewTitle">Report Preview</span>
+          </h3>
+          <span id="previewDetails" class="text-sm text-gray-600"></span>
+        </div>
+        
+        <div class="overflow-x-auto">
+          <div id="inventoryPreview">
+            <table class="min-w-full divide-y divide-gray-200">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Product Name</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Category</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Current Stock</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Last Updated</th>
+                </tr>
+              </thead>
+              <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Paracetamol-500mg</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Analgesic</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">1,240 units</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm">
+                    <span class="status-badge status-active">In Stock</span>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2023-10-15</td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Amoxicillin-250mg</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Antibiotic</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">85 units</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm">
+                    <span class="status-badge status-warning">Low Stock</span>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2023-10-10</td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Insulin-Glargine</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Diabetes</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">120 units</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm">
+                    <span class="status-badge status-warning">Expiring Soon</span>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2023-10-05</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          
+          <div id="productsPreview" class="hidden">
+            <table class="min-w-full divide-y divide-gray-200">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Product Name</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">SKU</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Category</th>
+                 <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+                </tr>
+              </thead>
+              <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Paracetamol-500mg</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">PC-500</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Analgesic</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm">
+                    <span class="status-badge status-active">Active</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Amoxicillin-250mg</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">AM-250</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Antibiotic</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm">
+                    <span class="status-badge status-warning">Low Stock</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Vitamin-C-1000mg</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">VC-1000</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Supplement</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm">
+                    <span class="status-badge status-active">Active</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          
+          <div id="ordersPreview" class="hidden">
+            <table class="min-w-full divide-y divide-gray-200">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Order ID</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Customer Name</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Date</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Amount</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Status</th>
+                </tr>
+              </thead>
+              <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">ORD-00123</td>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="text-sm font-medium text-gray-900">John Smith</div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2023-10-15</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">₹1,240</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm">
+                    <span class="status-badge status-completed">Completed</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">ORD-00124</td>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="text-sm font-medium text-gray-900">Sarah Johnson</div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2023-10-16</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">₹850</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm">
+                    <span class="status-badge status-pending">Processing</span>
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">ORD-00125</td>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="text-sm font-medium text-gray-900">Michael Brown</div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2023-10-17</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">₹1,520</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm">
+                    <span class="status-badge status-completed">Completed</span>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          
+          <div id="expiryPreview" class="hidden">
+            <table class="min-w-full divide-y divide-gray-200">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Product Name</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Batch</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Expiry Date</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Days Left</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Quantity</th>
+                </tr>
+              </thead>
+              <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Insulin-Glargine</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">BATCH-20230701</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2023-11-15</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">45 days</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">120 units</td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Amoxicillin-250mg</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">BATCH-20230615</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2023-10-30</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">29 days</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">85 units</td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Vitamin-B-Complex</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">BATCH-20230520</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">2023-10-25</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">24 days</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">150 units</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          
+          <div id="mostSellingPreview" class="hidden">
+            <table class="min-w-full divide-y divide-gray-200">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Product Name</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Category</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Units Sold</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Revenue</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Growth</th>
+                </tr>
+              </thead>
+              <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Paracetamol-500mg</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Analgesic</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">1,240 units</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">₹24,800</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-green-600">
+                    <i class="fas fa-arrow-up mr-1"></i> 12.5%
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Amoxicillin-250mg</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Antibiotic</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">980 units</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">₹19,600</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-green-600">
+                    <i class="fas fa-arrow-up mr-1"></i> 8.3%
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Vitamin-C-1000mg</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Supplement</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">870 units</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">₹17,400</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-green-600">
+                    <i class="fas fa-arrow-up mr-1"></i> 6.7%
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          
+          <div id="leastSellingPreview" class="hidden">
+            <table class="min-w-full divide-y divide-gray-200">
+              <thead class="bg-gray-50">
+                <tr>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Product Name</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Category</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Units Sold</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Revenue</th>
+                  <th class="px-6 py-3 text-left text-xs font-medium text-gray-500 uppercase tracking-wider">Trend</th>
+                </tr>
+              </thead>
+              <tbody class="bg-white divide-y divide-gray-200">
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Specialty-Cream</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Dermatology</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">24 units</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">₹4,800</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-red-600">
+                    <i class="fas fa-arrow-down mr-1"></i> 15.2%
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Rare-Supplement</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Nutrition</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">32 units</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">₹6,400</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-red-600">
+                    <i class="fas fa-arrow-down mr-1"></i> 8.7%
+                  </td>
+                </tr>
+                <tr>
+                  <td class="px-6 py-4 whitespace-nowrap">
+                    <div class="flex items-center">
+                      <div class="ml-4">
+                        <div class="text-sm font-medium text-gray-900">Generic-Specialized-Syrup</div>
+                      </div>
+                    </div>
+                  </td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">Pediatrics</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">45 units</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-gray-500">₹9,000</td>
+                  <td class="px-6 py-4 whitespace-nowrap text-sm text-red-600">
+                    <i class="fas fa-arrow-down mr-1"></i> 5.3%
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </div>
+      </div>
+    </div>
+  </main>
+
+  <script>
+    document.addEventListener('DOMContentLoaded', function() {
+      // DOM elements
+      const dateRange = document.getElementById('dateRange');
+      const startDateContainer = document.getElementById('startDateContainer');
+      const endDateContainer = document.getElementById('endDateContainer');
+      const generateBtn = document.getElementById('generateBtn');
+      const resetBtn = document.getElementById('resetBtn');
+      const downloadOptions = document.getElementById('downloadOptions');
+      const reportDetails = document.getElementById('reportDetails');
+      const reportPreview = document.getElementById('reportPreview');
+      const previewDetails = document.getElementById('previewDetails');
+      const previewTitle = document.getElementById('previewTitle');
+      const previewIcon = document.getElementById('previewIcon');
+      
+      // Report preview sections
+      const inventoryPreview = document.getElementById('inventoryPreview');
+      const productsPreview = document.getElementById('productsPreview');
+      const ordersPreview = document.getElementById('ordersPreview');
+      const expiryPreview = document.getElementById('expiryPreview');
+      const mostSellingPreview = document.getElementById('mostSellingPreview');
+      const leastSellingPreview = document.getElementById('leastSellingPreview');
+      
+      // Hide all previews initially except inventory
+      productsPreview.classList.add('hidden');
+      ordersPreview.classList.add('hidden');
+      expiryPreview.classList.add('hidden');
+      mostSellingPreview.classList.add('hidden');
+      leastSellingPreview.classList.add('hidden');
+      
+      // Hide download options initially
+      downloadOptions.classList.remove('show');
+      
+      // Show/hide custom date fields
+      dateRange.addEventListener('change', function() {
+        if (this.value === 'custom') {
+          startDateContainer.classList.remove('hidden');
+          endDateContainer.classList.remove('hidden');
+        } else {
+          startDateContainer.classList.add('hidden');
+          endDateContainer.classList.add('hidden');
+        }
+      });
+      
+      // Generate report
+   generateBtn.addEventListener('click', function () {
+  const reportType = document.getElementById('reportType').value;
+  const dateRangeVal = dateRange.value;
+  const startDate = document.getElementById('startDate').value;
+  const endDate = document.getElementById('endDate').value;
+
+  // Hide preview and download options initially
+  reportPreview.classList.remove('show');
+  downloadOptions.classList.remove('show');
+
+  // Validate form
+  if (!reportType) {
+    alert('Please select a report type');
+    return;
+  }
+
+  if (!dateRangeVal) {
+    alert('Please select a date range');
+    return;
+  }
+
+  if (dateRangeVal === 'custom' && (!startDate || !endDate)) {
+    alert('Please select both start and end dates');
+    return;
+  }
+
+  // Show download options
+  downloadOptions.classList.add('show');
+
+  // Set report details
+  const reportTypeName = getReportTypeName(reportType);
+  let dateRangeText = '';
+
+  switch (dateRangeVal) {
+    case 'today':
+      dateRangeText = 'Today';
+      break;
+    case 'week':
+      dateRangeText = 'This Week';
+      break;
+    case 'month':
+      dateRangeText = 'This Month';
+      break;
+    case 'quarter':
+      dateRangeText = 'This Quarter';
+      break;
+    case 'year':
+      dateRangeText = 'This Year';
+      break;
+    case 'custom':
+      dateRangeText = `${formatDate(startDate)} to ${formatDate(endDate)}`;
+      break;
+  }
+
+  reportDetails.textContent = `${reportTypeName} | ${dateRangeText}`;
+  previewDetails.textContent = `Generated: ${new Date().toLocaleDateString()} | Date Range: ${dateRangeText}`;
+  previewTitle.textContent = `${reportTypeName}`;
+
+  // Set icon and preview
+  setPreviewIcon(reportType);
+  showCorrectPreview(reportType);
+
+  // Show preview only after successful validation
+  reportPreview.classList.add('show');
+});
+
+      // Reset form
+      resetBtn.addEventListener('click', function() {
+        document.getElementById('reportType').value = '';
+        dateRange.value = '';
+        document.getElementById('startDate').value = '';
+        document.getElementById('endDate').value = '';
+        startDateContainer.classList.add('hidden');
+        endDateContainer.classList.add('hidden');
+        downloadOptions.classList.remove('show');
+        
+        // Hide preview container with animation
+        reportPreview.classList.remove('show');
+      });
+      
+      // Helper functions
+      function getReportTypeName(type) {
+        const types = {
+          'inventory': 'Inventory Report',
+          'products': 'Products Report',
+          'orders': 'Orders Report',
+          'expiry': 'Product Expiry Report',
+          'most-selling': 'Most Selling Product Report',
+          'least-selling': 'Low Selling Product Report'
+        };
+        return types[type] || 'Report';
+      }
+      
+      function formatDate(dateString) {
+        if (!dateString) return '';
+        const date = new Date(dateString);
+        return date.toLocaleDateString('en-US', { 
+          year: 'numeric', 
+          month: 'short', 
+          day: 'numeric' 
+        });
+      }
+      
+      function setPreviewIcon(reportType) {
+        // Clear existing classes
+        previewIcon.className = 'report-icon';
+        
+        // Add appropriate classes based on report type
+        switch(reportType) {
+          case 'inventory':
+            previewIcon.classList.add('inventory-icon');
+            previewIcon.innerHTML = '<i class="fas fa-boxes"></i>';
+            break;
+          case 'products':
+            previewIcon.classList.add('products-icon');
+            previewIcon.innerHTML = '<i class="fas fa-pills"></i>';
+            break;
+          case 'orders':
+            previewIcon.classList.add('orders-icon');
+            previewIcon.innerHTML = '<i class="fas fa-shopping-cart"></i>';
+            break;
+          case 'expiry':
+            previewIcon.classList.add('expiry-icon');
+            previewIcon.innerHTML = '<i class="fas fa-clock"></i>';
+            break;
+          case 'most-selling':
+          case 'least-selling':
+            previewIcon.classList.add('selling-icon');
+            previewIcon.innerHTML = '<i class="fas fa-chart-line"></i>';
+            break;
+          default:
+            previewIcon.classList.add('inventory-icon');
+            previewIcon.innerHTML = '<i class="fas fa-box"></i>';
+        }
+      }
+      
+      function showCorrectPreview(reportType) {
+        // Hide all previews
+        inventoryPreview.classList.add('hidden');
+        productsPreview.classList.add('hidden');
+        ordersPreview.classList.add('hidden');
+        expiryPreview.classList.add('hidden');
+        mostSellingPreview.classList.add('hidden');
+        leastSellingPreview.classList.add('hidden');
+        
+        // Show the correct preview
+        switch(reportType) {
+          case 'inventory':
+            inventoryPreview.classList.remove('hidden');
+            break;
+          case 'products':
+            productsPreview.classList.remove('hidden');
+            break;
+          case 'orders':
+            ordersPreview.classList.remove('hidden');
+            break;
+          case 'expiry':
+            expiryPreview.classList.remove('hidden');
+            break;
+          case 'most-selling':
+            mostSellingPreview.classList.remove('hidden');
+            break;
+          case 'least-selling':
+            leastSellingPreview.classList.remove('hidden');
+            break;
+          default:
+            inventoryPreview.classList.remove('hidden');
+        }
+      }
+      
+      // Set today as default for custom dates
+      const today = new Date().toISOString().split('T')[0];
+      document.getElementById('startDate').value = today;
+      document.getElementById('endDate').value = today;
+    });
+    document.getElementById("generateBtn").addEventListener("click", () => {
+  const reportPreview = document.getElementById("reportPreview");
+  reportPreview.classList.remove("hidden");
+  reportPreview.classList.add("show");
+});
+document.getElementById("resetBtn").addEventListener("click", () => {
+  document.getElementById("reportPreview").classList.add("hidden");
+});
+
+  </script>
+</body>
+</html>
